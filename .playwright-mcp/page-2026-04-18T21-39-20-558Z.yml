@@ -1,0 +1,69 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Atelier" [ref=e6] [cursor=pointer]:
+          - /url: "#"
+        - link "Collections" [ref=e7] [cursor=pointer]:
+          - /url: "#"
+        - link "Gallery" [ref=e8] [cursor=pointer]:
+          - /url: "#"
+      - link "Rungsang" [ref=e10] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e11]:
+        - button "search" [ref=e12]
+        - button "shopping_bag" [ref=e13]: shopping_bag
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - img "High fashion editorial shot of a woman in an intricately embroidered vibrant pink and gold traditional Pakistani dress" [ref=e18]
+      - generic [ref=e20]:
+        - heading "The Modern Atelier" [level=1] [ref=e21]:
+          - text: The Modern
+          - text: Atelier
+        - paragraph [ref=e22]: A curated collection of heirloom craftsmanship, reimagined for the contemporary silhouette.
+        - button "Explore the Archive" [ref=e23]
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - heading "Curated Visions" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Discover our meticulously crafted lines, where every thread tells a story of heritage and slow fashion.
+        - link "View All Collections arrow_forward" [ref=e29] [cursor=pointer]:
+          - /url: "#"
+          - text: View All Collections
+          - generic [ref=e30]: arrow_forward
+      - generic [ref=e31]:
+        - link "Close up of exquisite gold thread embroidery zardozi work on rich burgundy velvet fabric The Atelier Bespoke Heritage" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "Close up of exquisite gold thread embroidery zardozi work on rich burgundy velvet fabric" [ref=e34]
+          - generic [ref=e36]:
+            - heading "The Atelier" [level=3] [ref=e37]
+            - paragraph [ref=e38]: Bespoke Heritage
+        - generic [ref=e39]:
+          - link "Model walking in a lush green garden wearing a flowing pastel mint green silk organza dupatta Ready-to-Wear Everyday Luxury" [ref=e40] [cursor=pointer]:
+            - /url: "#"
+            - img "Model walking in a lush green garden wearing a flowing pastel mint green silk organza dupatta" [ref=e42]
+            - generic [ref=e44]:
+              - heading "Ready-to-Wear" [level=3] [ref=e45]
+              - paragraph [ref=e46]: Everyday Luxury
+          - link "Detail shot of hands adjusting a heavy bridal lehenga with deep red fabric and heavy silver beadwork Pre-Order Exclusive Drops" [ref=e47] [cursor=pointer]:
+            - /url: "#"
+            - img "Detail shot of hands adjusting a heavy bridal lehenga with deep red fabric and heavy silver beadwork" [ref=e49]
+            - generic [ref=e51]:
+              - heading "Pre-Order" [level=3] [ref=e52]
+              - paragraph [ref=e53]: Exclusive Drops
+  - contentinfo [ref=e54]:
+    - generic [ref=e55]:
+      - heading "Rungsang" [level=4] [ref=e56]
+      - paragraph [ref=e57]: © 2024 Rungsang. Crafted with Intent.
+    - generic [ref=e58]:
+      - link "Sustainability" [ref=e59] [cursor=pointer]:
+        - /url: "#"
+      - link "Shipping & Returns" [ref=e60] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e61]:
+      - link "Privacy Policy" [ref=e62] [cursor=pointer]:
+        - /url: "#"
+      - link "Contact Us" [ref=e63] [cursor=pointer]:
+        - /url: "#"
+    - link "Store Locator" [ref=e65] [cursor=pointer]:
+      - /url: "#"

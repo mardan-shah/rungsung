@@ -1,0 +1,99 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - generic [ref=e10]:
+          - heading "Atelier Admin" [level=2] [ref=e11]
+          - paragraph [ref=e12]: Managing Heritage
+      - navigation [ref=e13]:
+        - link "Dashboard" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+          - img [ref=e15]
+          - generic [ref=e17]: Dashboard
+        - link "Orders" [ref=e18] [cursor=pointer]:
+          - /url: /admin/orders
+          - img [ref=e19]
+          - generic [ref=e22]: Orders
+        - link "Inventory" [ref=e23] [cursor=pointer]:
+          - /url: /admin/inventory
+          - img [ref=e24]
+          - generic [ref=e26]: Inventory
+        - link "Custom Designs" [ref=e27] [cursor=pointer]:
+          - /url: /admin/custom-designs
+          - img [ref=e28]
+          - generic [ref=e33]: Custom Designs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e35]
+          - generic [ref=e46]: Settings
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Brand Signature
+        - generic [ref=e49]: Rungsang
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Settings" [level=1] [ref=e53]
+          - paragraph [ref=e54]: Tune storefront operations, notifications, and shipping behavior for the atelier team.
+        - button "Save Preferences" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Store Channels
+          - generic [ref=e59]: "04"
+          - paragraph [ref=e60]: Web, WhatsApp, boutique, private
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Admin Seats
+          - generic [ref=e63]: "11"
+          - paragraph [ref=e64]: 2 pending approval
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: Automation Rules
+          - generic [ref=e67]: "17"
+          - paragraph [ref=e68]: Shipping and inquiry triggers
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - heading "Store Profile" [level=2] [ref=e73]
+            - list [ref=e74]:
+              - listitem [ref=e75]:
+                - generic [ref=e77]: Boutique hours synced
+              - listitem [ref=e78]:
+                - generic [ref=e80]: WhatsApp concierge enabled
+              - listitem [ref=e81]:
+                - generic [ref=e83]: Pickup availability visible at checkout
+          - generic [ref=e84]:
+            - heading "Notifications" [level=2] [ref=e86]
+            - list [ref=e87]:
+              - listitem [ref=e88]:
+                - generic [ref=e90]: Order alerts routed to operations
+              - listitem [ref=e91]:
+                - generic [ref=e93]: Custom inquiry alerts routed to design
+              - listitem [ref=e94]:
+                - generic [ref=e96]: VIP client tag notifications active
+          - generic [ref=e97]:
+            - heading "Shipping Rules" [level=2] [ref=e99]
+            - list [ref=e100]:
+              - listitem [ref=e101]:
+                - generic [ref=e103]: Domestic free shipping above PKR 25,000
+              - listitem [ref=e104]:
+                - generic [ref=e106]: International insurance enabled
+              - listitem [ref=e107]:
+                - generic [ref=e109]: Returns concierge workflow active
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - heading "Permissions" [level=2] [ref=e113]
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - generic [ref=e116]: Operations Lead
+                - generic [ref=e117]: Full Access
+              - generic [ref=e118]:
+                - generic [ref=e119]: Design Team
+                - generic [ref=e120]: Custom + Media
+              - generic [ref=e121]:
+                - generic [ref=e122]: Client Experience
+                - generic [ref=e123]: Orders + Returns
+          - generic [ref=e124]:
+            - heading "Automation" [level=2] [ref=e126]
+            - paragraph [ref=e127]: Shipping confirmations, inquiry acknowledgements, and boutique appointment reminders are currently active.
+  - button "Open Next.js Dev Tools" [ref=e133] [cursor=pointer]:
+    - img [ref=e134]
+  - alert [ref=e137]

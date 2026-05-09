@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rungsang - Gallery</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface": "#fff8ef",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-error": "#ffffff",
+                        "primary": "#b7034a",
+                        "surface-tint": "#bb094c",
+                        "primary-container": "#da2c62",
+                        "on-secondary-fixed": "#261900",
+                        "surface-container": "#f5edde",
+                        "inverse-surface": "#343026",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fed488",
+                        "tertiary": "#5c5c5c",
+                        "primary-fixed": "#ffd9de",
+                        "on-surface-variant": "#5a4044",
+                        "inverse-primary": "#ffb2be",
+                        "secondary-fixed": "#ffdea5",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "tertiary-container": "#757474",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#efe7d9",
+                        "on-background": "#1e1b13",
+                        "surface-variant": "#e9e2d3",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-fixed-variant": "#900038",
+                        "inverse-on-surface": "#f8f0e1",
+                        "background": "#fff8ef",
+                        "secondary": "#775a19",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#fbf3e4",
+                        "outline-variant": "#e2bec2",
+                        "surface-bright": "#fff8ef",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#400014",
+                        "tertiary-fixed": "#e4e2e1",
+                        "primary-fixed-dim": "#ffb2be",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-surface": "#1e1b13",
+                        "on-secondary-container": "#785a1a",
+                        "outline": "#8e6f73",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-dim": "#e1d9cb",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .font-mea-culpa { font-family: 'Mea Culpa', cursive; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary/20 selection:text-primary">
+<!-- TopNavBar (Web) -->
+<nav class="hidden md:flex fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl shadow-[0px_20px_50px_rgba(30,27,19,0.06)] flex justify-between items-center px-8 py-6 transition-colors duration-500">
+<div class="flex gap-8 font-serif font-medium tracking-tight text-[15px]">
+<a class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Atelier</a>
+<a class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Collections</a>
+<a class="text-[#EF3D70] border-b border-[#EF3D70] pb-1 transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Gallery</a>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<a class="font-['Mea_Culpa'] text-4xl text-[#1e1b13] dark:text-[#fff8ef] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Rungsang</a>
+</div>
+<div class="flex gap-6 text-[#EF3D70] dark:text-[#EF3D70]">
+<button class="transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px] font-light">shopping_bag</span>
+</button>
+<button class="transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px] font-light">search</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 md:pt-40 pb-32 px-6 md:px-12 max-w-[1800px] mx-auto min-h-screen">
+<!-- Editorial Header -->
+<header class="mb-24 md:mb-40 flex flex-col items-center text-center">
+<h1 class="font-headline text-4xl md:text-6xl font-medium text-on-surface mb-6">The Art of Thread</h1>
+<p class="font-mea-culpa text-3xl md:text-5xl text-primary max-w-2xl">A curated exploration of our finest craftsmanship, where every stitch tells a story of heritage.</p>
+</header>
+<!-- Asymmetric Masonry Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-y-16 md:gap-x-16 md:gap-y-32">
+<!-- Item 1: Large Hero Piece -->
+<article class="col-span-1 md:col-span-8 group relative flex flex-col">
+<div class="relative w-full aspect-[4/5] md:aspect-[16/10] overflow-hidden bg-surface-container-low rounded">
+<img alt="" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="high fashion editorial of model wearing intricate deep red embroidered silk garment in moody atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6X-fR-4Qvy6-Q7APvi6KOuKqWf4b_tgfssTPzGLxhIzcHyylPCn7_4lnadY5iCPVYuU-qaFQsQVhmPGS2ltxybIQLo8bEfAsuSM8xiD1Ehgg2iheFK7NaWxTw5uoHMzEbnSk7bWhe6JMypFroTX3rxRXHF_YQHK-UYVThp3H8sIUgOT6w9dwuKLj9ak49rHzRmAJGeDxlXQIIK3Gdzm3D4WKOWbVdG_G_iOT82rmKtoKKxZlibn-yolbpAk8vfLBj5kYrGehmgr4"/>
+<!-- Heritage Overlay -->
+<div class="absolute inset-0 bg-surface-dim/20 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
+</div>
+<div class="mt-8 flex justify-between items-start pl-4 border-l border-outline-variant/30">
+<h2 class="font-headline text-2xl text-on-surface">Crimson Heirloom</h2>
+<span class="font-mea-culpa text-2xl text-primary hidden md:block">Woven in shadows</span>
+</div>
+</article>
+<!-- Item 2: Portrait Detail -->
+<article class="col-span-1 md:col-span-4 md:mt-48 group flex flex-col">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low rounded">
+<img alt="" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="extreme close up macro shot of gold and silver zardozi embroidery on cream colored raw silk fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR-7BGeG-OteyewHgq5hozONQ7p8tIGy8iNvxUKjgwtg9NEDO9DlPXZkGm9rjJ2fP172466PxAjIridcOXvMtgHxhsuA1I-1tGtDhU-2kBK_6nrCS603_gl721pXbic9_83VeFJ6H2LwjCgOgHndpGkXZVVt27baav8U1Y7b_G0IwPRV6zKVK4O0SwMydwC21yXvrgi_3S3NqoXYmtc68uSAJleKxk12ppY0cFWKMKxAy2WVE7EirEy6Ctpk9Ti77AfUFE0i8mrT8"/>
+</div>
+<div class="mt-6">
+<p class="font-mea-culpa text-3xl text-primary text-center">Golden hands, quiet hours</p>
+</div>
+</article>
+<!-- Item 3: Landscape Textural -->
+<article class="col-span-1 md:col-span-6 group flex flex-col">
+<div class="relative w-full aspect-[3/2] overflow-hidden bg-surface-container-low rounded shadow-[0px_20px_50px_rgba(30,27,19,0.04)]">
+<img alt="" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="flowing layers of translucent pink and cream organza fabric catching soft natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-NwOYlm_3kQAlA5KH4KXQ00lYz9qYtCYONo2RI7BzykRAUg3irkXzTCbYN3fj1qush6ySILTeBjomUBv6Ol2aHlT0RH8uRk0ihiwIAlPM9-B0uPq9s21zaDbif1AGc10MRs0XhDvf6QRk6fx5HIdMpuZggB41LaC_DuoZB8lpBIvv2fv8OX09eZZdI8rd-EhOlT7wJdrD6fTgcROWsyHsyHzA6ry58L19jWTG34FZwk44Lex7bo-Eyw8Vkd9dyH8LNq2chX5lp4U"/>
+</div>
+<div class="mt-6 flex flex-col items-center">
+<h2 class="font-headline text-xl text-on-surface mb-2">The Breath of Organza</h2>
+<p class="font-body text-sm text-on-surface-variant max-w-sm text-center">A study in translucence and volume, designed to move like a gentle exhale.</p>
+</div>
+</article>
+<!-- Item 4: Asymmetric Portrait -->
+<article class="col-span-1 md:col-span-5 md:col-start-8 md:-mt-24 group flex flex-col">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container-low rounded">
+<img alt="" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="elegant woman walking through an ancient stone courtyard wearing a flowing white embroidered dress, captured in soft golden hour light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtOKSNAwkVdpzPO_a5T80FBsA8rceRNJzmKxY6ZeksC4XjneMd1zYQOJ9bvb38i62n7-p48_m6ZZ4ovOAiqMU8Tf8RUQWrU0x3jqSeI7YGcstn6xMnZhHxnoM-VIIVEHhMvPEQyEimbUTCZIcmOpKKVthP4ln71bf-VyEycNCNsvxc6RqGyzZ3I7Z7at68AxiKlvxB7Poa7Y5f1yEbn6WFkExIwq0tsSipnbNIc8yd1VlyQWS7fuyVabGILL9k3F8xaLLGvemo4JE"/>
+</div>
+<div class="mt-6 pr-4 text-right">
+<h2 class="font-headline text-2xl text-on-surface">Silhouettes in Stone</h2>
+<p class="font-mea-culpa text-2xl text-secondary mt-2">Echoes of the past</p>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-[#fff8ef]/90 dark:bg-[#1e1b13]/90 backdrop-blur-lg border-t border-[#e2bec2]/20 shadow-[0px_-10px_30px_rgba(30,27,19,0.04)] flex justify-around items-center pt-3 pb-safe px-6 font-['Manrope'] text-[10px] uppercase tracking-widest">
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform gap-1" href="#">
+<span class="material-symbols-outlined text-[24px]">styler</span>
+<span>Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#EF3D70] font-bold hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform gap-1" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">collections_bookmark</span>
+<span>Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform gap-1" href="#">
+<span class="material-symbols-outlined text-[24px]">auto_stories</span>
+<span>Atelier</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform gap-1" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span>Profile</span>
+</a>
+</nav>
+</body></html>

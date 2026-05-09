@@ -1,0 +1,58 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: Atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - generic [ref=e9]: Gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - heading "The Art of Thread" [level=1] [ref=e25]
+          - paragraph [ref=e26]: A curated exploration of our finest craftsmanship, where every stitch tells a story of heritage.
+        - generic [ref=e27]:
+          - article [ref=e28]:
+            - img "High fashion editorial of model wearing intricate deep red embroidered silk garment" [ref=e30]
+            - generic [ref=e32]:
+              - heading "Crimson Heirloom" [level=2] [ref=e33]
+              - generic [ref=e34]: Woven in shadows
+          - article [ref=e35]:
+            - img "Extreme close up macro shot of gold and silver zardozi embroidery" [ref=e37]
+            - paragraph [ref=e39]: Golden hands, quiet hours
+          - article [ref=e40]:
+            - img "Flowing layers of translucent pink and cream organza fabric" [ref=e42]
+            - generic [ref=e43]:
+              - heading "The Breath of Organza" [level=2] [ref=e44]
+              - paragraph [ref=e45]: A study in translucence and volume, designed to move like a gentle exhale.
+          - article [ref=e46]:
+            - img "Elegant woman walking through an ancient stone courtyard wearing a flowing white embroidered dress" [ref=e48]
+            - generic [ref=e49]:
+              - heading "Silhouettes in Stone" [level=2] [ref=e50]
+              - paragraph [ref=e51]: Echoes of the past
+    - contentinfo [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e54]: Rungsang
+        - generic [ref=e55]:
+          - link "The Craft" [ref=e56] [cursor=pointer]:
+            - /url: "#"
+          - link "Shipping & Returns" [ref=e57] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy Policy" [ref=e58] [cursor=pointer]:
+            - /url: "#"
+          - link "Contact Us" [ref=e59] [cursor=pointer]:
+            - /url: "#"
+        - paragraph [ref=e60]: © 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e66] [cursor=pointer]:
+    - img [ref=e67]
+  - alert [ref=e70]

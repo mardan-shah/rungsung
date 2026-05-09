@@ -1,0 +1,80 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - img "Gulbahar Ivory Kurta" [ref=e26]
+          - generic [ref=e27]:
+            - img "Gulbahar Ivory Kurta detail" [ref=e29]
+            - img "Gulbahar Ivory Kurta alternate" [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]: Ready-to-Wear / Atelier Selection
+          - heading "Gulbahar Ivory Kurta" [level=1] [ref=e34]
+          - paragraph [ref=e36]: Rs. 45,000
+          - paragraph [ref=e37]: Crafted from pure raw silk, the Gulbahar kurta is an ode to subtle luxury. Hand embroidery traces the neckline and cuffs with delicate pink and gold detail.
+          - generic [ref=e38]:
+            - paragraph [ref=e39]: Color
+            - generic [ref=e40]:
+              - generic [ref=e43]: Ivory
+              - generic [ref=e46]: Champagne
+              - generic [ref=e49]: Blush
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - paragraph [ref=e52]: Size
+              - button "Size Guide" [ref=e53]
+            - generic [ref=e54]:
+              - button "XS" [ref=e55]
+              - button "S" [ref=e56]
+              - button "M" [ref=e57]
+              - button "L" [ref=e58]
+              - button "XL" [ref=e59]
+          - generic [ref=e62]: Only 2 pieces left
+          - generic [ref=e63]:
+            - button "Add to Atelier Bag" [ref=e64]:
+              - img [ref=e65]
+              - text: Add to Atelier Bag
+            - button "Save to Wishlist" [ref=e68]:
+              - img [ref=e69]
+              - text: Save to Wishlist
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - heading "Delivery & Returns" [level=2] [ref=e74]
+              - paragraph [ref=e75]: Domestic delivery in 3-5 working days. Returns accepted within 7 days if unworn and tagged.
+            - generic [ref=e76]:
+              - heading "Fabric & Care" [level=2] [ref=e77]
+              - paragraph [ref=e78]: Pure Raw Silk. Dry clean only. Store flat in a breathable garment cover.
+            - link "Share Product Link" [ref=e80] [cursor=pointer]:
+              - /url: /ready-to-wear/gulbahar-ivory-kurta
+    - contentinfo [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]: Rungsang
+        - generic [ref=e84]:
+          - link "Gallery" [ref=e85] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e86] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e87] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e88] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e89]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e95] [cursor=pointer]:
+    - img [ref=e96]

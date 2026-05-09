@@ -1,0 +1,74 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - img "Gulbahar Ivory Kurta main view" [ref=e26]
+          - generic [ref=e27]:
+            - img "Kurta embroidery detail" [ref=e29]
+            - img "Kurta back view" [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]: Ready-to-Wear / The Bloom Collection
+          - heading "Gulbahar Ivory Kurta" [level=1] [ref=e34]
+          - paragraph [ref=e35]: Rs. 45,000
+          - paragraph [ref=e36]: Crafted from pure raw silk, the Gulbahar kurta is an ode to subtle luxury. Hand embroidery traces the neckline and cuffs with delicate pink and gold detail.
+          - paragraph [ref=e38]: "Color: Ivory"
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: Size
+              - button "Size Guide" [ref=e46]
+            - generic [ref=e47]:
+              - button "XS" [ref=e48]
+              - button "S" [ref=e49]
+              - button "M" [ref=e50]
+              - button "L" [ref=e51]
+              - button "XL" [ref=e52]
+          - generic [ref=e55]: Only 2 pieces left
+          - generic [ref=e56]:
+            - button "Add to Atelier Bag" [ref=e57]:
+              - img [ref=e58]
+              - text: Add to Atelier Bag
+            - button "Save to Wishlist" [ref=e61]:
+              - img [ref=e62]
+              - text: Save to Wishlist
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - heading "Delivery & Returns" [level=2] [ref=e67]
+              - paragraph [ref=e68]: Domestic delivery in 3-5 working days. Returns accepted within 7 days if unworn and tagged.
+            - generic [ref=e69]:
+              - heading "Fabric & Care" [level=2] [ref=e70]
+              - paragraph [ref=e71]: Pure raw silk with hand embellishment. Dry clean only. Store flat in a breathable garment cover.
+    - contentinfo [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]: Rungsang
+        - generic [ref=e75]:
+          - link "Gallery" [ref=e76] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e77] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e78] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e79] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e80]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e86] [cursor=pointer]:
+    - img [ref=e87]
+  - alert [ref=e90]

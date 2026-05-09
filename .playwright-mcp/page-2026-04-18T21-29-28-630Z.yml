@@ -1,0 +1,172 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "R Rungsang" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: R
+        - generic [ref=e7]: Rungsang
+      - navigation [ref=e8]:
+        - link "Atelier Story" [ref=e9] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e10] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom" [ref=e11] [cursor=pointer]:
+          - /url: /custom
+        - link "Gallery" [ref=e12] [cursor=pointer]:
+          - /url: /gallery
+      - generic [ref=e13]:
+        - link "Admin" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bespoke Inquiry" [ref=e15] [cursor=pointer]:
+          - /url: /custom
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e20]:
+          - paragraph [ref=e21]: Ready-to-wear
+          - heading "A seeded collection large enough to judge the storefront at full density." [level=2] [ref=e22]
+          - paragraph [ref=e23]: This route is populated with Stitch-derived placeholder imagery and local mock products so you can assess hierarchy, spacing, and load-more behavior with real page volume.
+        - img "Ready to wear listing screen placeholder" [ref=e25]
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - article [ref=e29]:
+            - link "Rungsang homepage editorial composition Ready-to-Wear Ivory Zareen Ensemble 1 Rs 48,500 Ready-to-wear occasion piece Ceremony Limited run" [ref=e30] [cursor=pointer]:
+              - /url: /ready-to-wear/ivory-zareen-ensemble-1
+              - img "Rungsang homepage editorial composition" [ref=e32]
+              - generic [ref=e34]:
+                - generic [ref=e35]:
+                  - generic [ref=e36]:
+                    - paragraph [ref=e37]: Ready-to-Wear
+                    - heading "Ivory Zareen Ensemble 1" [level=3] [ref=e38]
+                  - generic [ref=e39]: Rs 48,500
+                - paragraph [ref=e40]: Ready-to-wear occasion piece
+                - generic [ref=e41]:
+                  - generic [ref=e42]: Ceremony
+                  - generic [ref=e43]: Limited run
+          - article [ref=e44]:
+            - link "Atelier story screen placeholder Ready-to-Wear Mehr Rose Draped Set 2 Rs 51,700 Ready-to-wear occasion piece Ceremony Limited run" [ref=e45] [cursor=pointer]:
+              - /url: /ready-to-wear/mehr-rose-draped-set-2
+              - img "Atelier story screen placeholder" [ref=e47]
+              - generic [ref=e49]:
+                - generic [ref=e50]:
+                  - generic [ref=e51]:
+                    - paragraph [ref=e52]: Ready-to-Wear
+                    - heading "Mehr Rose Draped Set 2" [level=3] [ref=e53]
+                  - generic [ref=e54]: Rs 51,700
+                - paragraph [ref=e55]: Ready-to-wear occasion piece
+                - generic [ref=e56]:
+                  - generic [ref=e57]: Ceremony
+                  - generic [ref=e58]: Limited run
+          - article [ref=e59]:
+            - link "Ready to wear listing screen placeholder Ready-to-Wear Atelier Moonline 3 Rs 54,900 Ready-to-wear occasion piece Ceremony Limited run" [ref=e60] [cursor=pointer]:
+              - /url: /ready-to-wear/atelier-moonline-3
+              - img "Ready to wear listing screen placeholder" [ref=e62]
+              - generic [ref=e64]:
+                - generic [ref=e65]:
+                  - generic [ref=e66]:
+                    - paragraph [ref=e67]: Ready-to-Wear
+                    - heading "Atelier Moonline 3" [level=3] [ref=e68]
+                  - generic [ref=e69]: Rs 54,900
+                - paragraph [ref=e70]: Ready-to-wear occasion piece
+                - generic [ref=e71]:
+                  - generic [ref=e72]: Ceremony
+                  - generic [ref=e73]: Limited run
+          - article [ref=e74]:
+            - link "Ready to wear product detail screen placeholder Ready-to-Wear Sahar Tailored Layer 4 Rs 58,100 Ready-to-wear occasion piece Ceremony Limited run" [ref=e75] [cursor=pointer]:
+              - /url: /ready-to-wear/sahar-tailored-layer-4
+              - img "Ready to wear product detail screen placeholder" [ref=e77]
+              - generic [ref=e79]:
+                - generic [ref=e80]:
+                  - generic [ref=e81]:
+                    - paragraph [ref=e82]: Ready-to-Wear
+                    - heading "Sahar Tailored Layer 4" [level=3] [ref=e83]
+                  - generic [ref=e84]: Rs 58,100
+                - paragraph [ref=e85]: Ready-to-wear occasion piece
+                - generic [ref=e86]:
+                  - generic [ref=e87]: Ceremony
+                  - generic [ref=e88]: Limited run
+          - article [ref=e89]:
+            - link "Custom gallery desktop placeholder Ready-to-Wear Noor Evening Column 5 Rs 61,300 Ready-to-wear occasion piece Ceremony Limited run" [ref=e90] [cursor=pointer]:
+              - /url: /ready-to-wear/noor-evening-column-5
+              - img "Custom gallery desktop placeholder" [ref=e92]
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - generic [ref=e96]:
+                    - paragraph [ref=e97]: Ready-to-Wear
+                    - heading "Noor Evening Column 5" [level=3] [ref=e98]
+                  - generic [ref=e99]: Rs 61,300
+                - paragraph [ref=e100]: Ready-to-wear occasion piece
+                - generic [ref=e101]:
+                  - generic [ref=e102]: Ceremony
+                  - generic [ref=e103]: Limited run
+          - article [ref=e104]:
+            - link "Custom product detail placeholder Ready-to-Wear Champagne Motif Edit 6 Rs 64,500 Ready-to-wear occasion piece Ceremony Limited run" [ref=e105] [cursor=pointer]:
+              - /url: /ready-to-wear/champagne-motif-edit-6
+              - img "Custom product detail placeholder" [ref=e107]
+              - generic [ref=e109]:
+                - generic [ref=e110]:
+                  - generic [ref=e111]:
+                    - paragraph [ref=e112]: Ready-to-Wear
+                    - heading "Champagne Motif Edit 6" [level=3] [ref=e113]
+                  - generic [ref=e114]: Rs 64,500
+                - paragraph [ref=e115]: Ready-to-wear occasion piece
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Ceremony
+                  - generic [ref=e118]: Limited run
+          - article [ref=e119]:
+            - link "Gallery page placeholder Ready-to-Wear Riwaayat Silk Frame 7 Rs 67,700 Ready-to-wear occasion piece Ceremony Limited run" [ref=e120] [cursor=pointer]:
+              - /url: /ready-to-wear/riwaayat-silk-frame-7
+              - img "Gallery page placeholder" [ref=e122]
+              - generic [ref=e124]:
+                - generic [ref=e125]:
+                  - generic [ref=e126]:
+                    - paragraph [ref=e127]: Ready-to-Wear
+                    - heading "Riwaayat Silk Frame 7" [level=3] [ref=e128]
+                  - generic [ref=e129]: Rs 67,700
+                - paragraph [ref=e130]: Ready-to-wear occasion piece
+                - generic [ref=e131]:
+                  - generic [ref=e132]: Ceremony
+                  - generic [ref=e133]: Limited run
+          - article [ref=e134]:
+            - link "Checkout placeholder Ready-to-Wear Ceremony Sand Profile 8 Rs 70,900 Ready-to-wear occasion piece Ceremony Limited run" [ref=e135] [cursor=pointer]:
+              - /url: /ready-to-wear/ceremony-sand-profile-8
+              - img "Checkout placeholder" [ref=e137]
+              - generic [ref=e139]:
+                - generic [ref=e140]:
+                  - generic [ref=e141]:
+                    - paragraph [ref=e142]: Ready-to-Wear
+                    - heading "Ceremony Sand Profile 8" [level=3] [ref=e143]
+                  - generic [ref=e144]: Rs 70,900
+                - paragraph [ref=e145]: Ready-to-wear occasion piece
+                - generic [ref=e146]:
+                  - generic [ref=e147]: Ceremony
+                  - generic [ref=e148]: Limited run
+          - article [ref=e149]:
+            - link "Thank you page placeholder Ready-to-Wear Gulnaar Pleated Form 9 Rs 74,100 Ready-to-wear occasion piece Ceremony Limited run" [ref=e150] [cursor=pointer]:
+              - /url: /ready-to-wear/gulnaar-pleated-form-9
+              - img "Thank you page placeholder" [ref=e152]
+              - generic [ref=e154]:
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - paragraph [ref=e157]: Ready-to-Wear
+                    - heading "Gulnaar Pleated Form 9" [level=3] [ref=e158]
+                  - generic [ref=e159]: Rs 74,100
+                - paragraph [ref=e160]: Ready-to-wear occasion piece
+                - generic [ref=e161]:
+                  - generic [ref=e162]: Ceremony
+                  - generic [ref=e163]: Limited run
+        - paragraph [ref=e165]: All pieces in this seeded catalog are currently visible.
+  - contentinfo [ref=e166]:
+    - generic [ref=e167]:
+      - generic [ref=e168]:
+        - paragraph [ref=e169]: Rungsang
+        - paragraph [ref=e170]: Couture-focused ready-to-wear and custom design, presented with the calm and depth of an editorial atelier.
+      - generic [ref=e171]:
+        - link "Atelier Story" [ref=e172] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e173] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom Gallery" [ref=e174] [cursor=pointer]:
+          - /url: /custom/gallery
+        - link "Gallery" [ref=e175] [cursor=pointer]:
+          - /url: /gallery

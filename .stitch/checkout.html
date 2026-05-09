@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | Rungsang Atelier</title>
+<!-- Google Fonts: Mea Culpa, Noto Serif, Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#fbf3e4",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fff8ef",
+                        "surface": "#fff8ef",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-surface": "#1e1b13",
+                        "on-background": "#1e1b13",
+                        "on-secondary-container": "#785a1a",
+                        "surface-tint": "#bb094c",
+                        "secondary-fixed": "#ffdea5",
+                        "primary-fixed": "#ffd9de",
+                        "secondary": "#775a19",
+                        "inverse-primary": "#ffb2be",
+                        "primary-fixed-dim": "#ffb2be",
+                        "surface-bright": "#fff8ef",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#343026",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#5c5c5c",
+                        "surface-variant": "#e9e2d3",
+                        "secondary-container": "#fed488",
+                        "outline": "#8e6f73",
+                        "on-surface-variant": "#5a4044",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f8f0e1",
+                        "surface-container": "#f5edde",
+                        "primary": "#b7034a",
+                        "tertiary-container": "#757474",
+                        "primary-container": "#da2c62",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#900038",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-secondary-fixed": "#261900",
+                        "secondary-fixed-dim": "#e9c176",
+                        "surface-dim": "#e1d9cb",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-container-high": "#efe7d9",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#e2bec2",
+                        "on-primary-fixed": "#400014",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-primary-container": "#fffbff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component) -->
+<!-- Applying exact styles from JSON: style_component_shape, style_bg_color, style_shadows_and_elevation, style_shell_layout -->
+<nav class="fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl shadow-[0px_20px_50px_rgba(30,27,19,0.06)] flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+<!-- Logo -->
+<a class="font-mea-culpa text-3xl text-[#1e1b13] dark:text-[#fff8ef]" href="#">Rungsang</a>
+<!-- Navigation Links (Hidden on mobile as per standard practice, visible on md+) -->
+<div class="hidden md:flex space-x-8 items-center font-manrope tracking-wide uppercase text-xs">
+<!-- All inactive since this is a transactional page -->
+<a class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500" href="#">Collections</a>
+<a class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500" href="#">Ready-to-Wear</a>
+<a class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500" href="#">Custom</a>
+<a class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500" href="#">Atelier</a>
+<a class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500" href="#">Heritage</a>
+</div>
+<!-- Trailing Icons -->
+<div class="flex space-x-6">
+<button aria-label="search" class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="shopping_bag" class="text-[#1e1b13] dark:text-[#fff8ef] opacity-80 hover:opacity-100 hover:text-[#ef3d70] transition-all duration-500 relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-2 bg-primary text-on-primary text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-6 md:px-12 max-w-[1920px] mx-auto w-full">
+<!-- Editorial Header -->
+<header class="mb-16 md:mb-24 text-center md:text-left max-w-4xl">
+<h1 class="font-headline text-4xl md:text-5xl text-on-surface mb-4 leading-tight">Complete Your Order</h1>
+<p class="font-body text-on-surface-variant text-sm md:text-base tracking-wide max-w-xl">Finalize the details of your selection. Each piece is prepared with the utmost care in our modern atelier.</p>
+</header>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
+<!-- Left Column: Checkout Form (Spans 7 cols) -->
+<div class="lg:col-span-7 space-y-16">
+<!-- Section 1: Contact & Shipping -->
+<section>
+<div class="flex items-center space-x-4 mb-8">
+<span class="text-xs font-label uppercase tracking-widest text-primary font-bold">01</span>
+<h2 class="font-headline text-2xl text-on-surface">Shipping Details</h2>
+</div>
+<form class="space-y-6">
+<!-- Email Input (Floating Label) -->
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="email" name="email" placeholder=" " required="" type="email"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="email">Email Address *</label>
+</div>
+<!-- Name Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="fname" name="fname" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="fname">First Name *</label>
+</div>
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="lname" name="lname" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="lname">Last Name *</label>
+</div>
+</div>
+<!-- Address -->
+<div class="relative z-0 w-full group pt-4">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="address" name="address" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="address">Street Address *</label>
+</div>
+<div class="relative z-0 w-full group pt-2">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="apt" name="apt" placeholder=" " type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="apt">Apartment, suite, etc. (optional)</label>
+</div>
+<!-- City/State/Zip -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+<div class="relative z-0 w-full group md:col-span-2">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="city" name="city" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="city">City *</label>
+</div>
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="zip" name="zip" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="zip">Postal Code *</label>
+</div>
+</div>
+</form>
+</section>
+<!-- Section 2: Delivery Method -->
+<section class="pt-8">
+<div class="flex items-center space-x-4 mb-8">
+<span class="text-xs font-label uppercase tracking-widest text-on-surface-variant opacity-50">02</span>
+<h2 class="font-headline text-2xl text-on-surface">Delivery Method</h2>
+</div>
+<div class="space-y-4">
+<!-- Option 1 -->
+<label class="flex items-start justify-between p-6 bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors group">
+<div class="flex items-start space-x-4">
+<div class="flex items-center h-5">
+<input checked="" class="w-4 h-4 text-primary bg-surface border-outline-variant focus:ring-primary focus:ring-2" id="delivery-standard" name="delivery-method" type="radio" value="standard"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-lg text-on-surface group-hover:text-primary transition-colors">Standard Atelier Delivery</span>
+<span class="font-body text-sm text-on-surface-variant mt-1">5-7 Business Days. Carefully packaged in our signature box.</span>
+</div>
+</div>
+<span class="font-body text-sm text-on-surface">Complimentary</span>
+</label>
+<!-- Option 2 -->
+<label class="flex items-start justify-between p-6 border border-outline-variant/20 bg-surface cursor-pointer hover:bg-surface-container-low transition-colors group">
+<div class="flex items-start space-x-4">
+<div class="flex items-center h-5">
+<input class="w-4 h-4 text-primary bg-surface border-outline-variant focus:ring-primary focus:ring-2" id="delivery-express" name="delivery-method" type="radio" value="express"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline text-lg text-on-surface group-hover:text-primary transition-colors">Express Courier</span>
+<span class="font-body text-sm text-on-surface-variant mt-1">2-3 Business Days. Priority handling.</span>
+</div>
+</div>
+<span class="font-body text-sm text-on-surface">£25.00</span>
+</label>
+</div>
+</section>
+<!-- Section 3: Payment -->
+<section class="pt-8 pb-12">
+<div class="flex items-center space-x-4 mb-8">
+<span class="text-xs font-label uppercase tracking-widest text-on-surface-variant opacity-50">03</span>
+<h2 class="font-headline text-2xl text-on-surface">Payment</h2>
+</div>
+<div class="bg-surface-container-low p-6 md:p-8 space-y-6">
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="cardname" name="cardname" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="cardname">Name on Card *</label>
+</div>
+<div class="relative z-0 w-full group pt-4">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="cardnum" name="cardnum" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="cardnum">Card Number *</label>
+<span class="absolute right-0 top-3 text-on-surface-variant"><span class="material-symbols-outlined text-xl">credit_card</span></span>
+</div>
+<div class="grid grid-cols-2 gap-6 pt-4">
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="exp" name="exp" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="exp">Expiry (MM/YY) *</label>
+</div>
+<div class="relative z-0 w-full group">
+<input class="block py-3 px-0 w-full text-base text-on-surface bg-transparent border-0 border-b border-outline-variant/40 appearance-none focus:outline-none focus:ring-0 focus:border-primary peer transition-colors" id="cvc" name="cvc" placeholder=" " required="" type="text"/>
+<label class="peer-focus:font-medium absolute text-xs font-label uppercase tracking-wider text-on-surface-variant duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:left-0 peer-focus:text-primary peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6" for="cvc">Security Code *</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Mobile Action (Hidden on LG) -->
+<div class="block lg:hidden mt-12">
+<button class="w-full bg-primary text-on-primary font-body uppercase text-xs tracking-widest py-5 px-8 hover:bg-primary-container transition-colors duration-300 flex justify-center items-center rounded-DEFAULT">
+                        Place Order • £1,450.00
+                    </button>
+</div>
+</div>
+<!-- Right Column: Order Summary (Spans 5 cols) -->
+<!-- Tonal shift via background to denote separation instead of lines -->
+<aside class="lg:col-span-5 bg-surface-container-low p-8 md:p-10 sticky top-32">
+<h2 class="font-headline text-2xl text-on-surface mb-8 border-b border-outline-variant/20 pb-4">Your Selection</h2>
+<!-- Items List -->
+<div class="space-y-8 mb-10">
+<!-- Item 1 -->
+<div class="flex items-stretch gap-6">
+<div class="w-24 md:w-32 aspect-[4/5] bg-surface-variant overflow-hidden flex-shrink-0">
+<img alt="Silk Dress Detail" class="w-full h-full object-cover" data-alt="close up of intricately embroidered silk dress fabric in deep magenta with gold thread detailing under soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqBrrL3NA-yM0SJdZrRqHy7VzhAzrYECZcSlyS3zsiI78W4Z_apdUqQhq7FKq8x3LUI9LqrB4uvXNu0qD3G5CSio092DyjQu5LCjXvAcklInEXoJFvU9uICgGNcNtlVbM7QzjlLWEXNmVqxY0WwFB1xCukMlXL-KLkQk3avDbRu3u2zVOQdP_9U-hQWuu-koHsxkLEVMLDhqKZ1QavRzYzdwY6qYLKa3LfN0yrZ053MvAR6JqkIiOtA-KWvNqTd7NGsp0pWse4NZU"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-snug">The 'Gulab' Silk Tunic</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1 uppercase tracking-wider">Size: M | Color: Crimson</p>
+</div>
+<div class="flex justify-between items-end mt-4">
+<span class="font-body text-sm text-on-surface-variant">Qty: 1</span>
+<span class="font-body text-base text-on-surface">£850.00</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-stretch gap-6">
+<div class="w-24 md:w-32 aspect-[4/5] bg-surface-variant overflow-hidden flex-shrink-0">
+<img alt="Sheer Scarf" class="w-full h-full object-cover" data-alt="elegant flowing sheer scarf in cream ivory draped over a mannequin with subtle texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOCiV3Zcc0NxxSICIVBsxQOWfFd-CSqSwvwLL9NhwgjLCqgDrClP6atJMjnVZsyJqkDl_UGGCKVrUO5U8b9zIzJ4hcfLVAbNGY8Va7GghpKGBSMSISPvZY2er4WxiNSyGKSj8CGWAGYlgt-q1bAM1XxgE-ax6d_yyQFYhq_J98MfWeMmfx9_h6lkamBCplToihyEFFNv1iRQYekM0kMhgGuEj_Z9aN_aghR6CGPVHNEPQjL3kTC79dGSmaK2S81AM1t9qqfHbkm18"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-snug">Heritage Organza Dupatta</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1 uppercase tracking-wider">One Size | Ivory</p>
+</div>
+<div class="flex justify-between items-end mt-4">
+<span class="font-body text-sm text-on-surface-variant">Qty: 1</span>
+<span class="font-body text-base text-on-surface">£600.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Gift Wrap & Promo -->
+<div class="space-y-6 border-t border-outline-variant/20 pt-8 mb-8">
+<label class="flex items-center space-x-3 cursor-pointer group">
+<input class="w-4 h-4 text-primary bg-surface border-outline-variant focus:ring-primary focus:ring-2 rounded-sm" type="checkbox"/>
+<span class="font-body text-sm text-on-surface group-hover:text-primary transition-colors">Add Heritage Gift Wrapping (+£15.00)</span>
+</label>
+<div class="flex gap-4">
+<input class="flex-grow py-3 px-4 text-sm bg-surface border border-outline-variant/40 focus:border-primary focus:ring-0 text-on-surface placeholder-on-surface-variant/50 font-body transition-colors" placeholder="Promo Code" type="text"/>
+<button class="bg-surface text-on-surface font-body text-xs uppercase tracking-widest px-6 border border-outline-variant/40 hover:border-primary hover:text-primary transition-colors duration-300">Apply</button>
+</div>
+</div>
+<!-- Totals -->
+<div class="space-y-3 font-body text-sm text-on-surface-variant mb-10">
+<div class="flex justify-between">
+<span>Subtotal</span>
+<span>£1,450.00</span>
+</div>
+<div class="flex justify-between">
+<span>Shipping (Standard)</span>
+<span>Complimentary</span>
+</div>
+<div class="flex justify-between">
+<span>Taxes</span>
+<span>Calculated at next step</span>
+</div>
+<div class="flex justify-between items-end pt-4 border-t border-outline-variant/20 mt-4">
+<span class="font-headline text-lg text-on-surface">Total</span>
+<span class="font-headline text-2xl text-on-surface">£1,450.00</span>
+</div>
+</div>
+<!-- Desktop Action -->
+<div class="hidden lg:block">
+<!-- Gradient button mimicking dyed silk as per design system guidelines -->
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-body uppercase text-xs tracking-widest py-5 px-8 hover:opacity-90 transition-opacity duration-300 flex justify-center items-center shadow-[0px_10px_30px_rgba(183,3,74,0.2)] rounded-DEFAULT">
+                        Place Secure Order
+                    </button>
+<p class="text-center font-body text-[10px] text-on-surface-variant mt-4 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xs">lock</span> All transactions are secure and encrypted.
+                    </p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<!-- Applying exact styles from JSON: style_bg_color, style_primary_color, style_typography, style_brand_logo, style_component_shape, style_separation_logic, style_shadows_and_elevation, style_shell_layout -->
+<footer class="bg-[#fbf3e4] dark:bg-[#1e1b13] w-full pt-24 pb-12 flex flex-col items-center px-8 text-center mt-auto border-none">
+<span class="font-mea-culpa text-2xl text-[#1e1b13] dark:text-[#fff8ef] mb-8 block">Rungsang</span>
+<div class="flex flex-wrap justify-center gap-6 md:gap-12 mb-12 font-manrope text-[10px] uppercase tracking-[0.2em]">
+<a class="text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#ef3d70] transition-colors duration-300" href="#">The Craft</a>
+<a class="text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#ef3d70] transition-colors duration-300" href="#">Shipping &amp; Returns</a>
+<a class="text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#ef3d70] transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#ef3d70] transition-colors duration-300" href="#">Contact Us</a>
+</div>
+<p class="font-manrope text-[10px] uppercase tracking-[0.2em] text-[#1e1b13]/60 dark:text-[#fff8ef]/60">© 2024 Rungsang Atelier. All Rights Reserved.</p>
+</footer>
+</body></html>

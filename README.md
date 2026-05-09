@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rungsang
 
-## Getting Started
+Rungsang is a Next.js storefront and admin workspace for ready-made and custom clothing. The app now has a stitched-out visual system, protected admin access, editable catalog data, email templates, S3-backed uploads, and storefront pages wired to the same product source of truth.
 
-First, run the development server:
+## Current State
+
+### Implemented
+
+- Public storefront routes for `Home`, `Ready-to-Wear`, `Custom Design`, `Atelier`, `Gallery`, `Custom`, `Shipping & Returns`, `Privacy Policy`, and `Contact Us`.
+- Protected admin area under `/admin` with login, signed session cookies, and inactivity expiry.
+- Admin sidebar sections for dashboard, orders, inventory, custom designs, emails, and settings.
+- Product CRUD for ready-made and custom items, including category, status, pricing, stock notes, sizes, colors, tags, gallery images, and featured flags.
+- Hero image uploads and crop/focus controls for storefront settings.
+- Image uploads routed through S3 with server-side optimization.
+- Email template editing and client email sending through Resend.
+- Product cards and detail pages now use the database-backed catalog instead of static seed data.
+
+### In Progress / Next
+
+- End-to-end persistence checks against the real Mongo and S3 setup.
+- Final product category workflow refinement, especially how categories and tags are surfaced in storefront filters and admin editing.
+- Order management completion, including client info modal handling and order status workflow polish.
+- Email sending validation for order-confirmation and client outreach flows.
+- Storefront empty-state and collection-filter polish when a category has no published products.
+- Security hardening review for admin actions, upload endpoints, and email sending permissions.
+
+## Tech Stack
+
+- Next.js 16
+- React
+- MongoDB via Mongoose
+- S3-compatible storage for images
+- Resend for email delivery
+- Tailwind CSS
+- Lucide icons
+
+## Local Setup
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+bun install
+bun run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` for the storefront and `http://localhost:3000/admin/login` for the admin area.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Required Environment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The app expects a `.env.local` file with values for MongoDB, S3, Resend, and admin auth/session settings.
 
-## Learn More
+Typical keys include:
 
-To learn more about Next.js, take a look at the following resources:
+- `MONGODB_URI`
+- `S3_ENDPOINT`
+- `S3_BUCKET_NAME`
+- `S3_ACCESS_KEY_ID`
+- `S3_SECRET_ACCESS_KEY`
+- `NEXT_PUBLIC_S3_URL`
+- `RESEND_API_KEY`
+- `RESEND_FROM_EMAIL`
+- `ADMIN_EMAIL`
+- `ADMIN_PASSWORD`
+- `SESSION_SECRET`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Static catalog fallbacks have been removed. If Mongo is unavailable, product lists will be empty rather than showing seeded data.
+- Hero images and product images now support crop/focus values so admin previews match the actual rendered area more closely.
+- Uploaded images are optimized before they are stored, which keeps admin uploads and storefront pages faster.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

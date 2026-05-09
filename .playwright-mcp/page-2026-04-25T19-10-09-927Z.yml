@@ -1,0 +1,63 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "Home hero image" [ref=e24]
+        - generic [ref=e26]:
+          - heading "The Modern Atelier" [level=1] [ref=e27]
+          - paragraph [ref=e28]: Where heritage craftsmanship meets contemporary elegance. Discover the art of Pakistani luxury.
+          - link "Explore Collection" [ref=e29] [cursor=pointer]:
+            - /url: /ready-to-wear
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "Curated Elegance" [level=2] [ref=e32]
+          - link "View All Ready-to-Wear" [ref=e33] [cursor=pointer]:
+            - /url: /ready-to-wear
+        - generic [ref=e35]: No ready-made products are live yet.
+      - generic [ref=e37]:
+        - img "Home bespoke image" [ref=e39]
+        - generic [ref=e40]:
+          - generic [ref=e41]: Bespoke
+          - heading "Your Vision, Our Craft." [level=2] [ref=e42]:
+            - text: Your Vision,
+            - text: Our Craft.
+          - paragraph [ref=e43]: Experience the ultimate luxury of custom design. Our master artisans work intimately with you to translate your personal narrative into a unique masterpiece of embroidery and silhouette.
+          - generic [ref=e44]:
+            - link "Inquire for Bespoke" [ref=e45] [cursor=pointer]:
+              - /url: /custom-design/live-check-custom-bridal
+            - link "Explore Gallery" [ref=e46] [cursor=pointer]:
+              - /url: /custom-design
+    - contentinfo [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: Rungsang
+        - generic [ref=e50]:
+          - link "Gallery" [ref=e51] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e52] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e53] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e54] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e55]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e61] [cursor=pointer]:
+    - img [ref=e62]
+  - alert [ref=e65]

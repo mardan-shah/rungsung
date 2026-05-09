@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rungsang - Custom Design Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#e1d9cb",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-container": "#785a1a",
+                        "surface-bright": "#fff8ef",
+                        "on-secondary-fixed": "#261900",
+                        "secondary-fixed": "#ffdea5",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-container": "#fffbff",
+                        "primary-container": "#da2c62",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ffb2be",
+                        "surface-container-high": "#efe7d9",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "on-primary-fixed-variant": "#900038",
+                        "on-surface": "#1e1b13",
+                        "surface-container-low": "#fbf3e4",
+                        "secondary-container": "#fed488",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#400014",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-surface-variant": "#5a4044",
+                        "primary-fixed-dim": "#ffb2be",
+                        "outline": "#8e6f73",
+                        "inverse-on-surface": "#f8f0e1",
+                        "surface-container": "#f5edde",
+                        "surface-variant": "#e9e2d3",
+                        "on-background": "#1e1b13",
+                        "background": "#fff8ef",
+                        "primary": "#b7034a",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "outline-variant": "#e2bec2",
+                        "on-error-container": "#93000a",
+                        "secondary": "#775a19",
+                        "primary-fixed": "#ffd9de",
+                        "tertiary-container": "#757474",
+                        "secondary-fixed-dim": "#e9c176",
+                        "inverse-surface": "#343026",
+                        "surface-tint": "#bb094c",
+                        "tertiary": "#5c5c5c",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fff8ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"],
+                        "display": ["Mea Culpa"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fff8ef; color: #1e1b13; }
+        .font-mea-culpa { font-family: 'Mea Culpa', cursive; }
+        .font-noto-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased w-full overflow-x-hidden min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl no-border bg-gradient-to-b from-[#fbf3e4] to-transparent shadow-sm dark:shadow-none flex justify-between items-center px-6 h-20 w-full transition-all">
+<button aria-label="Menu" class="text-[#1e1b13] dark:text-[#fff8ef] hover:opacity-70 transition-opacity active:scale-95 duration-150 p-2 -ml-2">
+<span class="material-symbols-outlined text-2xl" data-icon="menu">menu</span>
+</button>
+<div class="font-['Mea_Culpa'] text-3xl text-[#ef3d70] tracking-wide text-center absolute left-1/2 -translate-x-1/2 font-display">
+            Rungsang
+        </div>
+<button aria-label="Shopping Bag" class="text-[#1e1b13] dark:text-[#fff8ef] hover:opacity-70 transition-opacity active:scale-95 duration-150 p-2 -mr-2">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-24 pb-12 w-full">
+<!-- Hero Section -->
+<section class="w-full px-6 mb-16 flex flex-col items-center text-center">
+<h1 class="font-mea-culpa text-5xl md:text-6xl lg:text-7xl text-primary mb-4 mt-8">The Atelier Gallery</h1>
+<p class="font-body text-on-surface-variant text-sm max-w-md mx-auto leading-relaxed">
+                Discover our bespoke creations, where traditional craftsmanship meets modern elegance. Each piece is uniquely tailored to tell a story of heritage and personal style.
+            </p>
+</section>
+<!-- Gallery Grid (Asymmetric Editorial Style) -->
+<section class="w-full flex flex-col gap-12 sm:gap-16">
+<!-- Item 1: Full Width Bleed Left -->
+<div class="w-full flex flex-col items-start px-0 sm:px-6">
+<div class="w-11/12 sm:w-full ml-auto rounded-l-lg sm:rounded-DEFAULT overflow-hidden relative shadow-[0px_20px_50px_rgba(30,27,19,0.06)] h-[530px] min-h-[400px]">
+<img alt="Intricate embroidery on pink silk" class="w-full h-full object-cover" data-alt="Close-up of intricate silver and gold embroidery on vibrant pink silk fabric, soft studio lighting highlighting the texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI8Zy-paajEJYUYzYJQ437XlbxTeTXnW3WvgS_OcMDC4UdePFrtHiM6imisXUgKEH3asLSjiJL2ctLc0YiH-2zd8iZ_TDO9HUOgNGkTVG2Hgq9cI6WM0IQSBGS81fcbkqzjy8aFYzqHzLaHKOUr3HvXIZ-0qlMGYeOgC92T7pLl6SIq6yhmK2deIDgdYE9EW9H_dC02lPFPATsrGd6a9T_TXmWhJd5ZfmWWP-oLvLa9AOikny2W0XcLQv7ctMtu8smFtEpN3dMOPI"/>
+<div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-on-surface/80 to-transparent">
+<span class="font-body text-xs text-surface tracking-widest uppercase mb-1 block">Bespoke Bridal</span>
+<h2 class="font-headline text-surface text-2xl">The Gulab Lehenga</h2>
+</div>
+</div>
+<div class="w-full px-6 mt-6">
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-4">
+                        A masterpiece in fuchsia pink, featuring over 400 hours of hand-embellished zardozi work.
+                    </p>
+<button class="font-body text-secondary text-xs uppercase tracking-wider underline underline-offset-4 decoration-outline-variant/40 hover:text-primary transition-colors flex items-center gap-2">
+                        View Details <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Staggered Right -->
+<div class="w-full flex flex-col items-end px-6 py-12 bg-surface-container-low">
+<div class="w-full sm:w-4/5 mr-auto rounded-DEFAULT overflow-hidden relative h-[618px] min-h-[500px]">
+<img alt="Elegant flowing dress in neutral tones" class="w-full h-full object-cover" data-alt="Model wearing an elegant flowing cream dress with delicate gold accents, posed gracefully against a minimalist textured beige background, editorial fashion photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlW3S3IbpIblPMBcLH_yIKV6ESLykV2dXZi7_f00q702PySvgABepC5pgPZWnrSM9tke_hvxljNG3SwDpKT0cWcaikiCCXwyo4EF7PyybCWOpVYdnDsjtqF8-FaTfxIa1aoxHE5Qnh8OGSy-5v8ogd9I0fjZtqKZN3bBLRGhf-_NVnUAuweCXMxgvWS9IRm9m2FUV1EhMwG7-cyuqR_ha3BC9f5htbKTAQz3r2nngRZP40C0AXKxIs2yaSqZZGSK_sYW7E-bSZkVw"/>
+</div>
+<div class="w-full sm:w-4/5 mr-auto mt-8 flex flex-col items-start text-left">
+<h3 class="font-mea-culpa text-4xl text-primary mb-2">Ethereal Whites</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                        Soft creams and ivory hues detailed with intricate thread work, designed for the modern muse who appreciates subtle luxury.
+                    </p>
+</div>
+</div>
+<!-- Item 3: Center Portrait -->
+<div class="w-full px-8 py-8 flex flex-col items-center text-center">
+<div class="w-full max-w-sm rounded-t-full overflow-hidden relative h-[530px] min-h-[450px] shadow-[0px_20px_50px_rgba(30,27,19,0.06)] border border-outline-variant/20">
+<img alt="Rich velvet green outfit" class="w-full h-full object-cover" data-alt="Luxurious deep emerald green velvet traditional outfit with heavy gold detailing, dramatic moody lighting, high-end fashion catalog style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4MauU-mF6UdW_JgYzLhMPQ2fNOHJGaB9J_qtFT1mIR32BxbyVx9c8ICI-ZrEbSNVi113NaG2dj6GZ1-zspq7lkSdGwL6nWvvn_CoGKRpW2Ej2_xeLbCimUdlhMd4TJV4rnApjqvEykcAMFmVrx83QYE8Zi7ZfeosIu9F9RpCpVLzfck6VIZxuoa9uQ3kIBRugFCQz-QtrWInbVrRQmSotlG3x86EaXMv9kCGLIMH5Mkhx-2UzJwcVi0LODwwU2pKeqds76e3JyhU"/>
+</div>
+<div class="mt-8 max-w-sm">
+<h2 class="font-headline text-on-surface text-2xl mb-3">Emerald Heritage</h2>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Reviving classical silhouettes with deep, jewel-toned velvets and antique finish embellishments.
+                    </p>
+<button class="bg-primary text-on-primary font-body text-sm px-8 py-3 rounded-DEFAULT hover:opacity-90 transition-opacity shadow-sm">
+                        Inquire About Customization
+                    </button>
+</div>
+</div>
+<!-- Item 4: Detail Overlay -->
+<div class="w-full relative h-[442px] min-h-[350px]">
+<img alt="Fabric texture detail" class="w-full h-full object-cover absolute inset-0" data-alt="Macro photography of woven silk fabric texture with shimmering threads, abstract soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD9iEmS5FNhxN_sbSui6YU5hzGmTiWaLzLVZH2FQBBwwJWTITJapTmhjSCDmOxsBgYCvsUW-V7oqZ28tpFr5Yyi1Pl6HtSX6dEiMv-pbay_hCt6y1WajhJIv8XgWhBfBEHPnaTAFKHgbjzDU3fMjkoW6zSchuzPHrOME8O8CAxzs711S9trV-8p61XVDTqWthJa7CrGltdIwAC_d0RJ6o0ghDxraJ2Qf04UoXbQnCujwRDUUY1CW9LjGaTt8m2kQ3s-hoGXeLD_-c"/>
+<div class="absolute inset-0 flex items-center justify-center p-6">
+<div class="bg-surface-dim/90 backdrop-blur-md p-8 border border-secondary/20 max-w-sm text-center shadow-[0px_20px_50px_rgba(30,27,19,0.06)]">
+<span class="material-symbols-outlined text-primary text-3xl mb-4 block" data-icon="verified">verified</span>
+<h3 class="font-headline text-on-surface text-xl mb-2">The Art of Detail</h3>
+<p class="font-body text-on-surface-variant text-xs leading-relaxed">
+                            Every stitch is a testament to our artisans' dedication. We source only the finest fabrics globally to bring your vision to life.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 mt-20 bg-[#fbf3e4] dark:bg-[#1a1811] border-t border-[#e2bec2]/20 flat flex flex-col items-center justify-center text-center space-y-4">
+<div class="font-['Mea_Culpa'] text-4xl text-[#ef3d70] mb-4 hidden">Rungsang</div>
+<div class="flex gap-6 mb-4">
+<a class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60 hover:text-[#ef3d70] transition-colors smooth scroll to top on link click" href="#">Privacy</a>
+<a class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60 hover:text-[#ef3d70] transition-colors smooth scroll to top on link click" href="#">Terms</a>
+<a class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60 hover:text-[#ef3d70] transition-colors smooth scroll to top on link click" href="#">Shipping</a>
+</div>
+<p class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60">© 2024 Rungsang. Crafted with Soul.</p>
+</footer>
+</body></html>

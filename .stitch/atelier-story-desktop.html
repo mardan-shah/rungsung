@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Atelier - Rungsang</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,400..700;1,400..700&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface": "#fff8ef",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-error": "#ffffff",
+                        "primary": "#b7034a",
+                        "surface-tint": "#bb094c",
+                        "primary-container": "#da2c62",
+                        "on-secondary-fixed": "#261900",
+                        "surface-container": "#f5edde",
+                        "inverse-surface": "#343026",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fed488",
+                        "tertiary": "#5c5c5c",
+                        "primary-fixed": "#ffd9de",
+                        "on-surface-variant": "#5a4044",
+                        "inverse-primary": "#ffb2be",
+                        "secondary-fixed": "#ffdea5",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "tertiary-container": "#757474",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#efe7d9",
+                        "on-background": "#1e1b13",
+                        "surface-variant": "#e9e2d3",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-fixed-variant": "#900038",
+                        "inverse-on-surface": "#f8f0e1",
+                        "background": "#fff8ef",
+                        "secondary": "#775a19",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#fbf3e4",
+                        "outline-variant": "#e2bec2",
+                        "surface-bright": "#fff8ef",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#400014",
+                        "tertiary-fixed": "#e4e2e1",
+                        "primary-fixed-dim": "#ffb2be",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-surface": "#1e1b13",
+                        "on-secondary-container": "#785a1a",
+                        "outline": "#8e6f73",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-dim": "#e1d9cb",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fff8ef; color: #1e1b13; }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Noto Serif', serif; }
+        .font-display { font-family: 'Mea Culpa', cursive; }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 20px); }
+    </style>
+</head>
+<body class="antialiased font-body bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Web) -->
+<nav class="hidden md:flex fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl bg-[#fbf3e4] dark:bg-[#2a261a] transition-colors duration-500 shadow-[0px_20px_50px_rgba(30,27,19,0.06)] justify-between items-center px-8 py-6">
+<div class="flex items-center gap-12">
+<a class="font-['Mea_Culpa'] text-3xl text-[#1e1b13] dark:text-[#fff8ef] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Rungsang</a>
+<div class="flex gap-8">
+<a class="font-serif font-medium tracking-tight text-[#EF3D70] border-b border-[#EF3D70] pb-1 transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Atelier</a>
+<a class="font-serif font-medium tracking-tight text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Collections</a>
+<a class="font-serif font-medium tracking-tight text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Gallery</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</nav>
+<main class="pt-0 md:pt-24 pb-24 md:pb-0">
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] min-h-[600px] flex items-center justify-center overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="black and white close up of artisan hands meticulously stitching intricate patterns on dark fabric in a dimly lit atelier" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxFb65plt409s5lwmm_ROrE4ADfThcbFLpwgPI_UomZBxImYHAl5LkDOYHE_N-RUCGHMe7PPkMCbr-O090Fwe4350r6zK_SSHygSGUtxp_xjOuirS8eVfbhQS6PMgKtYVjqQ7gQ2OkrNocjVRYH6WAz3ICYH6yn6Cd_Fq9OUvrQrCTU86wIAGutqBEwwwWnY220peY7vroNesiNBRZh_jzQ_5nNTr4g3qmnTX9BeTq9vqLV4wum5kWenwOd5wnItPxgbwVHhwNEy8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-6">
+<h1 class="font-display text-7xl md:text-9xl text-on-surface mb-6 drop-shadow-sm">The Atelier</h1>
+<p class="font-headline text-xl md:text-2xl text-on-surface-variant font-light tracking-wide">Where heritage threads meet modern hands.</p>
+</div>
+</section>
+<!-- Section 1: History & Craft -->
+<section class="py-24 md:py-32 px-6 md:px-12 max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
+<div class="lg:col-span-5 lg:col-start-2 order-2 lg:order-1">
+<h2 class="font-headline text-3xl md:text-5xl mb-8 leading-tight">A Lineage of <br/><span class="italic text-primary">Needle &amp; Thread</span></h2>
+<div class="space-y-6 text-on-surface-variant text-base md:text-lg leading-relaxed">
+<p>Our story does not begin in a boardroom, but in the sun-drenched courtyards of generations past. The rhythmic pull of thread through silk, the quiet concentration of the master dyer—these are the heartbeats of Rungsang.</p>
+<p>We honor the slow, deliberate process of creation. In a world of fleeting trends, the atelier stands as a sanctuary for techniques that demand patience and reward with enduring beauty.</p>
+</div>
+</div>
+<div class="lg:col-span-6 order-1 lg:order-2 relative">
+<div class="aspect-[4/5] overflow-hidden rounded bg-surface-container-high relative">
+<img alt="" class="w-full h-full object-cover" data-alt="warm vibrant color photo of rich pink and crimson silk fabrics draped elegantly in a tailor shop, soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmvBL-_NvO3mxwxkVD0EK2x8y1_YLgCIZ_V78qJqUssZuijU3ovxPUH9XxNTHDH5Tq2Rov7q2V1Y1X6Q19ct9c8MfWxSJrV-CtYtOqf0xypWf_zmxg1fbJYgQBpPxE3UK0MDDpf_PiP6lx51eG2yOZ7vUQOizUxsSlZh7ZBuEyuzhkNJFIA38a34psSCanPQpXzzM40kM1qMlhZiS1nlgDkHOkg_T5WdqHoghluyuX-ZjJQy_SUIBzGjPNOQ3bgrTkG1vrtlepc3M"/>
+<!-- Heritage Overlay -->
+<div class="absolute inset-0 bg-surface-dim/20 border border-secondary/20 pointer-events-none"></div>
+</div>
+<div class="absolute -bottom-12 -left-12 w-2/3 aspect-square overflow-hidden shadow-[0px_20px_50px_rgba(30,27,19,0.1)] hidden md:block">
+<img alt="" class="w-full h-full object-cover" data-alt="black and white macro shot of a needle piercing rough textured linen fabric, highly detailed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATGXyMnONTPm0L2vzVyS2HI9OkcFBD-xNUFJiGdq5zJzc_BK9v1EPqLHMsDwxgrPYFXqyI0T6g7FSJybiSEWoTYdKYvICZ7WUtiSG3dRW_DRb770BDwQzKwm18oZDcQ8Di51ekjuhe9bmWPUaC3CbwAU8PK0B4PksKVE77nJ384M7W7ItiuGdxB2tDPEyUuzeOgaakzdwv80gA86Z6fdEcfaUv1to22c766WBcaaJeqUeyAemE1a_E7Y0-TFx9nooyK2KVQwGzaNU"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Block -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<span class="material-symbols-outlined text-4xl text-outline mb-6 opacity-50" data-icon="format_quote">format_quote</span>
+<p class="font-display text-4xl md:text-6xl text-primary leading-snug mb-8">
+                    "True luxury is found in the imperfections of the human hand; it is the signature of the soul."
+                </p>
+<p class="font-headline text-sm uppercase tracking-widest text-on-surface-variant">Master Tailor, Rungsang</p>
+</div>
+</section>
+<!-- Section 2: The Artisans -->
+<section class="py-24 md:py-32 px-6 md:px-12 max-w-screen-2xl mx-auto">
+<div class="mb-16 md:mb-24 md:w-1/2">
+<h2 class="font-headline text-4xl md:text-5xl mb-6">The Masters</h2>
+<p class="text-on-surface-variant text-lg">Behind every drape and silhouette are the custodians of our craft. Meet the hands that shape the atelier.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+<!-- Artisan Card 1 -->
+<div class="group flex flex-col mt-0 lg:mt-12">
+<div class="aspect-[2/3] overflow-hidden rounded bg-surface-container mb-6 relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="black and white portrait of an elderly artisan with weathered hands focused on cutting fabric with large tailor shears, dramatic side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbtWJHDTi6v4lPlrPD7NY-XC6FPhxW9PNuUb8gXkb-e7wzzPJ10uJEue-HKdIGa4nmJJIi4mGWskeGEMd1OjRH2seMfvrlk2lVEgBfh4ABlm4tu3CTPthfIz4Jyb8zKv8G1QsbS-siu6h7WKY9kYNv8V-aiv2p0__vRujjNCzZZKIG_M7R1SJRJqehuwWj_Tv5qKJMPA28k6hXEg60bHc2B3EcAt-IYwnKiENU1lCQNvAx__R3fET0UaE4vBYM9mQtXNkX0P3pxbs"/>
+</div>
+<h3 class="font-headline text-2xl mb-2">The Cutter</h3>
+<p class="text-on-surface-variant text-sm tracking-wide uppercase mb-3">Pattern &amp; Form</p>
+<p class="text-on-surface-variant line-clamp-3">Decades of instinct guide the shears, turning flat cloth into structured, breathing silhouettes.</p>
+</div>
+<!-- Artisan Card 2 -->
+<div class="group flex flex-col">
+<div class="aspect-[4/5] overflow-hidden rounded bg-surface-container mb-6 relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="vibrant color photo close up of intricate gold embroidery being stitched onto deep burgundy velvet, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh3Wfd3UtYXcG2cCR2sJkpvJAjrvt8NlBCScfA8UflUXyvj3GYmiXyfYPUHwx_OwK6rqOOBTWVw19W0PXtVek5kQYkCEGOCTNGWlNu_uAUy2ZmbVVUoYRxZv3Q0ATjlNYyZuWkKYv4RABWaQwnlGSlWSBWyPaT9SA_8Cg09GMBa8LsuiMGu0JWkJ8OM5wJG1RqdQX4Q8z36OwLz0xHfHm3pP5bDZSyxu5Ff6xYK3WMyx6VDIx50gJ4BLQgBfvY7Syn8RQaz5F-5hQ"/>
+</div>
+<h3 class="font-headline text-2xl mb-2">The Embroiderer</h3>
+<p class="text-on-surface-variant text-sm tracking-wide uppercase mb-3">Detail &amp; Embellishment</p>
+<p class="text-on-surface-variant line-clamp-3">Painting with thread. Each motif is a meditation, woven seamlessly into the fabric's narrative.</p>
+</div>
+<!-- Artisan Card 3 -->
+<div class="group flex flex-col mt-0 lg:-mt-12">
+<div class="aspect-[2/3] overflow-hidden rounded bg-surface-container mb-6 relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="black and white photo of a master dyer inspecting a long piece of fabric hanging to dry, soft diffused light in a traditional workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDf33oIVsAGmeqGA8OlqCJ9Ix7XfORAONahv2AIcjPLSyzYJHQYpdhxuKfeMexpJn2uHgniTmGQ47m57doN2qhRVhZ_XImvJEnu2KNZHDIOPqNT1P8Flpa1m3pG1soyo1veAPfRqLeV74MPCoBYXshPpnoQRcE9Y9AoKrx0K0fgEr1XLcdxQhBVNIzFP_bhcCgABge8Rm3vZ-FZy2Kn0v1XTiB_coHDzMFl_BWHc7DHzDtznCFar5_FkG49121lRTHqea58gEEVSw"/>
+</div>
+<h3 class="font-headline text-2xl mb-2">The Dyer</h3>
+<p class="text-on-surface-variant text-sm tracking-wide uppercase mb-3">Color &amp; Alchemy</p>
+<p class="text-on-surface-variant line-clamp-3">Mastering the delicate balance of roots, bark, and minerals to achieve tones that pulse with life.</p>
+</div>
+</div>
+</section>
+<!-- Section 3: Sustainable Sourcing -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<img alt="" class="w-full rounded shadow-[0px_20px_50px_rgba(30,27,19,0.06)]" data-alt="aerial top down view of raw cotton bolls and skeins of un-dyed silk threads arranged artistically on rough wooden table, warm natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn-teVz-mybKL2oT9q9lStt-uNCF3zUIHX7dWFwWmblzl1cECoF-CNoUTx2aYjyY73v6tCjYJW0eXcoVBxRLZ9lACRj8qk59dDB5DDrbAHK2Wj4Ihs_44tYbMs9M2YlOSft3vpWSs_opSaeHt9XrmZ6JUiMTNKxXquA56N0YZPsRMQmgtBsKkV7NKOE1eJMm6qYIjPtJ5f21WjEVJ8FlrKsUbra7JNJGqtmj13R5nSzkFGXTmkittFiJWfmI36a4Eyu_cTQUUful8"/>
+</div>
+<div class="space-y-8">
+<h2 class="font-headline text-3xl md:text-4xl">Rooted in Earth</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        Our commitment to craftsmanship extends beyond the final stitch. It begins with the soil. We source our raw materials—peace silks, organic cottons, and natural dyes—directly from farming communities that respect the rhythm of the land.
+                    </p>
+<button class="border-b border-on-surface-variant pb-1 text-sm uppercase tracking-widest text-on-surface hover:text-primary transition-colors">Explore Materials</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-[#fff8ef]/90 dark:bg-[#1e1b13]/90 backdrop-blur-lg border-t border-[#e2bec2]/20 shadow-[0px_-10px_30px_rgba(30,27,19,0.04)] flex justify-around items-center pt-3 pb-safe px-6">
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="styler">styler</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="collections_bookmark">collections_bookmark</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#EF3D70] font-bold hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="auto_stories" data-weight="fill" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Atelier</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#EF3D70] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>

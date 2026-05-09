@@ -1,0 +1,82 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Ready-to-Wear" [ref=e6] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - generic [ref=e8]: Atelier
+          - generic [ref=e9]: Gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "High fashion photography of a model wearing a luxurious pink and gold silk garment, dramatic lighting, moody editorial style" [ref=e24]
+        - generic [ref=e26]:
+          - heading "The Modern Atelier" [level=1] [ref=e27]
+          - paragraph [ref=e28]: Where heritage craftsmanship meets contemporary elegance. Discover the art of Pakistani luxury.
+          - link "Explore Collection" [ref=e29] [cursor=pointer]:
+            - /url: /ready-to-wear
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "Curated Elegance" [level=2] [ref=e32]
+          - link "View All Ready-to-Wear" [ref=e33] [cursor=pointer]:
+            - /url: /ready-to-wear
+        - generic [ref=e34]:
+          - article [ref=e35] [cursor=pointer]:
+            - img "The Rosa Kurta" [ref=e37]
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - heading "The Rosa Kurta" [level=3] [ref=e41]
+                - paragraph [ref=e42]: Pure Charmeuse Silk
+              - generic [ref=e43]: $450
+          - article [ref=e44] [cursor=pointer]:
+            - img "Aura Draped Trousers" [ref=e46]
+            - generic [ref=e48]:
+              - generic [ref=e49]:
+                - heading "Aura Draped Trousers" [level=3] [ref=e50]
+                - paragraph [ref=e51]: Heavy Crepe
+              - generic [ref=e52]: $320
+          - article [ref=e53] [cursor=pointer]:
+            - img "Nocturne Jacket" [ref=e55]
+            - generic [ref=e57]:
+              - generic [ref=e58]:
+                - heading "Nocturne Jacket" [level=3] [ref=e59]
+                - paragraph [ref=e60]: Hand-Embroidered Organza
+              - generic [ref=e61]: $890
+      - generic [ref=e63]:
+        - img "Close up macro shot of master tailor hands working on intricate gold zardozi embroidery on deep red velvet fabric" [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: Bespoke
+          - heading "Your Vision, Our Craft." [level=2] [ref=e68]:
+            - text: Your Vision,
+            - text: Our Craft.
+          - paragraph [ref=e69]: Experience the ultimate luxury of custom design. Our master artisans work intimately with you to translate your personal narrative into a unique masterpiece of embroidery and silhouette.
+          - generic [ref=e70]:
+            - link "Inquire for Bespoke" [ref=e71] [cursor=pointer]:
+              - /url: /custom-design
+            - link "Explore Gallery" [ref=e72] [cursor=pointer]:
+              - /url: /custom-design
+    - contentinfo [ref=e73]:
+      - generic [ref=e74]:
+        - generic [ref=e75]: Rungsang
+        - generic [ref=e76]:
+          - link "The Craft" [ref=e77] [cursor=pointer]:
+            - /url: "#"
+          - link "Shipping & Returns" [ref=e78] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy Policy" [ref=e79] [cursor=pointer]:
+            - /url: "#"
+          - link "Contact Us" [ref=e80] [cursor=pointer]:
+            - /url: "#"
+        - paragraph [ref=e81]: © 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e87] [cursor=pointer]:
+    - img [ref=e88]
+  - alert [ref=e91]

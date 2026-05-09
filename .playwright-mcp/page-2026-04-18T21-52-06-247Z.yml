@@ -1,0 +1,108 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Collections" [ref=e6] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Ready-to-Wear" [ref=e7] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom" [ref=e8] [cursor=pointer]:
+          - /url: /custom-design
+        - link "Atelier" [ref=e9] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Heritage" [ref=e10] [cursor=pointer]:
+          - /url: /gallery
+      - link "Rungsang" [ref=e12] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e13]:
+        - button "search" [ref=e14]:
+          - generic [ref=e15]: search
+        - button "shopping_bag" [ref=e16]:
+          - generic [ref=e17]: shopping_bag
+  - main [ref=e18]:
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - heading "Ready to Wear" [level=1] [ref=e21]:
+          - text: Ready to
+          - text: Wear
+        - paragraph [ref=e22]: A curated selection of modern silhouettes rooted in traditional craftsmanship. Explore our latest everyday luxury pieces.
+      - img "Ready to wear hero" [ref=e25]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - button "All Collections" [ref=e30]
+        - button "Festive" [ref=e31]
+        - button "Bridal" [ref=e32]
+        - button "Casual" [ref=e33]
+      - generic [ref=e34] [cursor=pointer]:
+        - generic [ref=e35]: "Fabric: All"
+        - generic [ref=e36]: expand_more
+    - generic [ref=e37]:
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - img "Gulbahar Ivory Kurta" [ref=e41]
+            - button "Quick View" [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - heading "Gulbahar Ivory Kurta" [level=3] [ref=e46]
+              - paragraph [ref=e47]: Pure Raw Silk
+            - paragraph [ref=e48]: Rs. 45,000
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - img "Zahra Emerald Lehenga" [ref=e51]
+            - button "Quick View" [ref=e53]
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - heading "Zahra Emerald Lehenga" [level=3] [ref=e56]
+              - paragraph [ref=e57]: Velvet & Zardozi
+            - paragraph [ref=e58]: Rs. 120,000
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - img "Nur Blush Dupatta" [ref=e61]
+            - button "Quick View" [ref=e63]
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - heading "Nur Blush Dupatta" [level=3] [ref=e66]
+              - paragraph [ref=e67]: Sheer Organza
+            - paragraph [ref=e68]: Rs. 18,500
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - img "Shab Anarkali" [ref=e71]
+            - button "Quick View" [ref=e73]
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - heading "Shab Anarkali" [level=3] [ref=e76]
+              - paragraph [ref=e77]: Chiffon & Silver Thread
+            - paragraph [ref=e78]: Rs. 65,000
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - img "Rani Kurta Set" [ref=e81]
+            - button "Quick View" [ref=e83]
+          - generic [ref=e84]:
+            - generic [ref=e85]:
+              - heading "Rani Kurta Set" [level=3] [ref=e86]
+              - paragraph [ref=e87]: Cotton Silk
+            - paragraph [ref=e88]: Rs. 32,000
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - img "Khaak Sharara" [ref=e91]
+            - button "Quick View" [ref=e93]
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - heading "Khaak Sharara" [level=3] [ref=e96]
+              - paragraph [ref=e97]: Georgette
+            - paragraph [ref=e98]: Rs. 58,000
+      - button "Discover More" [ref=e100]
+  - contentinfo [ref=e101]:
+    - generic [ref=e102]:
+      - generic [ref=e103]: Rungsang
+      - generic [ref=e104]:
+        - link "The Craft" [ref=e105] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Shipping & Returns" [ref=e106] [cursor=pointer]:
+          - /url: /checkout
+        - link "Privacy Policy" [ref=e107] [cursor=pointer]:
+          - /url: "#"
+        - link "Contact Us" [ref=e108] [cursor=pointer]:
+          - /url: "#"
+      - paragraph [ref=e109]: © 2024 Rungsang Atelier. All Rights Reserved.

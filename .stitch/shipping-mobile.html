@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shipping &amp; Returns - The Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&amp;family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#e9e2d3",
+                      "inverse-on-surface": "#f8f0e1",
+                      "tertiary-container": "#757474",
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "on-background": "#1e1b13",
+                      "on-primary-fixed-variant": "#900038",
+                      "primary-container": "#da2c62",
+                      "secondary-fixed-dim": "#e9c176",
+                      "surface-container-low": "#fbf3e4",
+                      "tertiary": "#5c5c5c",
+                      "on-primary-container": "#fffbff",
+                      "surface-container-lowest": "#ffffff",
+                      "outline": "#8e6f73",
+                      "secondary-container": "#fed488",
+                      "secondary": "#775a19",
+                      "primary": "#b7034a",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#e4e2e1",
+                      "inverse-primary": "#ffb2be",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "surface": "#fff8ef",
+                      "surface-container-high": "#efe7d9",
+                      "background": "#fff8ef",
+                      "on-tertiary-container": "#fffcfb",
+                      "on-secondary-fixed": "#261900",
+                      "on-secondary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "outline-variant": "#e2bec2",
+                      "surface-tint": "#bb094c",
+                      "surface-container-highest": "#e9e2d3",
+                      "on-surface-variant": "#5a4044",
+                      "surface-bright": "#fff8ef",
+                      "on-primary-fixed": "#400014",
+                      "secondary-fixed": "#ffdea5",
+                      "primary-fixed": "#ffd9de",
+                      "on-secondary-container": "#785a1a",
+                      "surface-container": "#f5edde",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#343026",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#e1d9cb",
+                      "on-surface": "#1e1b13",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed-dim": "#ffb2be"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                "safe-bottom": "env(safe-area-inset-bottom)"
+              },
+              "fontFamily": {
+                      "headline": [
+                              "Noto Serif"
+                      ],
+                      "body": [
+                              "Manrope"
+                      ],
+                      "label": [
+                              "Manrope"
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Noto Serif', serif; }
+        .font-brand { font-family: 'Mea Culpa', cursive; }
+        
+        /* Utility for hiding scrollbar but allowing scroll */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0px_10px_30px_rgba(30,27,19,0.04)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<button aria-label="Menu" class="text-[#EF3D70] dark:text-[#EF3D70] hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Mea_Culpa'] text-3xl text-[#1e1b13] dark:text-[#fff8ef] text-center w-full absolute left-0 -z-10 pointer-events-none">The Atelier</h1>
+<button aria-label="Shopping Bag" class="text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-6 flex flex-col gap-12">
+<!-- Page Hero -->
+<section class="flex flex-col gap-4 text-center">
+<h2 class="font-headline text-3xl font-semibold tracking-tight text-on-surface">Shipping &amp; Returns</h2>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed max-w-md mx-auto">
+                Dedicated to ensuring your Rungsang pieces arrive with the same care they were crafted. Review our policies below.
+            </p>
+</section>
+<!-- Image Banner -->
+<div class="w-full h-48 bg-surface-container-lowest rounded overflow-hidden relative shadow-[0px_20px_50px_rgba(30,27,19,0.06)]">
+<img alt="Beautifully packaged luxury clothing box with silk ribbon on a marble table" class="w-full h-full object-cover object-center opacity-90 mix-blend-multiply" data-alt="Beautifully packaged luxury clothing box with silk ribbon on a marble table with soft warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYs3YUcI5WJ82sT1PDv3lemq_nIG5_TNQnuw2Ygs2BzIfTYmmqAA9mosTIGHCTzoDtLZFXQJH1ZtuWHuKKyAcaGlJacoy6tcPEt4mgBx9M4zry11kgFsP2GMcnGO0UuJXFWU4WmhyJO8Vs51dNQgrWAvYnlR0wQhdrULvTNlmeKo7VGHNrY4242cpceW5X_tVmM7QtO_wDaLBb-Ewle1F_5wycrdTJavj0dStTxdUNSUl8cdw0tb0jJsLuBUNxardtjnSY-L-NXEo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+</div>
+<!-- Policy Content: Shipping -->
+<section class="flex flex-col gap-6 bg-surface-container-low p-6 rounded relative overflow-hidden">
+<!-- Decorative elements -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/5 rounded-full blur-2xl"></div>
+<div class="flex items-center gap-3 z-10">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="local_shipping" data-weight="fill">local_shipping</span>
+<h3 class="font-headline text-xl font-semibold text-on-surface">Shipping Information</h3>
+</div>
+<div class="flex flex-col gap-6 z-10">
+<div class="flex flex-col gap-2">
+<h4 class="font-body font-semibold text-on-surface text-sm uppercase tracking-widest">Domestic Delivery</h4>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                         Standard delivery within Pakistan takes 3-5 business days. Expedited next-day delivery is available for major metropolitan areas.
+                     </p>
+<p class="font-body text-primary font-medium text-sm mt-1">Complimentary standard shipping on orders over PKR 25,000.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-body font-semibold text-on-surface text-sm uppercase tracking-widest">International Atelier</h4>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                         We ship globally via DHL Express. Delivery times vary by region, typically 5-10 business days. Customs duties are the responsibility of the client.
+                     </p>
+</div>
+</div>
+</section>
+<!-- Policy Content: Returns -->
+<section class="flex flex-col gap-6 bg-surface-container-low p-6 rounded relative overflow-hidden">
+<!-- Decorative elements -->
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary/5 rounded-full blur-3xl"></div>
+<div class="flex items-center gap-3 z-10">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="assignment_return" data-weight="fill">assignment_return</span>
+<h3 class="font-headline text-xl font-semibold text-on-surface">Returns &amp; Exchanges</h3>
+</div>
+<div class="flex flex-col gap-6 z-10">
+<div class="flex flex-col gap-2">
+<h4 class="font-body font-semibold text-on-surface text-sm uppercase tracking-widest">The 14-Day Promise</h4>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                         We accept returns within 14 days of delivery for unworn, unwashed items with all original tags and atelier packaging intact.
+                     </p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-body font-semibold text-on-surface text-sm uppercase tracking-widest">Bespoke Pieces</h4>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">
+                         Custom-fitted or personalized items are meticulously crafted to your specifications and are therefore ineligible for return or exchange.
+                     </p>
+</div>
+<button class="mt-4 bg-primary text-on-primary font-body font-medium py-3 px-6 rounded DEFAULT shadow-sm hover:opacity-90 transition-opacity w-full text-center">
+                     Initiate a Return
+                 </button>
+</div>
+</section>
+<!-- Contact Support -->
+<section class="flex flex-col items-center text-center gap-4 py-8">
+<h3 class="font-headline text-lg text-on-surface">Require Assistance?</h3>
+<p class="font-body text-on-surface-variant text-sm max-w-xs">
+                Our concierge team is available to assist you with tracking or return queries.
+            </p>
+<a class="font-body text-secondary hover:bg-surface-container-high px-4 py-2 rounded transition-colors text-sm font-medium" href="#">
+                Contact Concierge
+            </a>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-[#fff8ef]/90 dark:bg-[#1e1b13]/90 backdrop-blur-lg fixed bottom-0 w-full z-50 rounded-t-xl border-t border-[#e2bec2]/20 shadow-[0px_-10px_40px_rgba(30,27,19,0.05)] md:hidden">
+<div class="flex justify-around items-center pt-3 pb-safe-bottom w-full">
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/40 dark:text-[#fff8ef]/40 hover:text-[#EF3D70]/80 transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest">Atelier</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/40 dark:text-[#fff8ef]/40 hover:text-[#EF3D70]/80 transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform" data-icon="explore">explore</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest">Discover</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/40 dark:text-[#fff8ef]/40 hover:text-[#EF3D70]/80 transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform" data-icon="lock">lock</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest">Bag</span>
+</a>
+<!-- Using Account as active to roughly map to settings/policies area -->
+<a class="flex flex-col items-center justify-center text-[#EF3D70] scale-110 transition-transform translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase tracking-widest">Account</span>
+</a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-[#efe7d9] dark:bg-[#15130d] w-full mt-auto mb-16 md:mb-0">
+<div class="flex flex-col items-center text-center px-10 py-16 gap-6 w-full">
+<div class="font-['Mea_Culpa'] text-xl text-[#1e1b13]">The Atelier</div>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="font-['Manrope'] text-xs tracking-wide leading-loose text-[#1e1b13]/50 dark:text-[#fff8ef]/50 hover:text-[#EF3D70] transition-colors" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-xs tracking-wide leading-loose text-[#1e1b13]/50 dark:text-[#fff8ef]/50 hover:text-[#EF3D70] transition-colors" href="#">Accessibility</a>
+<a class="font-['Manrope'] text-xs tracking-wide leading-loose text-[#1e1b13]/50 dark:text-[#fff8ef]/50 hover:text-[#EF3D70] transition-colors" href="#">Cookie Policy</a>
+</div>
+<div class="font-['Manrope'] text-xs tracking-wide leading-loose text-[#775a19]">
+                © 2024 The Modern Atelier. Pakistan's Heritage, Redefined.
+            </div>
+</div>
+</footer>
+</body></html>

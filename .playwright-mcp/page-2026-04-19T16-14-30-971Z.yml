@@ -1,0 +1,59 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - img "Custom hero image" [ref=e25]
+        - generic [ref=e28]:
+          - heading "Bespoke Elegance" [level=1] [ref=e29]
+          - paragraph [ref=e30]: Crafting your narrative in silk and thread. Each piece is a unique dialogue between heritage and personal expression.
+          - button "Book a Consultation" [ref=e31]
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]: "Filter by Occasion:"
+          - button "All" [ref=e36]
+          - button "Bridal" [ref=e37]
+          - button "Festive" [ref=e38]
+          - button "Evening" [ref=e39]
+        - generic [ref=e40]:
+          - generic [ref=e41]: "Fabric:"
+          - generic [ref=e42]:
+            - combobox "Fabric:" [ref=e43]:
+              - option "Raw Silk" [selected]
+              - option "Chiffon"
+              - option "Velvet"
+              - option "Organza"
+            - img
+    - contentinfo [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e47]: Rungsang
+        - generic [ref=e48]:
+          - link "Gallery" [ref=e49] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e50] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e51] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e52] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e53]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e59] [cursor=pointer]:
+    - img [ref=e60]
+  - alert [ref=e63]

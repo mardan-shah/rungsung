@@ -1,0 +1,26 @@
+- generic [active] [ref=e1]:
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e6]: Rungsang Admin
+        - heading "Protected access for the atelier team." [level=1] [ref=e7]:
+          - text: Protected access
+          - text: for the atelier team.
+        - paragraph [ref=e8]: Inventory, storefront controls, email templates, and client communications are locked behind an expiring admin session.
+      - generic [ref=e9]:
+        - paragraph [ref=e10]: Admin Sign In
+        - heading "Welcome back" [level=2] [ref=e11]
+        - paragraph [ref=e12]: Sessions expire after 30 minutes of inactivity and refresh automatically while the admin area is in use.
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - text: Admin Email
+            - textbox "Admin Email" [ref=e16]
+          - generic [ref=e17]:
+            - text: Password
+            - textbox "Password" [ref=e18]
+          - button "Sign In" [ref=e19]:
+            - img [ref=e20]
+            - text: Sign In
+  - button "Open Next.js Dev Tools" [ref=e29] [cursor=pointer]:
+    - img [ref=e30]
+  - alert [ref=e33]

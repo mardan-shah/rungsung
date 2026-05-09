@@ -1,0 +1,68 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: Commitment to Care
+          - heading "Shipping & Returns" [level=1] [ref=e26]
+          - paragraph [ref=e27]: We approach the delivery and return of our garments with the same meticulous attention to detail as their creation. Every piece is handled as a work of art.
+        - generic [ref=e28]:
+          - img "Elegant South Asian woman wearing a luxurious ivory silk kurta" [ref=e31]
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - img "Kurta embroidery detail" [ref=e35]
+              - img "Kurta back view" [ref=e37]
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - generic [ref=e40]:
+                  - heading "Artisan Delivery" [level=2] [ref=e41]
+                  - paragraph [ref=e42]: Domestic Carriage complimentary above PKR 25,000. Each order is hand-packed with ceremonial care, wrapped in tissue and ribbon before dispatch.
+                - generic [ref=e43]:
+                  - heading "Global Reach" [level=3] [ref=e44]
+                  - paragraph [ref=e45]: We partner with premium couriers for international deliveries. Duties and taxes are calculated at checkout for a smoother arrival.
+              - generic [ref=e46]:
+                - generic [ref=e47]:
+                  - heading "Return Philosophy" [level=2] [ref=e48]
+                  - paragraph [ref=e49]: Bespoke and custom garments are final sale. Ready-to-wear pieces may be returned within seven days in unworn condition with original packaging.
+                - generic [ref=e50]:
+                  - heading "The Exchange Ritual" [level=3] [ref=e51]
+                  - list [ref=e52]:
+                    - listitem [ref=e53]: I. Notify our concierge using the form below.
+                    - listitem [ref=e54]: II. Securely package using the original wrap materials.
+                    - listitem [ref=e55]: III. We provide a guided collection or drop-off note.
+                  - link "Contact Concierge" [ref=e56] [cursor=pointer]:
+                    - /url: /contact-us
+    - contentinfo [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]: Rungsang
+        - generic [ref=e60]:
+          - link "Gallery" [ref=e61] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e62] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e63] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e64] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e65]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e71] [cursor=pointer]:
+    - img [ref=e72]
+  - alert [ref=e75]

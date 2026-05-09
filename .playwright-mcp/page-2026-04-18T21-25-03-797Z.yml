@@ -1,0 +1,202 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "R Rungsang" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: R
+        - generic [ref=e7]: Rungsang
+      - navigation [ref=e8]:
+        - link "Atelier Story" [ref=e9] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e10] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom" [ref=e11] [cursor=pointer]:
+          - /url: /custom
+        - link "Gallery" [ref=e12] [cursor=pointer]:
+          - /url: /gallery
+      - generic [ref=e13]:
+        - link "Admin" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bespoke Inquiry" [ref=e15] [cursor=pointer]:
+          - /url: /custom
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Rungsang Couture House
+          - generic [ref=e23]:
+            - generic [ref=e24]: Rungsang
+            - heading "Luxury couture shaped like an editorial atelier, not a product grid." [level=1] [ref=e25]
+          - paragraph [ref=e26]: Ready-to-wear for immediate refinement. Custom work for clients who want the silhouette, fit, and finish to feel individually composed.
+          - generic [ref=e27]:
+            - link "Explore Ready-to-Wear" [ref=e28] [cursor=pointer]:
+              - /url: /ready-to-wear
+            - link "Begin Custom Journey" [ref=e29] [cursor=pointer]:
+              - /url: /custom
+        - generic [ref=e31]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: The modern atelier
+            - generic [ref=e35]:
+              - paragraph [ref=e36]: A couture storefront built around atmosphere, fabric, and proportion.
+              - paragraph [ref=e37]: The first release focuses on a ceremonial ready-to-wear collection and a bespoke line guided by consultation.
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - text: Ready-to-Wear
+              - paragraph [ref=e40]: Immediate pieces, tailored presence.
+            - generic [ref=e41]:
+              - text: Custom
+              - paragraph [ref=e42]: Inquiry-led work for a more personal brief.
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - text: Design Direction
+          - generic [ref=e46]:
+            - heading "Every section needs one visual idea and one clear takeaway." [level=2] [ref=e47]
+            - paragraph [ref=e48]: The storefront should feel like a digital fitting room crossed with an editorial campaign, where the product is given breathing room and context.
+        - generic [ref=e49]:
+          - article [ref=e50]:
+            - paragraph [ref=e51]: Intentional asymmetry over boxed retail layouts
+          - article [ref=e52]:
+            - paragraph [ref=e53]: Warm paper surfaces instead of flat digital white
+          - article [ref=e54]:
+            - paragraph [ref=e55]: Product storytelling shaped around craft, fit, and fabric detail
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - paragraph [ref=e60]: Featured ready-to-wear
+            - heading "A first collection that reads with the calm of a luxury editorial." [level=2] [ref=e61]
+            - paragraph [ref=e62]: The listing page will load progressively, but the featured selection on home should feel concise and curated.
+          - link "View Collection" [ref=e63] [cursor=pointer]:
+            - /url: /ready-to-wear
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - article [ref=e66]:
+              - link "Rungsang homepage editorial composition Ready-to-Wear Ivory Zareen Ensemble 1 Rs 48,500 Ready-to-wear occasion piece Ceremony Limited run" [ref=e67] [cursor=pointer]:
+                - /url: /ready-to-wear/ivory-zareen-ensemble-1
+                - img "Rungsang homepage editorial composition" [ref=e69]
+                - generic [ref=e70]:
+                  - generic [ref=e71]:
+                    - generic [ref=e72]:
+                      - paragraph [ref=e73]: Ready-to-Wear
+                      - heading "Ivory Zareen Ensemble 1" [level=3] [ref=e74]
+                    - generic [ref=e75]: Rs 48,500
+                  - paragraph [ref=e76]: Ready-to-wear occasion piece
+                  - generic [ref=e77]:
+                    - generic [ref=e78]: Ceremony
+                    - generic [ref=e79]: Limited run
+            - article [ref=e80]:
+              - link "Custom gallery desktop placeholder Ready-to-Wear Noor Evening Column 5 Rs 61,300 Ready-to-wear occasion piece Ceremony Limited run" [ref=e81] [cursor=pointer]:
+                - /url: /ready-to-wear/noor-evening-column-5
+                - img "Custom gallery desktop placeholder" [ref=e83]
+                - generic [ref=e84]:
+                  - generic [ref=e85]:
+                    - generic [ref=e86]:
+                      - paragraph [ref=e87]: Ready-to-Wear
+                      - heading "Noor Evening Column 5" [level=3] [ref=e88]
+                    - generic [ref=e89]: Rs 61,300
+                  - paragraph [ref=e90]: Ready-to-wear occasion piece
+                  - generic [ref=e91]:
+                    - generic [ref=e92]: Ceremony
+                    - generic [ref=e93]: Limited run
+            - article [ref=e94]:
+              - link "Thank you page placeholder Ready-to-Wear Gulnaar Pleated Form 9 Rs 74,100 Ready-to-wear occasion piece Ceremony Limited run" [ref=e95] [cursor=pointer]:
+                - /url: /ready-to-wear/gulnaar-pleated-form-9
+                - img "Thank you page placeholder" [ref=e97]
+                - generic [ref=e98]:
+                  - generic [ref=e99]:
+                    - generic [ref=e100]:
+                      - paragraph [ref=e101]: Ready-to-Wear
+                      - heading "Gulnaar Pleated Form 9" [level=3] [ref=e102]
+                    - generic [ref=e103]: Rs 74,100
+                  - paragraph [ref=e104]: Ready-to-wear occasion piece
+                  - generic [ref=e105]:
+                    - generic [ref=e106]: Ceremony
+                    - generic [ref=e107]: Limited run
+            - article [ref=e108]:
+              - link "Ready to wear product detail screen placeholder Ready-to-Wear Ivory Zareen Ensemble 13 Rs 86,900 Ready-to-wear occasion piece Ceremony Limited run" [ref=e109] [cursor=pointer]:
+                - /url: /ready-to-wear/ivory-zareen-ensemble-13
+                - img "Ready to wear product detail screen placeholder" [ref=e111]
+                - generic [ref=e112]:
+                  - generic [ref=e113]:
+                    - generic [ref=e114]:
+                      - paragraph [ref=e115]: Ready-to-Wear
+                      - heading "Ivory Zareen Ensemble 13" [level=3] [ref=e116]
+                    - generic [ref=e117]: Rs 86,900
+                  - paragraph [ref=e118]: Ready-to-wear occasion piece
+                  - generic [ref=e119]:
+                    - generic [ref=e120]: Ceremony
+                    - generic [ref=e121]: Limited run
+            - article [ref=e122]:
+              - link "Checkout placeholder Ready-to-Wear Noor Evening Column 17 Rs 99,700 Ready-to-wear occasion piece Ceremony Limited run" [ref=e123] [cursor=pointer]:
+                - /url: /ready-to-wear/noor-evening-column-17
+                - img "Checkout placeholder" [ref=e125]
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - generic [ref=e128]:
+                      - paragraph [ref=e129]: Ready-to-Wear
+                      - heading "Noor Evening Column 17" [level=3] [ref=e130]
+                    - generic [ref=e131]: Rs 99,700
+                  - paragraph [ref=e132]: Ready-to-wear occasion piece
+                  - generic [ref=e133]:
+                    - generic [ref=e134]: Ceremony
+                    - generic [ref=e135]: Limited run
+            - article [ref=e136]:
+              - link "Ready to wear listing screen placeholder Ready-to-Wear Gulnaar Pleated Form 21 Rs 112,500 Ready-to-wear occasion piece Ceremony Limited run" [ref=e137] [cursor=pointer]:
+                - /url: /ready-to-wear/gulnaar-pleated-form-21
+                - img "Ready to wear listing screen placeholder" [ref=e139]
+                - generic [ref=e140]:
+                  - generic [ref=e141]:
+                    - generic [ref=e142]:
+                      - paragraph [ref=e143]: Ready-to-Wear
+                      - heading "Gulnaar Pleated Form 21" [level=3] [ref=e144]
+                    - generic [ref=e145]: Rs 112,500
+                  - paragraph [ref=e146]: Ready-to-wear occasion piece
+                  - generic [ref=e147]:
+                    - generic [ref=e148]: Ceremony
+                    - generic [ref=e149]: Limited run
+          - paragraph [ref=e151]: All pieces in this seeded catalog are currently visible.
+      - generic [ref=e153]:
+        - generic [ref=e155]:
+          - generic [ref=e156]: Custom couture
+          - paragraph [ref=e157]: Bespoke work should feel like a guided commission, not a generic product checkout.
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - paragraph [ref=e160]: Custom line
+            - heading "Lead with process, trust, and reference imagery." [level=2] [ref=e161]
+            - paragraph [ref=e162]: The custom section will route visitors into the gallery, then into design detail pages and inquiry-driven conversion.
+          - generic [ref=e163]:
+            - link "Browse Custom Gallery" [ref=e164] [cursor=pointer]:
+              - /url: /custom/gallery
+            - link "Read Atelier Story" [ref=e165] [cursor=pointer]:
+              - /url: /atelier-story
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - paragraph [ref=e169]: Gallery preview
+          - heading "Stitch screenshots are already wired in as temporary imagery." [level=2] [ref=e170]
+          - paragraph [ref=e171]: These are not final campaign assets, but they let us evaluate spacing, hierarchy, and scroll behavior under real image density.
+        - generic [ref=e172]:
+          - article [ref=e173]:
+            - paragraph [ref=e174]: craft
+            - heading "Editorial Frame 1" [level=2] [ref=e175]
+            - paragraph [ref=e176]: A warmer, slower visual note built around texture and silhouette.
+          - article [ref=e177]:
+            - paragraph [ref=e178]: campaign
+            - heading "Editorial Frame 2" [level=2] [ref=e179]
+            - paragraph [ref=e180]: Campaign-style composition used as a placeholder for Stitch-derived imagery.
+          - article [ref=e181]:
+            - paragraph [ref=e182]: custom
+            - heading "Editorial Frame 3" [level=2] [ref=e183]
+            - paragraph [ref=e184]: A warmer, slower visual note built around texture and silhouette.
+  - contentinfo [ref=e185]:
+    - generic [ref=e186]:
+      - generic [ref=e187]:
+        - paragraph [ref=e188]: Rungsang
+        - paragraph [ref=e189]: Couture-focused ready-to-wear and custom design, presented with the calm and depth of an editorial atelier.
+      - generic [ref=e190]:
+        - link "Atelier Story" [ref=e191] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e192] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom Gallery" [ref=e193] [cursor=pointer]:
+          - /url: /custom/gallery
+        - link "Gallery" [ref=e194] [cursor=pointer]:
+          - /url: /gallery

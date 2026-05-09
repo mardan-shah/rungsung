@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - The Modern Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#efe7d9",
+                        "inverse-primary": "#ffb2be",
+                        "surface-dim": "#e1d9cb",
+                        "secondary-fixed-dim": "#e9c176",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#fff8ef",
+                        "surface": "#fff8ef",
+                        "on-surface": "#1e1b13",
+                        "on-primary-container": "#fffbff",
+                        "primary-fixed": "#ffd9de",
+                        "surface-container": "#f5edde",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#900038",
+                        "tertiary": "#5c5c5c",
+                        "tertiary-fixed": "#e4e2e1",
+                        "primary-container": "#da2c62",
+                        "on-secondary-container": "#785a1a",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-container-low": "#fbf3e4",
+                        "surface-variant": "#e9e2d3",
+                        "primary": "#b7034a",
+                        "secondary-fixed": "#ffdea5",
+                        "surface-container-highest": "#e9e2d3",
+                        "background": "#fff8ef",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#ffb2be",
+                        "secondary-container": "#fed488",
+                        "outline": "#8e6f73",
+                        "on-tertiary-container": "#fffcfb",
+                        "inverse-surface": "#343026",
+                        "inverse-on-surface": "#f8f0e1",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#757474",
+                        "on-secondary-fixed": "#261900",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#e2bec2",
+                        "surface-tint": "#bb094c",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#400014",
+                        "on-background": "#1e1b13",
+                        "secondary": "#775a19",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#5a4044",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#c8c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fff8ef; color: #1e1b13; }
+        .font-mea-culpa { font-family: 'Mea Culpa', cursive; }
+        .font-noto { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex flex-col min-h-screen antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl docked full-width top-0 z-50 sticky shadow-[0px_20px_50px_rgba(30,27,19,0.04)] transition-all duration-300 border-b-0 border-[#e2bec2]/20">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<!-- Brand -->
+<a class="font-['Mea_Culpa'] text-3xl text-[#1e1b13] dark:text-[#fff8ef] hover:opacity-80 transition-opacity" href="#">
+                The Modern Atelier
+            </a>
+<!-- Navigation Links (Web) -->
+<div class="hidden md:flex space-x-12 items-center">
+<a class="font-body text-[#1e1b13] dark:text-[#fff8ef] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300 uppercase text-xs font-medium tracking-wide" href="#">
+                        Collections
+                    </a>
+<a class="font-body text-[#1e1b13] dark:text-[#fff8ef] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300 uppercase text-xs font-medium tracking-wide" href="#">
+                        Atelier
+                    </a>
+<a class="font-body text-[#1e1b13] dark:text-[#fff8ef] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300 uppercase text-xs font-medium tracking-wide" href="#">
+                        Heritage
+                    </a>
+<a class="font-body text-[#1e1b13] dark:text-[#fff8ef] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300 uppercase text-xs font-medium tracking-wide" href="#">
+                        Boutiques
+                    </a>
+<a class="font-body text-[#b7034a] border-b border-[#b7034a]/40 pb-1 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300 uppercase text-xs font-medium tracking-wide" href="#">
+                        Contact
+                    </a>
+</div>
+<!-- Actions -->
+<div class="flex items-center space-x-6">
+<button class="text-[#b7034a] dark:text-[#ef3d70] hover:opacity-80 transition-opacity scale-95 active:opacity-80 transition-transform flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="text-[#b7034a] dark:text-[#ef3d70] hover:opacity-80 transition-opacity scale-95 active:opacity-80 transition-transform flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col w-full">
+<!-- Hero Section -->
+<section class="w-full relative min-h-[409px] md:min-h-[512px] flex items-center justify-center bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-40">
+<img alt="Soft natural light casting shadows on textured cream walls in a high-end fashion atelier space" class="w-full h-full object-cover" data-alt="Soft natural light casting shadows on textured cream walls in a high-end fashion atelier space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMMaWRJk6HKQ1L2JHF21J9K9ONPsXw0RT4mHl7HdmXwXNIK0ZD36BehK118taaL8Qqgqc--GquQW2PNm4JoDMPwrvURPeI-Y4uOwntMn2XfEWPMt-KvZ4JWw943yOGOq0Wu7XR_gnnO6GRheCEEjDLL8ccwFvNUFAfb8LuWukHWJP7fYyzH-LR73zBqaSNthuKfHV1R_J4dAB8gQemajrSwsmtlWRfIBAZ8meoHWjIsxsyuXERrzo2O47qM55kBNfTEAG1HgMl6DY"/>
+<div class="absolute inset-0 bg-surface/60 backdrop-blur-sm"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl mx-auto pt-24 pb-16">
+<h1 class="font-headline text-4xl md:text-6xl lg:text-7xl text-on-surface mb-6 tracking-tight">Connect With Our Atelier</h1>
+<p class="font-body text-on-surface-variant text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                    Whether you seek an exquisite bespoke piece, a consultation on heritage fabrics, or simply wish to immerse yourself in our craft, we await your correspondence.
+                </p>
+</div>
+</section>
+<!-- Main Layout: Form & Info -->
+<section class="w-full max-w-[1600px] mx-auto px-6 md:px-12 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 relative z-20 -mt-12">
+<!-- Form Area (Left) -->
+<div class="lg:col-span-7 bg-surface p-8 md:p-12 shadow-[0px_20px_50px_rgba(30,27,19,0.06)] rounded-DEFAULT z-20">
+<div class="mb-12">
+<h2 class="font-headline text-3xl text-on-surface mb-2">Get in Touch</h2>
+<p class="font-body text-on-surface-variant">Send a message directly to our design consultants.</p>
+</div>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Name Input -->
+<div class="relative group">
+<input class="block w-full px-0 py-3 bg-transparent border-0 border-b border-outline-variant/40 text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent" id="name" name="name" placeholder="Full Name" type="text"/>
+<label class="absolute left-0 top-3 text-sm font-label text-on-surface-variant transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-primary peer-focus:font-medium peer-placeholder-shown:text-base peer-placeholder-shown:top-3 pointer-events-none uppercase tracking-wider" for="name">Name</label>
+</div>
+<!-- Email Input -->
+<div class="relative group">
+<input class="block w-full px-0 py-3 bg-transparent border-0 border-b border-outline-variant/40 text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent" id="email" name="email" placeholder="Email Address" type="email"/>
+<label class="absolute left-0 top-3 text-sm font-label text-on-surface-variant transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-primary peer-focus:font-medium peer-placeholder-shown:text-base peer-placeholder-shown:top-3 pointer-events-none uppercase tracking-wider" for="email">Email Address</label>
+</div>
+</div>
+<!-- Subject Input -->
+<div class="relative group">
+<input class="block w-full px-0 py-3 bg-transparent border-0 border-b border-outline-variant/40 text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent" id="subject" name="subject" placeholder="Subject" type="text"/>
+<label class="absolute left-0 top-3 text-sm font-label text-on-surface-variant transition-all peer-focus:-top-4 peer-focus:text-xs peer-focus:text-primary peer-focus:font-medium peer-placeholder-shown:text-base peer-placeholder-shown:top-3 pointer-events-none uppercase tracking-wider" for="subject">Subject Inquiry</label>
+</div>
+<!-- Message Textarea -->
+<div class="relative group pt-4">
+<textarea class="block w-full px-0 py-3 bg-transparent border-0 border-b border-outline-variant/40 text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent resize-none" id="message" name="message" placeholder="Your Message" rows="5"></textarea>
+<label class="absolute left-0 top-4 text-sm font-label text-on-surface-variant transition-all peer-focus:-top-3 peer-focus:text-xs peer-focus:text-primary peer-focus:font-medium peer-placeholder-shown:text-base peer-placeholder-shown:top-6 pointer-events-none uppercase tracking-wider" for="message">Your Message</label>
+</div>
+<button class="mt-8 bg-primary text-on-primary font-label uppercase tracking-widest text-xs px-10 py-4 rounded-DEFAULT hover:bg-primary-container transition-colors duration-300 w-full md:w-auto" type="button">
+                        Send Inquiry
+                    </button>
+</form>
+</div>
+<!-- Info Area (Right) -->
+<div class="lg:col-span-5 flex flex-col space-y-16 lg:pl-12 pt-12 lg:pt-0">
+<!-- Visit Atelier -->
+<div class="space-y-6">
+<h3 class="font-headline text-2xl text-on-surface border-b border-outline-variant/20 pb-4 inline-block">Visit the Atelier</h3>
+<div class="space-y-4 font-body text-on-surface-variant text-sm leading-relaxed">
+<p class="font-medium text-on-surface">The Modern Atelier Flagship</p>
+<p>124 Heritage Silk Road<br/>
+                           Artisan District, Lahore 54000<br/>
+                           Pakistan</p>
+<div class="pt-4">
+<p class="font-medium text-on-surface uppercase text-xs tracking-wider mb-2">Opening Hours</p>
+<p>Monday – Friday: 10:00 AM – 7:00 PM</p>
+<p>Saturday: 11:00 AM – 5:00 PM</p>
+<p>Sunday: By Private Appointment Only</p>
+</div>
+</div>
+</div>
+<!-- Bespoke -->
+<div class="space-y-6">
+<h3 class="font-headline text-2xl text-on-surface border-b border-outline-variant/20 pb-4 inline-block">Bespoke Inquiries</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed mb-6">
+                        For custom bridal wear, exclusive fabric viewing, or private consultations, please reach out to our senior artisans directly.
+                    </p>
+<div class="flex flex-col space-y-4">
+<a class="group flex items-center space-x-4 p-4 bg-surface-container-low rounded-DEFAULT hover:bg-surface-container-high transition-colors" href="#">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-xl">forum</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-wider text-on-surface font-medium">WhatsApp</p>
+<p class="font-body text-sm text-on-surface-variant group-hover:text-primary transition-colors">+92 300 1234567</p>
+</div>
+</a>
+<a class="group flex items-center space-x-4 p-4 bg-surface-container-low rounded-DEFAULT hover:bg-surface-container-high transition-colors" href="#">
+<div class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-xl">mail</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-wider text-on-surface font-medium">Email Bespoke</p>
+<p class="font-body text-sm text-on-surface-variant group-hover:text-primary transition-colors">bespoke@themodernatelier.com</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Ambient Image Section -->
+<section class="w-full h-64 md:h-96 relative mt-auto bg-surface-container-low overflow-hidden">
+<img alt="Close up detail of rich burgundy silk fabric draped elegantly with soft lighting highlighting the texture" class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="Close up detail of rich burgundy silk fabric draped elegantly with soft lighting highlighting the texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaWqJuqFfx9JYGy4SX9Z5cCjA9RgOYSIaE3UyZiZ4m1HxVcHSmAl_4zxj8vF3sSSQalVCg2wYY6VONmmodBLDGJ4zeO0HgHcCdtQaY5uMI56A01UMAfg3PqmEOH7FBg9YXjfYCtODwp6vBbzH9HrqxIRGWVcvoaFxzo12G6VyVtYy-a3-TTCgmQPJzs5a9OvIfv8zILlc1_Z3olEVJeOqdFPtiHZqnEgx_zDq80QSk17pglYn8I5-JtWZeDCDMfn83LAF_ViDFklU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fbf3e4] dark:bg-[#15130d] w-full mt-auto flex flex-col md:flex-row justify-between items-center px-12 py-16 border-t border-[#e2bec2]/20 tonal-shift-top">
+<!-- Brand Logo -->
+<div class="mb-8 md:mb-0">
+<span class="font-['Mea_Culpa'] text-2xl text-[#775a19]">
+                The Modern Atelier
+            </span>
+</div>
+<!-- Links -->
+<div class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4 mb-8 md:mb-0">
+<a class="font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#b7034a] transition-colors duration-300 opacity-100 hover:opacity-80" href="#">
+                    Sustainability
+                </a>
+<a class="font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#b7034a] transition-colors duration-300 opacity-100 hover:opacity-80" href="#">
+                    Shipping &amp; Returns
+                </a>
+<a class="font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#b7034a] transition-colors duration-300 opacity-100 hover:opacity-80" href="#">
+                    Privacy Policy
+                </a>
+<a class="font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-[#1e1b13]/60 dark:text-[#fff8ef]/60 hover:text-[#b7034a] transition-colors duration-300 opacity-100 hover:opacity-80" href="#">
+                    Terms of Service
+                </a>
+</div>
+<!-- Copyright -->
+<div class="text-center md:text-right">
+<p class="font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-[#1e1b13]/60 dark:text-[#fff8ef]/60">
+                © 2024 The Modern Atelier. All Rights Reserved.
+            </p>
+</div>
+</footer>
+</body></html>

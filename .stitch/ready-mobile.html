@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rungsang - Ready-to-Wear</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#e1d9cb",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-container": "#785a1a",
+                        "surface-bright": "#fff8ef",
+                        "on-secondary-fixed": "#261900",
+                        "secondary-fixed": "#ffdea5",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-container": "#fffbff",
+                        "primary-container": "#da2c62",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ffb2be",
+                        "surface-container-high": "#efe7d9",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "on-primary-fixed-variant": "#900038",
+                        "on-surface": "#1e1b13",
+                        "surface-container-low": "#fbf3e4",
+                        "secondary-container": "#fed488",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#400014",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-surface-variant": "#5a4044",
+                        "primary-fixed-dim": "#ffb2be",
+                        "outline": "#8e6f73",
+                        "inverse-on-surface": "#f8f0e1",
+                        "surface-container": "#f5edde",
+                        "surface-variant": "#e9e2d3",
+                        "on-background": "#1e1b13",
+                        "background": "#fff8ef",
+                        "primary": "#b7034a",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "outline-variant": "#e2bec2",
+                        "on-error-container": "#93000a",
+                        "secondary": "#775a19",
+                        "primary-fixed": "#ffd9de",
+                        "tertiary-container": "#757474",
+                        "secondary-fixed-dim": "#e9c176",
+                        "inverse-surface": "#343026",
+                        "surface-tint": "#bb094c",
+                        "tertiary": "#5c5c5c",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fff8ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fff8ef; color: #1e1b13; }
+        .font-headline { font-family: 'Noto Serif', serif; }
+        .font-brand { font-family: 'Mea Culpa', cursive; }
+        
+        /* Hide scrollbar for horizontal scroll areas */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 shadow-sm dark:shadow-none bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl no-border bg-gradient-to-b from-[#fbf3e4] to-transparent flex justify-between items-center px-6 h-20 w-full">
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Mea_Culpa'] text-3xl text-[#ef3d70] tracking-wide">Rungsang</h1>
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-20 px-4 md:px-8 max-w-7xl mx-auto w-full">
+<!-- Page Header -->
+<div class="mb-8 text-center space-y-2 mt-4">
+<h2 class="font-headline text-3xl md:text-4xl text-on-surface">Ready-to-Wear</h2>
+<p class="font-body text-on-surface-variant text-sm max-w-md mx-auto">Discover the essence of modern elegance. Pieces designed for the contemporary atelier.</p>
+</div>
+<!-- Filters (Horizontal Scroll) -->
+<div class="mb-10 -mx-4 px-4 overflow-x-auto no-scrollbar">
+<div class="flex space-x-4 min-w-max pb-4">
+<button class="px-6 py-2 rounded bg-surface-container-highest text-on-surface font-label text-sm tracking-wide shadow-[0px_4px_10px_rgba(30,27,19,0.03)] border border-outline-variant/20">All Pieces</button>
+<button class="px-6 py-2 rounded bg-surface text-on-surface-variant font-label text-sm tracking-wide border border-outline-variant/40 hover:bg-surface-container-low transition-colors">Dresses</button>
+<button class="px-6 py-2 rounded bg-surface text-on-surface-variant font-label text-sm tracking-wide border border-outline-variant/40 hover:bg-surface-container-low transition-colors">Separates</button>
+<button class="px-6 py-2 rounded bg-surface text-on-surface-variant font-label text-sm tracking-wide border border-outline-variant/40 hover:bg-surface-container-low transition-colors">Outerwear</button>
+<button class="px-6 py-2 rounded bg-surface text-on-surface-variant font-label text-sm tracking-wide border border-outline-variant/40 hover:bg-surface-container-low transition-colors">Evening</button>
+</div>
+</div>
+<!-- Product Grid (Asymmetric Editorial Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-16">
+<!-- Product 1: Hero-ish (Tall) -->
+<article class="group cursor-pointer col-span-1 md:col-span-2 lg:col-span-1">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low rounded overflow-hidden mb-4">
+<img alt="The Silk Midi in Rosewood" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Fashion editorial photography of a woman wearing a flowing silk midi dress in deep rosewood pink, soft natural lighting, minimalist studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB944HA5AP-32Zel1bzKtkxWqCaj9pkPRmfZH3mJ0VIWZaIt1K6c0UQMcJOD4WzoECgr8JCjGTmSYruAWGki7Yqsax8PE103lkZb4DOBPqXgO3NnDwqS9WVmHvuyfQwOWM8Lx-21nuH2yGX8Ddxhh4WeZpv-x4cuhkoGH4AKd_rcFsiKJS1P1NibK0TSeaV5DjiJLUC31MMoTChKPZ6aLB0-oG_JgJ_9CRwi75LGV-z8jNNieM1FMCX1nJ-AJVBqub0fpbqrIXggvQ"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-surface/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-sm" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<div class="flex justify-between items-start mt-4">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-tight">The Silk Midi</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Rosewood</p>
+</div>
+<span class="font-body text-sm font-medium text-on-surface">$450</span>
+</div>
+</article>
+<!-- Product 2: Standard -->
+<article class="group cursor-pointer">
+<div class="relative w-full aspect-square md:aspect-[4/5] bg-surface-container-low rounded overflow-hidden mb-4">
+<img alt="Tailored Linen Blazer" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Close up of a tailored cream linen blazer on a hanger, detailed fabric texture, soft warm lighting, heritage aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbruaCsiuplycAGG2BjvBkk5NWcNgeRA6Q3AqL2MbLJEt5c9q1Bx4yzANfqbkVyCz4wdgm86-M4O4TZsHIZfiqmB4u-TzbPwRb-d0V-7Ov18tiYJ34z5MFxFlpV4pQmBTqX7wO_5ZyuWggsjEZ4iP3PEiqet4-Qp538liBb0JwXs7-62d32T6Lgs0z3XRmUFVQSizr7FOQ8NUlYs-lbE0x202TEa6q0Pcxd8QqMRPSw70ohse_vfzOwgL3qJqTHTzpIVdemgbmxc4"/>
+<div class="absolute top-4 left-4 px-2 py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-sm">
+<span class="font-label text-[10px] tracking-widest uppercase text-primary">New</span>
+</div>
+</div>
+<div class="flex justify-between items-start mt-4">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-tight">Heritage Blazer</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Ivory Linen</p>
+</div>
+<span class="font-body text-sm font-medium text-on-surface">$680</span>
+</div>
+</article>
+<!-- Product 3: Standard -->
+<article class="group cursor-pointer">
+<div class="relative w-full aspect-square md:aspect-[4/5] bg-surface-container-low rounded overflow-hidden mb-4">
+<img alt="Pleated Chiffon Skirt" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Detail shot of a flowing pleated chiffon skirt in soft charcoal grey catching the wind, moody dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIihJfV-VCnsppSe2IkZsjd6G62eGBPQuyUsKVfiSx16oj2s7SsfCTSo4JRREUKoaa5ZUqXUOxAuZl3fwG6R3nyEROkyhdmZkTOXq5op4vMuWZ2gs0yJu4t91Bp6-KX8CHwCwil6jlKajeDtaQh22vuj0yxELy1vkxfRXJuDMcVfhgVNUFxju03Pl9LuMJB9pIHX-MzVi6qJN990hYLoEBrK75xda8_a7BogCs3XqFxopJCipFZPUPdem4KN90nPFJgaMCHREzKIE"/>
+</div>
+<div class="flex justify-between items-start mt-4">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-tight">Atelier Skirt</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Charcoal Chiffon</p>
+</div>
+<span class="font-body text-sm font-medium text-on-surface">$320</span>
+</div>
+</article>
+<!-- Editorial Break Card -->
+<div class="col-span-1 md:col-span-2 lg:col-span-3 bg-surface-container-low rounded-lg p-8 md:p-16 flex flex-col md:flex-row items-center gap-8 md:gap-16 my-8">
+<div class="w-full md:w-1/2 order-2 md:order-1 text-center md:text-left space-y-6">
+<span class="font-label text-xs tracking-[0.2em] uppercase text-secondary">The Collection Focus</span>
+<h3 class="font-headline text-2xl md:text-3xl text-on-surface">Fluidity in Motion</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                        Embracing the natural drape of raw silk, this season's silhouettes are designed to move with the wearer. A study in effortless luxury and meticulous draping.
+                    </p>
+<button class="mt-4 font-label text-xs uppercase tracking-widest text-on-surface border-b border-outline-variant pb-1 hover:text-primary hover:border-primary transition-colors">Explore the Campaign</button>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2 aspect-video md:aspect-[4/3] rounded overflow-hidden">
+<img alt="Campaign Image" class="object-cover w-full h-full" data-alt="Editorial fashion photography showing two models in flowing silk garments against a textured plaster wall, warm natural sunlight creating deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVne5YxXI4SpN_3OG8Ezt-qte_iaL2sPPS7y0JtLYopRofF_zFgVfD58BbTarytLPpNtn_TxW05FS6c4EBJTKUjuoyg6s9_vbo5P2LxwWgPr1L0Jgetevmcg2-sbK_LiI5FncvFPYQMdQIHgqmOWp5Z61aJf9XmPGJ-PQCdDIzmudte6XaTSJDn5QnF9jUQ3xoO6AT60hi2e0BNXZ5kw38jJtxY2tuG2itMMVzjgNaFRylXoa6Nol4NyW3wmEdfIjsAt_EvPm8euk"/>
+</div>
+</div>
+<!-- Product 4: Standard -->
+<article class="group cursor-pointer">
+<div class="relative w-full aspect-square md:aspect-[4/5] bg-surface-container-low rounded overflow-hidden mb-4">
+<img alt="Embroidered Tunic" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="High quality flat lay of an ivory tunic with subtle gold thread embroidery details around the collar, placed on textured cream paper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFneUtNwoyOxbPf13EYVLhoVZcQk5eXGJdKYhZaln_4gL77kef7UwZjQdKU986PrTCLCb846Sji9vqMqnnHmZkeTSgjNQpg0OkzcJrW0NcNbjzKrTzp8C5J34A_R1ifryqHgWzEGor3zoXiSZfBq0f_V8pJyaQzZsfaCE5y6kLc_1XovINfFKI8dt0v083L5x7z1YpQS6OIwj7DsT7fDg0WjeoouT6MaUV5jwAHJiMsCghmVHgfqohTpfln0OUWmkrQCGjeLdE604"/>
+</div>
+<div class="flex justify-between items-start mt-4">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-tight">Threadwork Tunic</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Ivory &amp; Gold</p>
+</div>
+<span class="font-body text-sm font-medium text-on-surface">$280</span>
+</div>
+</article>
+<!-- Product 5: Standard -->
+<article class="group cursor-pointer">
+<div class="relative w-full aspect-[3/4] md:aspect-[4/5] bg-surface-container-low rounded overflow-hidden mb-4">
+<img alt="Wide Leg Trousers" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Model wearing wide leg flowing trousers in a deep olive green, standing elegantly, focus on the drape of the fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqKkHjVBIKbFS5fj5t0xU1Q0KrCf8KoDvqEnu5nX9V0Sn3RvQiuBHx0kWYJBYck6DvqCSVpjzvH_Q9UCsFYh3RcruzCXPGO9i5Jr9baFcWGSx0S9rFH5AvvCQGr6GUAlGBgyL3WSuZ5Ss9kAShlWLvtrZ9WRV0xl5mxK-XE3vocOsJT7HKF6eCy5HmTKAx--zv6QAu0DpKunPqAyHVw8qqtXp80eq_GR3cr-0vI6zbeBp-8A_8sBdurnjY_YP6LPMcX2A5susVCUQ"/>
+</div>
+<div class="flex justify-between items-start mt-4">
+<div>
+<h3 class="font-headline text-lg text-on-surface leading-tight">Draped Trousers</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Olive Silk</p>
+</div>
+<span class="font-body text-sm font-medium text-on-surface">$350</span>
+</div>
+</article>
+</div>
+<!-- Load More -->
+<div class="mt-20 flex justify-center">
+<button class="px-8 py-3 rounded bg-surface border border-outline-variant/40 text-on-surface font-label text-sm uppercase tracking-widest hover:bg-surface-container-low transition-colors">
+                Load More
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 mt-20 bg-[#fbf3e4] dark:bg-[#1a1811] border-t border-[#e2bec2]/20 flex flex-col items-center justify-center text-center space-y-4 shadow-none">
+<ul class="flex space-x-6 mb-2">
+<li><a class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60 hover:text-[#ef3d70] transition-colors" href="#">Privacy</a></li>
+<li><a class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60 hover:text-[#ef3d70] transition-colors" href="#">Terms</a></li>
+<li><a class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19]/60 hover:text-[#ef3d70] transition-colors" href="#">Shipping</a></li>
+</ul>
+<p class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19] dark:text-[#efe7d9]">© 2024 Rungsang. Crafted with Soul.</p>
+</footer>
+</body></html>

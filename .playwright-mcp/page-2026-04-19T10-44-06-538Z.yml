@@ -1,0 +1,81 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: Atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - generic [ref=e9]: Gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - img "Black and white close up of artisan hands meticulously stitching intricate patterns on dark fabric" [ref=e24]
+        - generic [ref=e26]:
+          - heading "The Atelier" [level=1] [ref=e27]
+          - paragraph [ref=e28]: Where heritage threads meet modern hands.
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "A Lineage of Needle & Thread" [level=2] [ref=e32]:
+            - text: A Lineage of
+            - text: Needle & Thread
+          - generic [ref=e33]:
+            - paragraph [ref=e34]: Our story does not begin in a boardroom, but in the sun-drenched courtyards of generations past. The rhythmic pull of thread through silk, the quiet concentration of the master dyer, these are the heartbeats of Rungsang.
+            - paragraph [ref=e35]: We honor the slow, deliberate process of creation. In a world of fleeting trends, the atelier stands as a sanctuary for techniques that demand patience and reward with enduring beauty.
+        - generic [ref=e37]:
+          - img "Warm vibrant color photo of rich pink and crimson silk fabrics draped elegantly" [ref=e39]
+          - img "Black and white macro shot of a needle piercing textured linen" [ref=e41]
+      - generic [ref=e43]:
+        - img [ref=e44]
+        - paragraph [ref=e47]: "\"True luxury is found in the imperfections of the human hand; it is the signature of the soul.\""
+        - paragraph [ref=e48]: Master Tailor, Rungsang
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - heading "The Masters" [level=2] [ref=e51]
+          - paragraph [ref=e52]: Behind every drape and silhouette are the custodians of our craft. Meet the hands that shape the atelier.
+        - generic [ref=e53]:
+          - article [ref=e54]:
+            - img "The Cutter" [ref=e56]
+            - heading "The Cutter" [level=3] [ref=e57]
+            - paragraph [ref=e58]: Pattern & Form
+            - paragraph [ref=e59]: Decades of instinct guide the shears, turning flat cloth into structured, breathing silhouettes.
+          - article [ref=e60]:
+            - img "The Embroiderer" [ref=e62]
+            - heading "The Embroiderer" [level=3] [ref=e63]
+            - paragraph [ref=e64]: Detail & Embellishment
+            - paragraph [ref=e65]: Painting with thread. Each motif is a meditation, woven seamlessly into the fabric's narrative.
+          - article [ref=e66]:
+            - img "The Dyer" [ref=e68]
+            - heading "The Dyer" [level=3] [ref=e69]
+            - paragraph [ref=e70]: Color & Alchemy
+            - paragraph [ref=e71]: Mastering the delicate balance of roots, bark, and minerals to achieve tones that pulse with life.
+      - generic [ref=e73]:
+        - img "Aerial view of raw cotton bolls and skeins of undyed silk threads" [ref=e75]
+        - generic [ref=e76]:
+          - heading "Rooted in Earth" [level=2] [ref=e77]
+          - paragraph [ref=e78]: Our commitment to craftsmanship extends beyond the final stitch. It begins with the soil. We source our raw materials, peace silks, organic cottons, and natural dyes directly from farming communities that respect the rhythm of the land.
+          - button "Explore Materials" [ref=e79]
+    - contentinfo [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]: Rungsang
+        - generic [ref=e83]:
+          - link "The Craft" [ref=e84] [cursor=pointer]:
+            - /url: "#"
+          - link "Shipping & Returns" [ref=e85] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy Policy" [ref=e86] [cursor=pointer]:
+            - /url: "#"
+          - link "Contact Us" [ref=e87] [cursor=pointer]:
+            - /url: "#"
+        - paragraph [ref=e88]: © 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e94] [cursor=pointer]:
+    - img [ref=e95]
+  - alert [ref=e98]

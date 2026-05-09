@@ -1,0 +1,9 @@
+[     117ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     349ms] [LOG] [Fast Refresh] done in 339ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     451ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    1174ms] [LOG] [Fast Refresh] done in 825ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    2963ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    3012ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    3449ms] [WARNING] Image with src "https://lh3.googleusercontent.com/aida-public/AB6AXuD3mwwNZKBRkfYMtPMeD0gGeYnEqSR-Fuvsy7_j7o15aNdLcPyPlhWQYhyLDDmF0MhVC1q-oAi8pMAMtTpn475FCcFmjX5WQla046fBA2CedsWqEH-ebKoukV9vafs4ZI-L1Z-G2Dm5fR0yQqjOpH-vKLwC37tqSiI_kKJ2JMRtfP7vWu2OltK13b2Le1MRSdllFeumqksjesuVJhRMvTm2Ky6Veg9nNk9DmkO9kvXU0QIAWh5ggN-H4VBi6TiOZJe3zlVveH1YJVA" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    3604ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431

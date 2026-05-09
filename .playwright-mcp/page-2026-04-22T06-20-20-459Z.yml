@@ -1,0 +1,62 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - heading "Ready to Wear" [level=1] [ref=e25]:
+            - text: Ready to
+            - text: Wear
+          - paragraph [ref=e26]: A curated selection of modern silhouettes rooted in traditional craftsmanship. Explore our latest everyday luxury pieces.
+        - img "Ready-to-wear hero image" [ref=e29]
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - link "All Collections" [ref=e34] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Festive" [ref=e35] [cursor=pointer]:
+            - /url: /ready-to-wear?category=festive
+          - link "Bridal" [ref=e36] [cursor=pointer]:
+            - /url: /ready-to-wear?category=bridal
+          - link "Casual" [ref=e37] [cursor=pointer]:
+            - /url: /ready-to-wear?category=casual
+          - link "Pret" [ref=e38] [cursor=pointer]:
+            - /url: /ready-to-wear?category=pret
+          - link "Atelier" [ref=e39] [cursor=pointer]:
+            - /url: /ready-to-wear?category=atelier
+        - 'button "Category: Festive" [ref=e40]':
+          - generic [ref=e41]: "Category: Festive"
+          - img [ref=e42]
+      - button "Discover More" [ref=e46]
+    - contentinfo [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: Rungsang
+        - generic [ref=e50]:
+          - link "Gallery" [ref=e51] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e52] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e53] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e54] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e55]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e61] [cursor=pointer]:
+    - img [ref=e62]
+  - alert [ref=e65]

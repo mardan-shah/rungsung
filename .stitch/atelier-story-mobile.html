@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Atelier Story - Rungsang</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;family=Mea+Culpa&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#e1d9cb",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-container": "#785a1a",
+                        "surface-bright": "#fff8ef",
+                        "on-secondary-fixed": "#261900",
+                        "secondary-fixed": "#ffdea5",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-container": "#fffbff",
+                        "primary-container": "#da2c62",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ffb2be",
+                        "surface-container-high": "#efe7d9",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "on-primary-fixed-variant": "#900038",
+                        "on-surface": "#1e1b13",
+                        "surface-container-low": "#fbf3e4",
+                        "secondary-container": "#fed488",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#400014",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-surface-variant": "#5a4044",
+                        "primary-fixed-dim": "#ffb2be",
+                        "outline": "#8e6f73",
+                        "inverse-on-surface": "#f8f0e1",
+                        "surface-container": "#f5edde",
+                        "surface-variant": "#e9e2d3",
+                        "on-background": "#1e1b13",
+                        "background": "#fff8ef",
+                        "primary": "#b7034a",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "outline-variant": "#e2bec2",
+                        "on-error-container": "#93000a",
+                        "secondary": "#775a19",
+                        "primary-fixed": "#ffd9de",
+                        "tertiary-container": "#757474",
+                        "secondary-fixed-dim": "#e9c176",
+                        "inverse-surface": "#343026",
+                        "surface-tint": "#bb094c",
+                        "tertiary": "#5c5c5c",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fff8ef"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"],
+                        "mea": ["Mea Culpa", "cursive"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+<!-- TopAppBar Component -->
+<header class="fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl shadow-sm dark:shadow-none no-border bg-gradient-to-b from-[#fbf3e4] to-transparent">
+<div class="flex justify-between items-center px-6 h-20 w-full">
+<button class="text-[#ef3d70] dark:text-[#ef3d70] hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-['Mea_Culpa'] text-3xl text-[#ef3d70] tracking-wide">Rungsang</div>
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<!-- Drawer Navigation (Hidden by default, structure provided based on JSON) -->
+<nav class="fixed inset-y-0 left-0 z-[60] transform -translate-x-full transition-transform duration-300 bg-[#fff8ef] dark:bg-[#1e1b13] h-full w-80 rounded-r-none shadow-2xl flex flex-col p-12 gap-6 tonal-shift bg-[#fbf3e4] dark:bg-[#2a261c] hidden md:hidden">
+<div class="font-['Mea_Culpa'] text-4xl text-[#ef3d70] mb-8">Rungsang</div>
+<ul class="flex flex-col gap-6 font-['Manrope'] tracking-[0.1em] uppercase text-sm">
+<li class="flex items-center gap-4 text-[#1e1b13] dark:text-[#fff8ef] hover:pl-2 transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+                Collections
+            </li>
+<li class="flex items-center gap-4 text-[#ef3d70] font-bold italic hover:pl-2 transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="brush">brush</span>
+                The Atelier
+            </li>
+<li class="flex items-center gap-4 text-[#1e1b13] dark:text-[#fff8ef] hover:pl-2 transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+                Heritage
+            </li>
+<li class="flex items-center gap-4 text-[#1e1b13] dark:text-[#fff8ef] hover:pl-2 transition-all duration-300 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+                Contact
+            </li>
+</ul>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20">
+<!-- Hero Section -->
+<section class="relative w-full h-[618px] min-h-[500px] bg-surface-container-low flex items-center justify-center overflow-hidden">
+<img alt="The Atelier Hero" class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="Close up of fine silk fabric being hand embroidered with gold threads in a warm, dimly lit atelier setting, showcasing rich textures and traditional craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-3DaAmdAOsb54PUv-eKk57mn5ZQ8FJCDyLbTUv1Szr-Vzafn3iBN9_0EQUfz9-kvObzfL33M8zSsUrryI8UbbgB2ao17mtR5iB0-T-_hIRXebrMAS9Zo7lUopex1SkgLfIXCN2mzVlPm4HiwgKULH7e93HUyb1BYklawxjCc3MQ2mxth4csBjtvNw8CxPjgc7XCYNSmuGFwNjM3wBZZsbW0MqtbsxGQP1smb4JdPUnnyMYsMp0vAQP3dixfpQz483M8bgEeSlPWI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent"></div>
+<div class="relative z-10 text-center px-6 max-w-lg mx-auto flex flex-col items-center">
+<h1 class="font-mea text-6xl text-primary mb-4 leading-tight drop-shadow-sm">The Atelier</h1>
+<p class="font-headline text-headline-lg text-on-surface font-medium leading-snug">Where Heritage Breathes</p>
+<div class="w-12 h-[1px] bg-primary/40 mt-8 mb-6"></div>
+<p class="font-body text-body-lg text-on-surface-variant font-light tracking-wide max-w-sm">
+                    Step into the sanctuary of our craft, where centuries-old techniques are preserved in every silken thread.
+                </p>
+</div>
+</section>
+<!-- The Masters Section (Asymmetric Layout) -->
+<section class="py-24 px-6 md:px-12 bg-surface">
+<div class="max-w-md mx-auto mb-16">
+<h2 class="font-headline text-headline-md text-on-surface mb-6 relative inline-block">
+                    The Hands That Tell Time
+                    <span class="absolute -bottom-2 left-0 w-1/3 h-[1px] bg-secondary/30"></span>
+</h2>
+<p class="font-body text-body-lg text-on-surface-variant leading-relaxed">
+                    Behind every garment lies a quiet devotion. Our master artisans, hailing from generations of weavers and embroiderers, form the heart of Rungsang. They do not merely sew; they sculpt with fabric.
+                </p>
+</div>
+<div class="flex flex-col gap-20 max-w-lg mx-auto">
+<!-- Master 1 -->
+<article class="flex flex-col gap-6">
+<div class="w-[85%] ml-auto bg-surface-container-high rounded relative shadow-[0px_20px_50px_rgba(30,27,19,0.06)] overflow-hidden aspect-[4/5]">
+<img alt="Master Weaver" class="w-full h-full object-cover" data-alt="Portrait of an elderly artisan in a softly lit workshop, focused intently on weaving intricate patterns on a traditional wooden loom, warm sepia tones, cinematic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy1sHSKF_P_OEpqAt7L2Ycd6RS7Fr9UL38-rmYXsCzxPoURc74Eyh9eFLQXUFJjYkhbFtkk6zqwNx2RIvM3RCfn07kBio94Qx2rm2C8bw8SqB6tfGi87aZpjt8sw68eqIQMN1gFQguSNSuVikrtKDqSFTFDbji9s_66fSkqaWEYuI7MwSUyCMOXZ4trMuKhA4jhzRZ9OyOVaqodvfRNilSY3uO5K-DKlmlaPncixsYY-pliy2mULI2gIRy3b_euW-SPHofMhiRquI"/>
+<!-- Heritage Overlay -->
+<div class="absolute inset-0 bg-surface-dim/20 border border-secondary/20 pointer-events-none"></div>
+</div>
+<div class="w-[90%] mr-auto pl-4">
+<span class="font-body text-label-md text-secondary tracking-widest uppercase mb-2 block">Master Weaver</span>
+<h3 class="font-headline text-xl text-on-surface mb-3">Tariq Mahmood</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            With over four decades at the loom, Tariq's hands know the tension of warp and weft by pure instinct. He specializes in reviving forgotten Jamawar motifs.
+                        </p>
+</div>
+</article>
+<!-- Master 2 -->
+<article class="flex flex-col gap-6">
+<div class="w-[85%] mr-auto bg-surface-container-lowest rounded relative shadow-[0px_20px_50px_rgba(30,27,19,0.06)] overflow-hidden aspect-[3/4]">
+<img alt="Master Embroiderer" class="w-full h-full object-cover" data-alt="Close up of a woman's hands skillfully applying delicate zardozi gold embroidery to rich velvet fabric, soft natural light streaming from a nearby window, emphasizing texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6CHqDcjWv4pfqlGcJBo4DIis-0Rb9qVtzgYl3LErVVQGp61--jv3SwIIqQIumKc65tAgNVc5QzmtmfVDRg71P4H4SmTfJqBqkuqqpTeZcNKZCXhnfXrd6a1BX6wx4L2sKuPlhB1PFsNSekrj8uiP4ASIYaRDBDtv92V9lYLYjry2WUOYYjC__4lZLYcUG06kJh2m7ARMtbMjZhXu3IPifVs-kwulUwScLlIR9HPMaxLv0mcVqvUyIVsTHJrP6tRXuQKOhP_7ZeXs"/>
+<!-- Heritage Overlay -->
+<div class="absolute inset-0 bg-surface-dim/20 border border-secondary/20 pointer-events-none"></div>
+</div>
+<div class="w-[90%] ml-auto pr-4 text-right">
+<span class="font-body text-label-md text-primary tracking-widest uppercase mb-2 block">Head Embroiderer</span>
+<h3 class="font-headline text-xl text-on-surface mb-3">Zainab Bibi</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            Zainab orchestrates our intricate Zardozi work. Her needle moves with a rhythm that has been passed down through her family since the Mughal era.
+                        </p>
+</div>
+</article>
+</div>
+</section>
+<!-- Process Section (Glassmorphism & Tonal Shift) -->
+<section class="py-24 bg-surface-container-low relative overflow-hidden">
+<div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="px-6 max-w-md mx-auto relative z-10">
+<div class="text-center mb-16">
+<h2 class="font-mea text-5xl text-primary mb-4">The Ritual</h2>
+<p class="font-headline text-lg text-on-surface">From Loom to Legacy</p>
+</div>
+<div class="space-y-12">
+<!-- Step 1 -->
+<div class="bg-surface/80 backdrop-blur-xl p-8 rounded shadow-[0px_10px_30px_rgba(30,27,19,0.04)] border border-outline-variant/20 flex flex-col gap-4 relative">
+<div class="absolute -left-3 -top-3 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center font-headline text-on-secondary-container text-sm">1</div>
+<h3 class="font-headline text-xl text-on-surface">Sourcing the Silk</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">We begin by selecting only the finest raw silks, ensuring the natural luster and strength required to hold our heavy embroideries.</p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface/80 backdrop-blur-xl p-8 rounded shadow-[0px_10px_30px_rgba(30,27,19,0.04)] border border-outline-variant/20 flex flex-col gap-4 relative ml-6">
+<div class="absolute -left-3 -top-3 w-8 h-8 rounded-full bg-surface-tint flex items-center justify-center font-headline text-on-primary text-sm">2</div>
+<h3 class="font-headline text-xl text-on-surface">The Dyeing Vat</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">Colors are custom-mixed in small batches. Our signature Rungsang Pink is achieved through a closely guarded blend of natural pigments.</p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface/80 backdrop-blur-xl p-8 rounded shadow-[0px_10px_30px_rgba(30,27,19,0.04)] border border-outline-variant/20 flex flex-col gap-4 relative ml-12">
+<div class="absolute -left-3 -top-3 w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center font-headline text-on-surface text-sm">3</div>
+<h3 class="font-headline text-xl text-on-surface">The Needle's Dance</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">It takes over 300 hours for a single bridal piece to complete its journey through our embroidery frames.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-6 bg-surface flex flex-col items-center justify-center text-center">
+<h2 class="font-headline text-2xl text-on-surface mb-6">Experience the Craft</h2>
+<p class="font-body text-body-lg text-on-surface-variant mb-10 max-w-xs">
+                Discover the finished pieces born from our Atelier's dedication.
+            </p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-body font-medium text-sm px-8 py-4 rounded shadow-sm hover:opacity-90 transition-opacity flex items-center gap-3">
+                Explore Collections
+                <span class="material-symbols-outlined" data-icon="arrow_forward" data-weight="fill" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full py-12 px-6 mt-20 bg-[#fbf3e4] dark:bg-[#1a1811] border-t border-[#e2bec2]/20 flex flex-col items-center justify-center text-center space-y-4">
+<ul class="flex gap-6 font-['Manrope'] text-[10px] tracking-widest uppercase">
+<li><a class="text-[#775a19]/60 hover:text-[#ef3d70] transition-colors" href="#">Privacy</a></li>
+<li><a class="text-[#775a19]/60 hover:text-[#ef3d70] transition-colors" href="#">Terms</a></li>
+<li><a class="text-[#775a19]/60 hover:text-[#ef3d70] transition-colors" href="#">Shipping</a></li>
+</ul>
+<p class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#775a19] dark:text-[#efe7d9]">
+            © 2024 Rungsang. Crafted with Soul.
+        </p>
+</footer>
+</body></html>

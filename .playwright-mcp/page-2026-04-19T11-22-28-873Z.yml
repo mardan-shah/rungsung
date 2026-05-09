@@ -1,0 +1,135 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - generic [ref=e10]:
+          - heading "Atelier Admin" [level=2] [ref=e11]
+          - paragraph [ref=e12]: Managing Heritage
+      - navigation [ref=e13]:
+        - link "Dashboard" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+          - img [ref=e15]
+          - generic [ref=e17]: Dashboard
+        - link "Orders" [ref=e18] [cursor=pointer]:
+          - /url: /admin/orders
+          - img [ref=e19]
+          - generic [ref=e22]: Orders
+        - link "Inventory" [ref=e23] [cursor=pointer]:
+          - /url: /admin/inventory
+          - img [ref=e24]
+          - generic [ref=e26]: Inventory
+        - link "Custom Designs" [ref=e27] [cursor=pointer]:
+          - /url: /admin/custom-designs
+          - img [ref=e28]
+          - generic [ref=e33]: Custom Designs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e35]
+          - generic [ref=e46]: Settings
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Brand Signature
+        - generic [ref=e49]: Rungsang
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Orders" [level=1] [ref=e53]
+          - paragraph [ref=e54]: Track fulfillment, appointment-linked orders, and couture client progress from one operating surface.
+        - button "Download Manifest" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Open Orders
+          - generic [ref=e59]: "142"
+          - paragraph [ref=e60]: 31 awaiting courier handoff
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Average Basket
+          - generic [ref=e63]: Rs. 78K
+          - paragraph [ref=e64]: Luxury bridal orders lead
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: Returns Pending
+          - generic [ref=e67]: "06"
+          - paragraph [ref=e68]: 2 exchanges need approval
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Order Board" [level=2] [ref=e72]
+          - table [ref=e74]:
+            - rowgroup [ref=e75]:
+              - row "Order Line Client Status Value Details" [ref=e76]:
+                - columnheader "Order" [ref=e77]
+                - columnheader "Line" [ref=e78]
+                - columnheader "Client" [ref=e79]
+                - columnheader "Status" [ref=e80]
+                - columnheader "Value" [ref=e81]
+                - columnheader "Details" [ref=e82]
+            - rowgroup [ref=e83]:
+              - row "#RS-1044 Luxury Pret Nadia A. In Progress Rs. 68,000 View client" [ref=e84]:
+                - cell "#RS-1044" [ref=e85]
+                - cell "Luxury Pret" [ref=e86]
+                - cell "Nadia A." [ref=e87]
+                - cell "In Progress" [ref=e88]:
+                  - combobox "#RS-1044 status" [ref=e89]:
+                    - option "In Progress" [selected]
+                    - option "In Shipment"
+                    - option "Delivered"
+                    - option "Cancelled"
+                - cell "Rs. 68,000" [ref=e90]
+                - cell "View client" [ref=e91]:
+                  - button "View client" [ref=e92]
+              - row "#RS-1043 Bridal Consultation Misha S. In Shipment Rs. 240,000 View client" [ref=e93]:
+                - cell "#RS-1043" [ref=e94]
+                - cell "Bridal Consultation" [ref=e95]
+                - cell "Misha S." [ref=e96]
+                - cell "In Shipment" [ref=e97]:
+                  - combobox "#RS-1043 status" [ref=e98]:
+                    - option "In Progress"
+                    - option "In Shipment" [selected]
+                    - option "Delivered"
+                    - option "Cancelled"
+                - cell "Rs. 240,000" [ref=e99]
+                - cell "View client" [ref=e100]:
+                  - button "View client" [ref=e101]
+              - row "#RS-1042 Formal Edit Sara K. Delivered Rs. 56,000 View client" [ref=e102]:
+                - cell "#RS-1042" [ref=e103]
+                - cell "Formal Edit" [ref=e104]
+                - cell "Sara K." [ref=e105]
+                - cell "Delivered" [ref=e106]:
+                  - combobox "#RS-1042 status" [ref=e107]:
+                    - option "In Progress"
+                    - option "In Shipment"
+                    - option "Delivered" [selected]
+                    - option "Cancelled"
+                - cell "Rs. 56,000" [ref=e108]
+                - cell "View client" [ref=e109]:
+                  - button "View client" [ref=e110]
+              - row "#RS-1041 Custom Occasionwear Areeba H. Cancelled Rs. 135,000 View client" [ref=e111]:
+                - cell "#RS-1041" [ref=e112]
+                - cell "Custom Occasionwear" [ref=e113]
+                - cell "Areeba H." [ref=e114]
+                - cell "Cancelled" [ref=e115]:
+                  - combobox "#RS-1041 status" [ref=e116]:
+                    - option "In Progress"
+                    - option "In Shipment"
+                    - option "Delivered"
+                    - option "Cancelled" [selected]
+                - cell "Rs. 135,000" [ref=e117]
+                - cell "View client" [ref=e118]:
+                  - button "View client" [ref=e119]
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - heading "Fulfillment Queue" [level=2] [ref=e123]
+            - list [ref=e124]:
+              - listitem [ref=e125]: 24 orders need courier labels before 5 PM.
+              - listitem [ref=e126]: 3 bridal clients are waiting on measurement approvals.
+              - listitem [ref=e127]: 2 exchange requests need confirmation from customer care.
+          - generic [ref=e128]:
+            - heading "Courier Snapshot" [level=2] [ref=e130]
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - paragraph [ref=e133]: Domestic
+                - paragraph [ref=e134]: 18 shipments booked today
+              - generic [ref=e135]:
+                - paragraph [ref=e136]: International
+                - paragraph [ref=e137]: 7 customs forms awaiting invoice upload
+  - button "Open Next.js Dev Tools" [ref=e143] [cursor=pointer]:
+    - img [ref=e144]
+  - alert [ref=e147]

@@ -1,0 +1,95 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - generic [ref=e10]:
+          - heading "Atelier Admin" [level=2] [ref=e11]
+          - paragraph [ref=e12]: Managing Heritage
+      - navigation [ref=e13]:
+        - link "Dashboard" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+          - img [ref=e15]
+          - generic [ref=e17]: Dashboard
+        - link "Orders" [ref=e18] [cursor=pointer]:
+          - /url: /admin/orders
+          - img [ref=e19]
+          - generic [ref=e22]: Orders
+        - link "Inventory" [ref=e23] [cursor=pointer]:
+          - /url: /admin/inventory
+          - img [ref=e24]
+          - generic [ref=e26]: Inventory
+        - link "Custom Designs" [ref=e27] [cursor=pointer]:
+          - /url: /admin/custom-designs
+          - img [ref=e28]
+          - generic [ref=e33]: Custom Designs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e35]
+          - generic [ref=e46]: Settings
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Brand Signature
+        - generic [ref=e49]: Rungsang
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Inventory" [level=1] [ref=e53]
+          - paragraph [ref=e54]: Monitor finished garments, atelier materials, and reserve levels for custom work.
+        - button "Update Stock Ledger" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Ready Pieces
+          - generic [ref=e59]: "286"
+          - paragraph [ref=e60]: Across 18 core silhouettes
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Low Stock
+          - generic [ref=e63]: "12"
+          - paragraph [ref=e64]: Prioritize festive colorways
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: Fabric Rolls
+          - generic [ref=e67]: "53"
+          - paragraph [ref=e68]: 7 reserved for custom work
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Stock Registry" [level=2] [ref=e72]
+          - table [ref=e74]:
+            - rowgroup [ref=e75]:
+              - row "Item Category On Hand Status" [ref=e76]:
+                - columnheader "Item" [ref=e77]
+                - columnheader "Category" [ref=e78]
+                - columnheader "On Hand" [ref=e79]
+                - columnheader "Status" [ref=e80]
+            - rowgroup [ref=e81]:
+              - row "Ivory Zari Kurta Ready to Wear 18 Healthy" [ref=e82]:
+                - cell "Ivory Zari Kurta" [ref=e83]
+                - cell "Ready to Wear" [ref=e84]
+                - cell "18" [ref=e85]
+                - cell "Healthy" [ref=e86]
+              - row "Rose Organza Set Occasionwear 06 Low" [ref=e87]:
+                - cell "Rose Organza Set" [ref=e88]
+                - cell "Occasionwear" [ref=e89]
+                - cell "06" [ref=e90]
+                - cell "Low" [ref=e91]
+              - row "Midnight Bridal Veil Bridal 02 Critical" [ref=e92]:
+                - cell "Midnight Bridal Veil" [ref=e93]
+                - cell "Bridal" [ref=e94]
+                - cell "02" [ref=e95]
+                - cell "Critical" [ref=e96]
+              - row "Aari Embroidery Panels Materials 14 Reserved" [ref=e97]:
+                - cell "Aari Embroidery Panels" [ref=e98]
+                - cell "Materials" [ref=e99]
+                - cell "14" [ref=e100]
+                - cell "Reserved" [ref=e101]
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - heading "Material Notes" [level=2] [ref=e105]
+            - list [ref=e106]:
+              - listitem [ref=e107]: Reorder blush silk lining before next production run.
+              - listitem [ref=e108]: Midnight bridal veils should be shifted to custom-only allocation.
+              - listitem [ref=e109]: Festive pret restock can begin after Friday fitting approvals.
+          - generic [ref=e110]:
+            - heading "Reserve Allocation" [level=2] [ref=e112]
+            - paragraph [ref=e113]: Seven premium rolls are currently ring-fenced for custom bridal consultations over the next two weeks.
+  - button "Open Next.js Dev Tools" [ref=e119] [cursor=pointer]:
+    - img [ref=e120]
+  - alert [ref=e123]

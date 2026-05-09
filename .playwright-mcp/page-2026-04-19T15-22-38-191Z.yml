@@ -1,0 +1,87 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - img "Gulbahar Ivory Kurta" [ref=e26]
+          - generic [ref=e27]:
+            - img "Gulbahar Ivory Kurta" [ref=e29]
+            - img "Gulbahar Ivory Kurta view 2" [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]: Ready-to-Wear / Atelier Selection
+          - heading "Gulbahar Ivory Kurta" [level=1] [ref=e34]
+          - paragraph [ref=e36]: Rs. 0.45
+          - paragraph [ref=e37]: Pure Raw Silk
+          - paragraph [ref=e38]: Crafted from pure raw silk, the Gulbahar kurta is an ode to subtle luxury. Hand embroidery traces the neckline and cuffs with delicate pink and gold detail.
+          - generic [ref=e39]:
+            - paragraph [ref=e40]: Color
+            - generic [ref=e41]:
+              - generic [ref=e44]: Ivory
+              - generic [ref=e47]: Champagne
+              - generic [ref=e50]: Blush
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: Size
+              - button "Size Guide" [ref=e54]
+            - generic [ref=e55]:
+              - button "XS" [ref=e56]
+              - button "S" [ref=e57]
+              - button "M" [ref=e58]
+              - button "L" [ref=e59]
+              - button "XL" [ref=e60]
+          - generic [ref=e63]: Only 2 pieces left
+          - generic [ref=e64]:
+            - button "Add to Atelier Bag" [ref=e65]:
+              - img [ref=e66]
+              - text: Add to Atelier Bag
+            - button "Save to Wishlist" [ref=e69]:
+              - img [ref=e70]
+              - text: Save to Wishlist
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - heading "Delivery & Returns" [level=2] [ref=e75]
+              - paragraph [ref=e76]: Domestic delivery in 3-5 working days. Returns accepted within 7 days if unworn and tagged.
+            - generic [ref=e77]:
+              - heading "Fabric & Care" [level=2] [ref=e78]
+              - paragraph [ref=e79]: Pure Raw Silk. Dry clean only. Store flat in a breathable garment cover.
+            - generic [ref=e80]:
+              - heading "Details" [level=2] [ref=e81]
+              - list [ref=e82]:
+                - listitem [ref=e83]: Crafted from pure raw silk, the Gulbahar kurta is an ode to subtle luxury. Hand embroidery traces the neckline and cuffs with delicate pink and gold detail.
+                - listitem [ref=e84]: Available for direct purchase from the atelier collection.
+            - link "Share Product Link" [ref=e86] [cursor=pointer]:
+              - /url: /ready-to-wear/gulbahar-ivory-kurta
+    - contentinfo [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]: Rungsang
+        - generic [ref=e90]:
+          - link "Gallery" [ref=e91] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e92] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e93] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e94] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e95]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e101] [cursor=pointer]:
+    - img [ref=e102]
+  - alert [ref=e105]

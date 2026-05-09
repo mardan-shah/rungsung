@@ -1,0 +1,66 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - img "Zahra Emerald Lehenga hero" [ref=e25]
+          - img "Zardozi embroidery detail" [ref=e28]
+        - generic [ref=e30]:
+          - generic [ref=e33]: Bespoke Collection
+          - heading "Zahra Emerald Lehenga" [level=1] [ref=e34]:
+            - text: Zahra Emerald
+            - text: Lehenga
+          - paragraph [ref=e35]: A masterwork in deep emerald velvet, shaped with centuries-old zardozi techniques and cut for a more architectural contemporary bridal presence.
+          - button "Book a Consultation" [ref=e36]:
+            - text: Book a Consultation
+            - img [ref=e37]
+          - generic [ref=e39]:
+            - link "Contact via WhatsApp" [ref=e40] [cursor=pointer]:
+              - /url: /contact-us
+              - img [ref=e42]
+              - text: Contact via WhatsApp
+            - link "Email for Inquiry" [ref=e44] [cursor=pointer]:
+              - /url: /contact-us
+              - img [ref=e46]
+              - text: Email for Inquiry
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - paragraph [ref=e51]: Fabric
+              - paragraph [ref=e52]: Heritage velvet with hand-laid gold zardozi
+            - generic [ref=e53]:
+              - paragraph [ref=e54]: Lead Time
+              - paragraph [ref=e55]: 6-8 weeks from measurement lock
+    - contentinfo [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]: Rungsang
+        - generic [ref=e59]:
+          - link "Gallery" [ref=e60] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e61] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e62] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e63] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e64]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e70] [cursor=pointer]:
+    - img [ref=e71]
+  - alert [ref=e74]

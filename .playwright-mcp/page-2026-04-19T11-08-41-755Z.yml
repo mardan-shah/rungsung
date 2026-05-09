@@ -1,0 +1,87 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - img "Soft natural light casting shadows on textured cream walls" [ref=e25]
+        - generic [ref=e27]:
+          - heading "Connect With Our Atelier" [level=1] [ref=e28]
+          - paragraph [ref=e29]: Whether you seek an exquisite bespoke piece, a consultation on heritage fabrics, or simply wish to immerse yourself in our craft, we await your correspondence.
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - heading "Get in Touch" [level=2] [ref=e33]
+            - paragraph [ref=e34]: Send a message directly to our design consultants.
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - generic [ref=e37]:
+                - textbox "Name" [ref=e38]
+                - generic: Name
+              - generic [ref=e39]:
+                - textbox "Email Address" [ref=e40]
+                - generic: Email Address
+            - generic [ref=e41]:
+              - textbox "Subject Inquiry" [ref=e42]
+              - generic: Subject Inquiry
+            - generic [ref=e43]:
+              - textbox "Your Message" [ref=e44]
+              - generic: Your Message
+            - button "Send Inquiry" [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - heading "Visit the Atelier" [level=3] [ref=e48]
+            - generic [ref=e49]:
+              - paragraph [ref=e50]: The Modern Atelier Flagship
+              - paragraph [ref=e51]:
+                - text: 124 Heritage Silk Road
+                - text: Artisan District, Lahore 54000
+                - text: Pakistan
+              - generic [ref=e52]:
+                - paragraph [ref=e53]: Opening Hours
+                - paragraph [ref=e54]: "Monday - Friday: 10:00 AM - 7:00 PM"
+                - paragraph [ref=e55]: "Saturday: 11:00 AM - 5:00 PM"
+                - paragraph [ref=e56]: "Sunday: By Private Appointment Only"
+          - generic [ref=e57]:
+            - heading "Bespoke Inquiries" [level=3] [ref=e58]
+            - paragraph [ref=e59]: For custom bridal wear, exclusive fabric viewing, or private consultations, please reach out to our senior artisans directly.
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - paragraph [ref=e62]: WhatsApp
+                - paragraph [ref=e63]: +92 300 1234567
+              - generic [ref=e64]:
+                - paragraph [ref=e65]: Email Bespoke
+                - paragraph [ref=e66]: bespoke@themodernatelier.com
+      - img "Close up detail of rich burgundy silk fabric draped elegantly" [ref=e68]
+    - contentinfo [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]: Rungsang
+        - generic [ref=e73]:
+          - link "Gallery" [ref=e74] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e75] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e76] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e77] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e78]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e88]

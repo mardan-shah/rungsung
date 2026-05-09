@@ -1,0 +1,89 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - img "Close up of heavily embroidered traditional Pakistani fabric with gold thread on cream silk" [ref=e25]
+        - generic [ref=e28]:
+          - heading "Bespoke Elegance" [level=1] [ref=e29]
+          - paragraph [ref=e30]: Crafting your narrative in silk and thread. Each piece is a unique dialogue between heritage and personal expression.
+          - button "Book a Consultation" [ref=e31]
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]: "Filter by Occasion:"
+          - button "All" [ref=e36]
+          - button "Bridal" [ref=e37]
+          - button "Festive" [ref=e38]
+          - button "Evening" [ref=e39]
+        - generic [ref=e40]:
+          - generic [ref=e41]: "Fabric:"
+          - generic [ref=e42]:
+            - combobox "Fabric:" [ref=e43]:
+              - option "Raw Silk" [selected]
+              - option "Chiffon"
+              - option "Velvet"
+              - option "Organza"
+            - img
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - article [ref=e47]:
+            - img "The Noor Ensemble" [ref=e49]
+            - generic [ref=e51]:
+              - heading "The Noor Ensemble" [level=2] [ref=e52]
+              - paragraph [ref=e53]: Bridal / Pure Raw Silk
+              - link "Inquire" [ref=e54] [cursor=pointer]:
+                - /url: /custom-design/noor-ensemble
+                - text: Inquire
+                - img [ref=e55]
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - heading "Bridal / Pure Raw Silk" [level=3] [ref=e60]
+              - paragraph [ref=e61]: An opulent lehenga with ceremonial richness, balanced by a clean editorial silhouette and intricate hand-led detail.
+            - img "The Noor Ensemble detail" [ref=e63]
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - img "Zahra Emerald Lehenga alternate" [ref=e67]
+            - generic [ref=e68]:
+              - heading "Velvet & Zardozi" [level=3] [ref=e69]
+              - paragraph [ref=e70]: A masterwork in deep emerald velvet, shaped with centuries-old zardozi techniques and cut for a more architectural contemporary bridal presence.
+          - article [ref=e71]:
+            - img "Zahra Emerald Lehenga" [ref=e73]
+            - generic [ref=e75]:
+              - heading "Zahra Emerald Lehenga" [level=2] [ref=e76]
+              - paragraph [ref=e77]: Velvet & Zardozi
+              - link "Book Consultation" [ref=e78] [cursor=pointer]:
+                - /url: /custom-design/zahra-emerald-lehenga
+                - text: Book Consultation
+                - img [ref=e79]
+    - contentinfo [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]: Rungsang
+        - generic [ref=e84]:
+          - link "Gallery" [ref=e85] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e86] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e87] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e88] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e89]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e95] [cursor=pointer]:
+    - img [ref=e96]

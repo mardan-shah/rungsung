@@ -1,0 +1,89 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - generic [ref=e10]:
+          - heading "Atelier Admin" [level=2] [ref=e11]
+          - paragraph [ref=e12]: Managing Heritage
+      - navigation [ref=e13]:
+        - link "Dashboard" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+          - img [ref=e15]
+          - generic [ref=e17]: Dashboard
+        - link "Orders" [ref=e18] [cursor=pointer]:
+          - /url: /admin/orders
+          - img [ref=e19]
+          - generic [ref=e22]: Orders
+        - link "Inventory" [ref=e23] [cursor=pointer]:
+          - /url: /admin/inventory
+          - img [ref=e24]
+          - generic [ref=e26]: Inventory
+        - link "Custom Designs" [ref=e27] [cursor=pointer]:
+          - /url: /admin/custom-designs
+          - img [ref=e28]
+          - generic [ref=e33]: Custom Designs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e35]
+          - generic [ref=e46]: Settings
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Brand Signature
+        - generic [ref=e49]: Rungsang
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Custom Designs" [level=1] [ref=e53]
+          - paragraph [ref=e54]: Oversee bespoke consultations, sketch approvals, and atelier production milestones.
+        - button "Create Consultation" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Live Consultations
+          - generic [ref=e59]: "09"
+          - paragraph [ref=e60]: 3 bridal, 6 occasionwear
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Sketches Pending
+          - generic [ref=e63]: "14"
+          - paragraph [ref=e64]: Awaiting artisan review
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: Measurements Locked
+          - generic [ref=e67]: "22"
+          - paragraph [ref=e68]: Ready for pattern cutting
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Active Couture Projects" [level=2] [ref=e72]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - paragraph [ref=e75]: Sketch Review
+              - heading "Amina Zahra" [level=3] [ref=e76]
+              - paragraph [ref=e77]: Bridal Lehenga
+              - generic [ref=e78]:
+                - generic [ref=e79]: Due
+                - generic [ref=e80]: Apr 22
+            - generic [ref=e81]:
+              - paragraph [ref=e82]: Fabric Approval
+              - heading "Hooria Malik" [level=3] [ref=e83]
+              - paragraph [ref=e84]: Reception Saree
+              - generic [ref=e85]:
+                - generic [ref=e86]: Due
+                - generic [ref=e87]: Apr 24
+            - generic [ref=e88]:
+              - paragraph [ref=e89]: Measurements Locked
+              - heading "Sania Noor" [level=3] [ref=e90]
+              - paragraph [ref=e91]: Festive Capsule
+              - generic [ref=e92]:
+                - generic [ref=e93]: Due
+                - generic [ref=e94]: Apr 26
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - heading "Atelier Notes" [level=2] [ref=e98]
+            - list [ref=e99]:
+              - listitem [ref=e100]: Schedule video review with Amina before embroidery placement is approved.
+              - listitem [ref=e101]: Prepare tonal swatches for Hooria's reception saree consultation.
+              - listitem [ref=e102]: Pattern team needs final hem notes for the Sania Noor capsule.
+          - generic [ref=e103]:
+            - heading "Pipeline Health" [level=2] [ref=e105]
+            - paragraph [ref=e106]: Consultations are weighted toward bridal this week. Shift one senior artisan to fitting prep on Thursday.
+  - button "Open Next.js Dev Tools" [ref=e112] [cursor=pointer]:
+    - img [ref=e113]
+  - alert [ref=e116]

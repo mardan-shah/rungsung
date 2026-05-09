@@ -1,0 +1,75 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "Atelier" [ref=e6] [cursor=pointer]:
+            - /url: /atelier
+          - link "Custom" [ref=e7] [cursor=pointer]:
+            - /url: /custom-design
+          - link "Collection" [ref=e8] [cursor=pointer]:
+            - /url: /ready-to-wear
+          - link "Gallery" [ref=e9] [cursor=pointer]:
+            - /url: /gallery
+        - link "Rungsang" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e12]:
+          - button "Search" [ref=e13]:
+            - img [ref=e14]
+          - button "Shopping bag" [ref=e17]:
+            - img [ref=e18]
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - heading "Privacy Policy" [level=1] [ref=e25]
+          - paragraph [ref=e26]: At The Modern Atelier, we hold the privacy of your personal data with the same reverence we grant our crafted garments. This statement outlines our relationship with your privacy.
+          - paragraph [ref=e27]: "Last updated: October 24, 2024"
+        - generic [ref=e28]:
+          - complementary [ref=e29]:
+            - generic [ref=e30]:
+              - paragraph [ref=e31]: Contents
+              - link "01. Data Collection" [ref=e32] [cursor=pointer]:
+                - /url: "#collection"
+              - link "02. Cookies & Tracking" [ref=e33] [cursor=pointer]:
+                - /url: "#cookies"
+              - link "03. Third-Party Entities" [ref=e34] [cursor=pointer]:
+                - /url: "#third-party"
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - heading "Data Collection" [level=2] [ref=e37]
+              - generic [ref=e38]:
+                - generic [ref=e39]:
+                  - paragraph [ref=e40]: We may collect identity, contact, transaction, and correspondence details to provide an exceptional atelier experience. This includes information shared when placing an order, requesting a bespoke consultation, or subscribing to our journal.
+                  - paragraph [ref=e41]: Your digital measurements, archive preferences, and delivery notes are stored with care so our team can serve you consistently across seasons and appointments.
+                - img "Privacy data conceptual illustration" [ref=e43]
+            - generic [ref=e44]:
+              - heading "Cookies & Tracking" [level=2] [ref=e45]
+              - paragraph [ref=e46]: Like the finest seam allowance, our analytics remain measured and discreet. We use cookies to preserve browsing preferences, maintain session continuity, and understand how visitors experience the site.
+              - generic [ref=e47]:
+                - generic [ref=e48]:
+                  - heading "Essential Tokens" [level=3] [ref=e49]
+                  - paragraph [ref=e50]: Required for secure checkout, session integrity, and keeping your curated selections close at hand.
+                - generic [ref=e51]:
+                  - heading "Archive Analytics" [level=3] [ref=e52]
+                  - paragraph [ref=e53]: Helps us understand which silhouettes, materials, and stories resonate most across the atelier.
+            - generic [ref=e54]:
+              - heading "Third-Party Entities" [level=2] [ref=e55]
+              - generic [ref=e56]:
+                - paragraph [ref=e57]: We share only the information required for trusted couriers, payment providers, and communication services to complete your order and support your consultation journey.
+                - paragraph [ref=e58]: Where necessary, these partners are contractually required to respect your privacy, process data only under our instruction, and maintain safeguards appropriate to the sensitivity of atelier transactions.
+    - contentinfo [ref=e59]:
+      - generic [ref=e60]:
+        - generic [ref=e61]: Rungsang
+        - generic [ref=e62]:
+          - link "Gallery" [ref=e63] [cursor=pointer]:
+            - /url: /gallery
+          - link "Shipping & Returns" [ref=e64] [cursor=pointer]:
+            - /url: /shipping-and-returns
+          - link "Privacy Policy" [ref=e65] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Contact Us" [ref=e66] [cursor=pointer]:
+            - /url: /contact-us
+        - paragraph [ref=e67]: Copyright 2024 Rungsang Atelier. All Rights Reserved.
+  - button "Open Next.js Dev Tools" [ref=e73] [cursor=pointer]:
+    - img [ref=e74]
+  - alert [ref=e77]

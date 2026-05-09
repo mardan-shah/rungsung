@@ -1,0 +1,85 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "R Rungsang" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: R
+        - generic [ref=e7]: Rungsang
+      - navigation [ref=e8]:
+        - link "Atelier Story" [ref=e9] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e10] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom" [ref=e11] [cursor=pointer]:
+          - /url: /custom
+        - link "Gallery" [ref=e12] [cursor=pointer]:
+          - /url: /gallery
+      - generic [ref=e13]:
+        - link "Admin" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bespoke Inquiry" [ref=e15] [cursor=pointer]:
+          - /url: /custom
+  - main [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - paragraph [ref=e21]: Checkout
+          - heading "A placeholder transaction flow until live order handling is wired." [level=1] [ref=e22]
+          - paragraph [ref=e23]: This screen is seeded so you can assess layout, density, and summary hierarchy before real payment and order submission logic is added.
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - heading "Contact" [level=2] [ref=e26]
+            - generic [ref=e27]:
+              - generic [ref=e28]: Client name
+              - generic [ref=e29]: Email address
+              - generic [ref=e30]: Mobile number
+          - generic [ref=e31]:
+            - heading "Delivery" [level=2] [ref=e32]
+            - generic [ref=e33]:
+              - generic [ref=e34]: Address line
+              - generic [ref=e35]: City
+              - generic [ref=e36]: Notes for delivery or alterations
+      - complementary [ref=e37]:
+        - generic [ref=e38]:
+          - heading "Order summary" [level=2] [ref=e39]
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - img "Rungsang homepage editorial composition" [ref=e43]
+              - generic [ref=e44]:
+                - paragraph [ref=e45]: Ready-to-Wear
+                - paragraph [ref=e46]: Ivory Zareen Ensemble 1
+                - paragraph [ref=e47]: Rs 48,500
+            - generic [ref=e48]:
+              - img "Atelier story screen placeholder" [ref=e50]
+              - generic [ref=e51]:
+                - paragraph [ref=e52]: Ready-to-Wear
+                - paragraph [ref=e53]: Mehr Rose Draped Set 2
+                - paragraph [ref=e54]: Rs 51,700
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]: Subtotal
+              - generic [ref=e58]: Rs 100,200
+            - generic [ref=e59]:
+              - generic [ref=e60]: Shipping
+              - generic [ref=e61]: Rs 450
+            - generic [ref=e62]:
+              - generic [ref=e63]: Total
+              - generic [ref=e64]: Rs 100,650
+          - generic [ref=e65]:
+            - button "Place Placeholder Order" [ref=e66]
+            - link "Preview Thank You Page" [ref=e67] [cursor=pointer]:
+              - /url: /thank-you
+  - contentinfo [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - paragraph [ref=e71]: Rungsang
+        - paragraph [ref=e72]: Couture-focused ready-to-wear and custom design, presented with the calm and depth of an editorial atelier.
+      - generic [ref=e73]:
+        - link "Atelier Story" [ref=e74] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e75] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom Gallery" [ref=e76] [cursor=pointer]:
+          - /url: /custom/gallery
+        - link "Gallery" [ref=e77] [cursor=pointer]:
+          - /url: /gallery

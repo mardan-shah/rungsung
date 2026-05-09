@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rungsang - Ready to Wear</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Mea+Culpa&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface": "#fff8ef",
+                        "on-tertiary-container": "#fffcfb",
+                        "on-error": "#ffffff",
+                        "primary": "#b7034a",
+                        "surface-tint": "#bb094c",
+                        "primary-container": "#da2c62",
+                        "on-secondary-fixed": "#261900",
+                        "surface-container": "#f5edde",
+                        "inverse-surface": "#343026",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fed488",
+                        "tertiary": "#5c5c5c",
+                        "primary-fixed": "#ffd9de",
+                        "on-surface-variant": "#5a4044",
+                        "inverse-primary": "#ffb2be",
+                        "secondary-fixed": "#ffdea5",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "tertiary-container": "#757474",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#efe7d9",
+                        "on-background": "#1e1b13",
+                        "surface-variant": "#e9e2d3",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-highest": "#e9e2d3",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-fixed-variant": "#900038",
+                        "inverse-on-surface": "#f8f0e1",
+                        "background": "#fff8ef",
+                        "secondary": "#775a19",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#fbf3e4",
+                        "outline-variant": "#e2bec2",
+                        "surface-bright": "#fff8ef",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#400014",
+                        "tertiary-fixed": "#e4e2e1",
+                        "primary-fixed-dim": "#ffb2be",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-surface": "#1e1b13",
+                        "on-secondary-container": "#785a1a",
+                        "outline": "#8e6f73",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-dim": "#e1d9cb",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"],
+                        "display": ["Mea Culpa", "cursive"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component) -->
+<nav class="hidden md:flex justify-between items-center px-8 py-6 w-full fixed top-0 z-50 bg-[#fff8ef]/80 dark:bg-[#1e1b13]/80 backdrop-blur-xl transition-colors duration-500 shadow-[0px_20px_50px_rgba(30,27,19,0.06)] font-serif font-medium tracking-tight text-[#EF3D70] dark:text-[#EF3D70]">
+<!-- Left: Navigation Links -->
+<div class="flex gap-8 items-center w-1/3">
+<a class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Atelier</a>
+<a class="text-[#EF3D70] border-b border-[#EF3D70] pb-1 transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Collections</a>
+<a class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out" href="#">Gallery</a>
+</div>
+<!-- Center: Brand Logo -->
+<div class="w-1/3 flex justify-center">
+<a class="font-['Mea_Culpa'] text-4xl text-[#1e1b13] dark:text-[#fff8ef] transition-all duration-300 hover:opacity-80" href="#">Rungsang</a>
+</div>
+<!-- Right: Actions -->
+<div class="flex gap-6 items-center justify-end w-1/3">
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-2xl" data-icon="search">search</span>
+</button>
+<button class="text-[#1e1b13] dark:text-[#fff8ef] hover:text-[#EF3D70] transition-all duration-300 hover:opacity-80 scale-95 duration-200 ease-in-out relative">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</nav>
+<!-- Mobile Top Header (Fallback for when TopNav is hidden on mobile) -->
+<header class="flex md:hidden justify-between items-center px-6 py-4 w-full fixed top-0 z-40 bg-surface/90 backdrop-blur-lg shadow-[0px_10px_30px_rgba(30,27,19,0.04)]">
+<span class="font-['Mea_Culpa'] text-3xl text-on-surface">Rungsang</span>
+<button class="text-on-surface">
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 md:pt-32 pb-32">
+<!-- Hero Editorial Section -->
+<section class="px-6 md:px-16 lg:px-24 mb-20 flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/2 z-10 flex flex-col items-start">
+<h1 class="font-display text-7xl md:text-8xl lg:text-9xl text-primary leading-none -ml-2 mb-6">
+                    Ready to<br/>Wear
+                </h1>
+<p class="font-headline text-headline-md text-on-surface-variant mb-8 max-w-md leading-relaxed">
+                    A curated selection of modern silhouettes rooted in traditional craftsmanship. Explore our latest everyday luxury pieces.
+                </p>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[3/4] md:aspect-[4/5] w-full overflow-hidden rounded bg-surface-container-low shadow-[0px_30px_60px_rgba(30,27,19,0.08)]">
+<img alt="Hero Collection Image" class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-1000 ease-out" data-alt="Editorial fashion shot of a model wearing a luxurious deep red velvet lehenga with intricate gold embroidery, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4oxSEs0Di1ueNbqQcl3VIGtXGqmCOd9gLAXjNA5jnQ5NX1jOMq2obzlrOO8yMWMY-v6ZKQt57b4349P6_MeWjCbCnMkGgNoJxvdPFOUryDvKHt71nvDMaLzvwZAX33AbdRgTZr7Q5iYhzc_K1OJ1882bxSNrl3-f9ww7TFrR0we3oFV2ZEwCXBWV3jH9xyKDVFaXFV-7YKqxMIxOgXAU2EtnpMqxahxwo19rHXUM7FuOd63qoz7TwL9l6hAcC0TiT4gPBBywsFJU"/>
+</div>
+<!-- Decorative element behind image -->
+<div class="absolute -bottom-8 -left-8 w-2/3 h-2/3 bg-surface-container-low -z-10 hidden md:block"></div>
+</div>
+</section>
+<!-- Filters Section (Sticky) -->
+<section class="sticky top-[80px] md:top-[100px] z-30 bg-surface/90 backdrop-blur-xl py-6 mb-12 border-b border-outline-variant/20">
+<div class="px-6 md:px-16 lg:px-24 flex flex-col md:flex-row justify-between items-center gap-6">
+<!-- Category Filters -->
+<div class="flex gap-6 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 scrollbar-hide text-sm font-label tracking-widest uppercase">
+<button class="text-primary border-b border-primary pb-1 whitespace-nowrap">All Collections</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">Festive</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">Bridal</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">Casual</button>
+</div>
+<!-- Fabric Filter Dropdown (Visual only) -->
+<div class="flex items-center gap-2 cursor-pointer group w-full md:w-auto justify-between md:justify-end">
+<span class="text-sm font-label text-on-surface-variant uppercase tracking-wider group-hover:text-primary transition-colors">Fabric: All</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Product Grid (Asymmetric) -->
+<section class="px-6 md:px-16 lg:px-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-20 gap-x-12 items-start">
+<!-- Product Card 1 (Aspect 4:5) -->
+<div class="group flex flex-col">
+<div class="aspect-[4/5] overflow-hidden rounded bg-surface-container-low mb-6 relative">
+<img alt="Ivory Silk Kurta" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of an elegant white silk kurta with delicate pink floral embroidery, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAygoqzM-UcTUnIznWIrh4DQpMaL_NXZ8-jwhOTzhpX4M518M9jYTW-hZ0N9CfuC9eIjsIdnizS9R3wstD0_a6Wp7gWnkm_K95RZH8l6kDApItbD4PYrf0LzRVPjETu0uoQJWbBRjLukjH59D_Qne5ZjcU1wI83ULwE5lDp7AxHEnXomZ66t9LI_sCYvjXhGvZEwC_Un3CwWLqBMFkrst_SbEmaZ-tQD18eSx60GFTuG8V6BA8vTy_JqS86ZC2gN-oEeIn9XwuFYHM"/>
+<!-- Heritage Overlay (on hover) -->
+<div class="absolute inset-0 bg-surface-dim/0 group-hover:bg-surface-dim/40 transition-colors duration-500 border border-secondary/0 group-hover:border-secondary/20 m-4 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<button class="bg-surface/90 backdrop-blur-sm text-primary px-6 py-3 font-label text-xs uppercase tracking-widest rounded hover:bg-primary hover:text-on-primary transition-all duration-300">Quick View</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-1">Gulbahar Ivory Kurta</h3>
+<p class="font-body text-sm text-on-surface-variant">Pure Raw Silk</p>
+</div>
+<p class="font-body font-medium text-on-surface tracking-wider">Rs. 45,000</p>
+</div>
+</div>
+<!-- Product Card 2 (Aspect 2:3, shifted down slightly) -->
+<div class="group flex flex-col md:mt-12">
+<div class="aspect-[2/3] overflow-hidden rounded bg-surface-container-low mb-6 relative shadow-[0px_20px_40px_rgba(30,27,19,0.04)]">
+<img alt="Emerald Velvet Lehenga" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Model posing in a deep emerald green velvet lehenga choli with heavy zardozi handwork, moody editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAidA-9v-f6YofmgVs_EBpINxnLzH8G4UbtGp8Fkt5WyDdI7XJP-Mea-COFjhspeEkcW25d6uwKX5FJr5ym7NhSQSzTSrwgGyV7UmIww189hr17AE0bRvvfC2vU3TRfd4JGKxGiOZLLtm1vhu7MLsxYhRvTBcmU3sT2u0WGzpM7QyylBJVXHmiE6pCRyrpcV2GrUkP97PXmr-W08h5BeDU1igPBGcu8pTZEV4Af9WXG-3uGlnKhHZG-JXL8NDt5HZE-iw776t7-pEk"/>
+<div class="absolute inset-0 bg-surface-dim/0 group-hover:bg-surface-dim/40 transition-colors duration-500 border border-secondary/0 group-hover:border-secondary/20 m-4 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<button class="bg-surface/90 backdrop-blur-sm text-primary px-6 py-3 font-label text-xs uppercase tracking-widest rounded hover:bg-primary hover:text-on-primary transition-all duration-300">Quick View</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-1">Zahra Emerald Lehenga</h3>
+<p class="font-body text-sm text-on-surface-variant">Velvet &amp; Zardozi</p>
+</div>
+<p class="font-body font-medium text-on-surface tracking-wider">Rs. 120,000</p>
+</div>
+</div>
+<!-- Product Card 3 (Aspect 4:5) -->
+<div class="group flex flex-col">
+<div class="aspect-[4/5] overflow-hidden rounded bg-surface-container-low mb-6 relative">
+<img alt="Blush Organza Dupatta" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Detail shot of a sheer blush pink organza dupatta draped over a mannequin, catching warm golden hour light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9N9HKSLKFDDazNlIrs7z5ZA8d9OsRc_HeUDBKQLIwpQ7NphSucYsns2rr-zk1Q7v5VT9hSOTLmN79D_pKvqNWqgsugCa9qpWPHfg2oVYCy6onpAj_zPqlx6ovEWfwEGYbzmbx6BeSwpvNbgyqS_T_GFgyHVTUO28wn5MfPau5dGX66uBWV7tCCLQDpytEtrIrD4LCSbU7x-_5jZpSxDOP54FWWUTyaAE95okJvTKiXpWGV18HVEDS6TNryCSfJ0iZSu2yqCC802k"/>
+<div class="absolute inset-0 bg-surface-dim/0 group-hover:bg-surface-dim/40 transition-colors duration-500 border border-secondary/0 group-hover:border-secondary/20 m-4 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<button class="bg-surface/90 backdrop-blur-sm text-primary px-6 py-3 font-label text-xs uppercase tracking-widest rounded hover:bg-primary hover:text-on-primary transition-all duration-300">Quick View</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-1">Nur Blush Dupatta</h3>
+<p class="font-body text-sm text-on-surface-variant">Sheer Organza</p>
+</div>
+<p class="font-body font-medium text-on-surface tracking-wider">Rs. 18,500</p>
+</div>
+</div>
+<!-- Product Card 4 (Aspect 2:3) -->
+<div class="group flex flex-col md:mt-[-4rem]">
+<div class="aspect-[2/3] overflow-hidden rounded bg-surface-container-low mb-6 relative">
+<img alt="Midnight Blue Anarkali" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial portrait of a woman wearing a midnight blue anarkali suit with silver threadwork, dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEj7RZWctPlodZpKzaLP5kNExU2uWF88o2hcFPEwnwnseXXUjN1mM25xXRwi3HfQNyk9MDNATiMVQXOVksbuYWqT_9jkXcjnHnutl4vgdnQM9Ld4xklAB3K7MUn3f6MeJQmNaYr4Aa8NLKV_1y1EiYfdok8HaCZjf5xj4o--pJeG6mcbHAkEFmEj_1n2VL_EQoUBuUqfWd7EhW7SVUFxRrW0DZPkM0Rh8hOafQ9SFZBCbdQQbuV5jup8t5bR1lLbIpb5bOrR8KMxg"/>
+<div class="absolute inset-0 bg-surface-dim/0 group-hover:bg-surface-dim/40 transition-colors duration-500 border border-secondary/0 group-hover:border-secondary/20 m-4 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<button class="bg-surface/90 backdrop-blur-sm text-primary px-6 py-3 font-label text-xs uppercase tracking-widest rounded hover:bg-primary hover:text-on-primary transition-all duration-300">Quick View</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-1">Shab Anarkali</h3>
+<p class="font-body text-sm text-on-surface-variant">Chiffon &amp; Silver Thread</p>
+</div>
+<p class="font-body font-medium text-on-surface tracking-wider">Rs. 65,000</p>
+</div>
+</div>
+<!-- Product Card 5 (Aspect 4:5, shifted down) -->
+<div class="group flex flex-col md:mt-16">
+<div class="aspect-[4/5] overflow-hidden rounded bg-surface-container-low mb-6 relative">
+<img alt="Magenta Kurta Set" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vibrant magenta festive kurta set with intricate gotta patti work, laid flat on a neutral background, top-down view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW1uyYO0ubeMJ0vAO812GEW3X8FFSDjSofyrRDYzcSC-g22GWTr_gBoChb4O92jh8xtLmcMw33pt7CcMUUMcPjhbTNz-LRiZiIJmEXnXoiX0DdeLUeFrqmxLKioCpZlQNr0jE_1JLmuA4kw6NlmncmErAgdlRjqbDIwnimeut4UrMrnTXNPpt52kr_9ejvXlEsQw4kRWWkMe1THwTr6jMrM2HE5gZFIgTnmpwvaZMCtyk9RV-RVKCyjG7Yhcgod9gJPcYJLZnT4cY"/>
+<div class="absolute inset-0 bg-surface-dim/0 group-hover:bg-surface-dim/40 transition-colors duration-500 border border-secondary/0 group-hover:border-secondary/20 m-4 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<button class="bg-surface/90 backdrop-blur-sm text-primary px-6 py-3 font-label text-xs uppercase tracking-widest rounded hover:bg-primary hover:text-on-primary transition-all duration-300">Quick View</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-1">Rani Kurta Set</h3>
+<p class="font-body text-sm text-on-surface-variant">Cotton Silk</p>
+</div>
+<p class="font-body font-medium text-on-surface tracking-wider">Rs. 32,000</p>
+</div>
+</div>
+<!-- Product Card 6 (Aspect 2:3) -->
+<div class="group flex flex-col lg:mt-[-2rem]">
+<div class="aspect-[2/3] overflow-hidden rounded bg-surface-container-low mb-6 relative">
+<img alt="Beige Sharara Suit" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant beige traditional sharara suit with subtle gold embroidery on a model walking outdoors in soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbMgSbCeR9CvMZezISa9X7o7jRTThc0DIC7p0tLSHOZLaokod3SK7g9h87Z3Ctq3nagbWQ4J7aRU5FQoSVpkoiHDJfFgzr4VQGy9Z7v9IOHUfvpRo_eHHIlUMKJgnKB7J2uhTRM9iB3m2CUDEQDO9JaH82TakA7K0n8at6oXOcRPEDYXBDBPVD9rb33yH-k2CTBh30-CUgGlnBneqa1pyBVMo8epAJn_7zVRn80zNR-D_YXKVLaJHytPXenGZBK8b3drUdZmzSe_E"/>
+<div class="absolute inset-0 bg-surface-dim/0 group-hover:bg-surface-dim/40 transition-colors duration-500 border border-secondary/0 group-hover:border-secondary/20 m-4 flex items-center justify-center opacity-0 group-hover:opacity-100">
+<button class="bg-surface/90 backdrop-blur-sm text-primary px-6 py-3 font-label text-xs uppercase tracking-widest rounded hover:bg-primary hover:text-on-primary transition-all duration-300">Quick View</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-1">Khaak Sharara</h3>
+<p class="font-body text-sm text-on-surface-variant">Georgette</p>
+</div>
+<p class="font-body font-medium text-on-surface tracking-wider">Rs. 58,000</p>
+</div>
+</div>
+</div>
+<!-- Load More Action -->
+<div class="mt-24 flex justify-center">
+<button class="text-secondary font-label text-sm uppercase tracking-widest border-b border-outline-variant pb-1 hover:border-secondary transition-colors pb-2">
+                    Discover More
+                </button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Shared Component) - Mobile Only -->
+<nav class="md:hidden flex justify-around items-center pt-3 pb-safe px-6 w-full fixed bottom-0 z-50 bg-[#fff8ef]/90 dark:bg-[#1e1b13]/90 backdrop-blur-lg border-t border-[#e2bec2]/20 shadow-[0px_-10px_30px_rgba(30,27,19,0.04)] font-['Manrope'] text-[10px] uppercase tracking-widest text-[#EF3D70]">
+<!-- Active Tab: Shop -->
+<a class="flex flex-col items-center justify-center text-[#EF3D70] font-bold active:scale-90 transition-transform hover:text-[#EF3D70] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="styler">styler</span>
+            Shop
+        </a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 active:scale-90 transition-transform hover:text-[#EF3D70] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="collections_bookmark">collections_bookmark</span>
+            Gallery
+        </a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 active:scale-90 transition-transform hover:text-[#EF3D70] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="auto_stories">auto_stories</span>
+            Atelier
+        </a>
+<a class="flex flex-col items-center justify-center text-[#1e1b13]/60 dark:text-[#fff8ef]/60 active:scale-90 transition-transform hover:text-[#EF3D70] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+            Profile
+        </a>
+</nav>
+<!-- Safe area padding for mobile bottom nav -->
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 1rem); }
+        /* Hide scrollbar for horizontal scroll areas */
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</body></html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rungsang - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Mea+Culpa&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#fffbff",
+                    "surface": "#fff8ef",
+                    "on-surface": "#1e1b13",
+                    "surface-bright": "#fff8ef",
+                    "secondary-fixed-dim": "#e9c176",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#e1d9cb",
+                    "inverse-primary": "#ffb2be",
+                    "surface-container-high": "#efe7d9",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f5edde",
+                    "primary-fixed": "#ffd9de",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "tertiary-fixed": "#e4e2e1",
+                    "primary-container": "#da2c62",
+                    "tertiary": "#5c5c5c",
+                    "on-primary-fixed-variant": "#900038",
+                    "surface-variant": "#e9e2d3",
+                    "surface-container-low": "#fbf3e4",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "secondary-fixed": "#ffdea5",
+                    "primary": "#b7034a",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "inverse-surface": "#343026",
+                    "inverse-on-surface": "#f8f0e1",
+                    "on-tertiary-container": "#fffcfb",
+                    "secondary-container": "#fed488",
+                    "outline": "#8e6f73",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#ffb2be",
+                    "surface-container-highest": "#e9e2d3",
+                    "background": "#fff8ef",
+                    "secondary": "#775a19",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#bb094c",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#400014",
+                    "on-background": "#1e1b13",
+                    "outline-variant": "#e2bec2",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#757474",
+                    "on-secondary-fixed": "#261900",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "on-surface-variant": "#5a4044"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"],
+                    "display": ["Mea Culpa"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex">
+<!-- SideNavBar -->
+<nav class="h-screen w-64 fixed left-0 top-0 z-40 bg-surface border-r border-surface-variant flex flex-col py-8 shadow-sm">
+<!-- Header -->
+<div class="px-8 mb-12 flex flex-col items-center">
+<div class="w-20 h-20 rounded-full bg-surface-container-high overflow-hidden mb-4 border border-outline-variant/40">
+<img alt="Admin Portrait" class="w-full h-full object-cover" data-alt="professional portrait of an administrative professional in a neutral tone studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBD3ylPnxZ-jlMGwcDCWpICRTE0Frj2uP_MrCNdsaxs8tOzu8exqn5olY3lOCWkkObiHCw01gUcGfMG_rFygvNJjrv2RHWoqw-9FbRX7v3DG2wSAmITbis4Tk6LSeeiUcBiNkwleWaJdqQowTztCwHhbs_j4Lrqxg6krI_FJMdVeOs0ewKPucggJtZcRJTONWSjjCZif9m2zqFnyUHI4oJon11wVkcaBGJEs0rr6so1jWPiFlZCWF3Rhiqs_1w3ARWunpV52p33QE"/>
+</div>
+<h2 class="font-headline text-xl font-bold text-on-surface">Atelier Admin</h2>
+<p class="font-body text-xs text-on-surface-variant mt-1">Managing Heritage</p>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 px-4 space-y-2">
+<!-- Active Tab -->
+<a class="flex items-center gap-3 text-primary font-semibold bg-primary-container/10 rounded-r-full p-4 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span>Dashboard</span>
+</a>
+<!-- Inactive Tabs -->
+<a class="flex items-center gap-3 text-on-surface-variant p-4 hover:bg-surface-container-low transition-all rounded-r-full" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant p-4 hover:bg-surface-container-low transition-all rounded-r-full" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span>Inventory</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant p-4 hover:bg-surface-container-low transition-all rounded-r-full" href="#">
+<span class="material-symbols-outlined">palette</span>
+<span>Custom Designs</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant p-4 hover:bg-surface-container-low transition-all rounded-r-full" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</div>
+<!-- Brand Signature -->
+<div class="px-8 mt-auto text-center">
+<span class="font-display text-3xl text-secondary opacity-60">Rungsang</span>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1 flex flex-col p-8 lg:p-12 min-h-screen bg-surface-container-lowest">
+<!-- Header Section -->
+<header class="flex justify-between items-end mb-12">
+<div>
+<h1 class="font-headline text-3xl text-on-surface mb-2">Overview</h1>
+<p class="font-body text-on-surface-variant text-sm">Key metrics for the current month.</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-surface-container-low text-on-surface px-6 py-3 rounded-DEFAULT hover:bg-surface-container-high transition-colors text-sm font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">download</span>
+                    Export Report
+                </button>
+</div>
+</header>
+<!-- Bento Grid: Key Metrics -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Metric Card 1 -->
+<div class="bg-surface-container-low p-8 rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-primary">account_balance_wallet</span>
+</div>
+<h3 class="font-body text-sm text-on-surface-variant mb-4 tracking-wide uppercase">Total Revenue</h3>
+<div class="font-headline text-4xl text-on-surface mb-2">Rs. 4.2M</div>
+<div class="flex items-center gap-1 text-sm text-secondary">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12.5% from last month</span>
+</div>
+</div>
+<!-- Metric Card 2 -->
+<div class="bg-surface-container-low p-8 rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-primary">local_shipping</span>
+</div>
+<h3 class="font-body text-sm text-on-surface-variant mb-4 tracking-wide uppercase">Active Orders</h3>
+<div class="font-headline text-4xl text-on-surface mb-2">142</div>
+<div class="flex items-center gap-1 text-sm text-primary">
+<span class="material-symbols-outlined text-sm">priority_high</span>
+<span>24 require attention</span>
+</div>
+</div>
+<!-- Metric Card 3 -->
+<div class="bg-primary/5 p-8 rounded-lg relative overflow-hidden group border border-primary/10">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-primary">draw</span>
+</div>
+<h3 class="font-body text-sm text-primary mb-4 tracking-wide uppercase font-medium">Custom Inquiries</h3>
+<div class="font-headline text-4xl text-on-surface mb-2">18</div>
+<div class="flex items-center gap-1 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">mail</span>
+<span>5 new messages today</span>
+</div>
+</div>
+</section>
+<!-- Two Column Layout: Recent Orders & Quick Actions -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Table View: Recent Orders -->
+<section class="lg:col-span-2 bg-surface p-8 rounded-lg">
+<div class="flex justify-between items-center mb-6">
+<h2 class="font-headline text-xl text-on-surface">Recent Orders</h2>
+<a class="text-sm text-secondary hover:text-on-secondary-container transition-colors underline decoration-1 underline-offset-4" href="#">View All</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body text-sm">
+<thead>
+<tr class="border-b border-surface-variant text-on-surface-variant">
+<th class="py-4 font-medium">Order ID</th>
+<th class="py-4 font-medium">Customer</th>
+<th class="py-4 font-medium">Date</th>
+<th class="py-4 font-medium">Status</th>
+<th class="py-4 font-medium text-right">Amount</th>
+</tr>
+</thead>
+<tbody class="text-on-surface">
+<tr class="border-b border-surface-variant/50 hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-medium">#RS-0921</td>
+<td class="py-4">Amina K.</td>
+<td class="py-4 text-on-surface-variant">Oct 24, 2023</td>
+<td class="py-4">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-on-surface text-xs rounded-full">Processing</span>
+</td>
+<td class="py-4 text-right">Rs. 85,000</td>
+</tr>
+<tr class="border-b border-surface-variant/50 hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-medium">#RS-0920</td>
+<td class="py-4">Zara M.</td>
+<td class="py-4 text-on-surface-variant">Oct 23, 2023</td>
+<td class="py-4">
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs rounded-full">Shipped</span>
+</td>
+<td class="py-4 text-right">Rs. 120,000</td>
+</tr>
+<tr class="border-b border-surface-variant/50 hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-medium">#RS-0919</td>
+<td class="py-4">Fatima R. (Custom)</td>
+<td class="py-4 text-on-surface-variant">Oct 22, 2023</td>
+<td class="py-4">
+<span class="inline-block px-3 py-1 bg-secondary/10 text-secondary text-xs rounded-full">Consultation</span>
+</td>
+<td class="py-4 text-right">Pending</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-4 font-medium">#RS-0918</td>
+<td class="py-4">Hira S.</td>
+<td class="py-4 text-on-surface-variant">Oct 21, 2023</td>
+<td class="py-4">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-on-surface text-xs rounded-full">Delivered</span>
+</td>
+<td class="py-4 text-right">Rs. 45,000</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Quick Actions / Notifications Sidebar -->
+<section class="space-y-6">
+<!-- Quick Action: Email Draft -->
+<div class="bg-surface-container-low p-6 rounded-lg border-l-4 border-primary">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">mail</span>
+<div>
+<h3 class="font-headline text-lg mb-1">Draft Newsletter</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4">Winter Collection announcement is pending review.</p>
+<button class="text-sm font-medium text-primary hover:text-primary-container transition-colors">Continue Editing →</button>
+</div>
+</div>
+</div>
+<!-- Quick Action: Carousel Update -->
+<div class="bg-surface-container-low p-6 rounded-lg">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-on-surface mt-1">view_carousel</span>
+<div>
+<h3 class="font-headline text-lg mb-1">Hero Carousel</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4">The homepage carousel images need updating for the upcoming festive season.</p>
+<button class="text-sm font-medium text-secondary hover:text-on-secondary-container transition-colors underline decoration-1 underline-offset-4">Manage Media</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>

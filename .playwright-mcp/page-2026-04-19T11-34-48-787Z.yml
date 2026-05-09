@@ -1,0 +1,148 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - generic [ref=e10]:
+          - heading "Atelier Admin" [level=2] [ref=e11]
+          - paragraph [ref=e12]: Managing Heritage
+      - navigation [ref=e13]:
+        - link "Dashboard" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+          - img [ref=e15]
+          - generic [ref=e17]: Dashboard
+        - link "Orders" [ref=e18] [cursor=pointer]:
+          - /url: /admin/orders
+          - img [ref=e19]
+          - generic [ref=e22]: Orders
+        - link "Inventory" [ref=e23] [cursor=pointer]:
+          - /url: /admin/inventory
+          - img [ref=e24]
+          - generic [ref=e26]: Inventory
+        - link "Custom Designs" [ref=e27] [cursor=pointer]:
+          - /url: /admin/custom-designs
+          - img [ref=e28]
+          - generic [ref=e33]: Custom Designs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e35]
+          - generic [ref=e46]: Settings
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Brand Signature
+        - generic [ref=e49]: Rungsang
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Inventory" [level=1] [ref=e53]
+          - paragraph [ref=e54]: Monitor finished garments, atelier materials, and reserve levels for custom work.
+        - button "Update Stock Ledger" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Ready Pieces
+          - generic [ref=e59]: "286"
+          - paragraph [ref=e60]: Across 18 core silhouettes
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Low Stock
+          - generic [ref=e63]: "12"
+          - paragraph [ref=e64]: Prioritize festive colorways
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: Fabric Rolls
+          - generic [ref=e67]: "53"
+          - paragraph [ref=e68]: 7 reserved for custom work
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Stock Registry" [level=2] [ref=e72]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - generic [ref=e75]:
+                - button "Ready Made" [ref=e76]
+                - button "Custom" [ref=e77]
+              - button "Add Product" [ref=e78]:
+                - img [ref=e79]
+                - text: Add Product
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - generic [ref=e82]:
+                  - paragraph [ref=e83]: Gulbahar Ivory Kurta
+                  - paragraph [ref=e84]: Pure Raw Silk
+                  - paragraph [ref=e85]: gulbahar-ivory-kurta
+                - generic [ref=e86]:
+                  - paragraph [ref=e87]: Pricing
+                  - paragraph [ref=e88]: Rs. 45,000
+                - generic [ref=e89]:
+                  - paragraph [ref=e90]: Stock
+                  - paragraph [ref=e91]: Only 2 pieces left
+                  - paragraph [ref=e92]: "Sizes: XS, S, M, L, XL"
+                - generic [ref=e93]:
+                  - paragraph [ref=e94]: Page Details
+                  - paragraph [ref=e95]: Crafted from pure raw silk, the Gulbahar kurta is an ode to subtle luxury. Hand embroidery traces the neckline and cuffs with delicate pink and gold detail.
+                - generic [ref=e96]:
+                  - link "Open page" [ref=e97] [cursor=pointer]:
+                    - /url: /ready-to-wear/gulbahar-ivory-kurta
+                  - button "Edit" [ref=e98]:
+                    - img [ref=e99]
+                    - text: Edit
+                  - button "Delete" [ref=e102]:
+                    - img [ref=e103]
+                    - text: Delete
+              - generic [ref=e106]:
+                - generic [ref=e107]:
+                  - paragraph [ref=e108]: Rani Kurta Set
+                  - paragraph [ref=e109]: Cotton Silk
+                  - paragraph [ref=e110]: rani-kurta-set
+                - generic [ref=e111]:
+                  - paragraph [ref=e112]: Pricing
+                  - paragraph [ref=e113]: Rs. 32,000
+                  - paragraph [ref=e114]: Sale Rs. 28,500
+                - generic [ref=e115]:
+                  - paragraph [ref=e116]: Stock
+                  - paragraph [ref=e117]: 9 units in atelier stock
+                  - paragraph [ref=e118]: "Sizes: S, M, L"
+                - generic [ref=e119]:
+                  - paragraph [ref=e120]: Page Details
+                  - paragraph [ref=e121]: A lighter day-to-evening silhouette with softened tailoring, fluid drape, and a polished festive finish.
+                - generic [ref=e122]:
+                  - link "Open page" [ref=e123] [cursor=pointer]:
+                    - /url: /ready-to-wear/rani-kurta-set
+                  - button "Edit" [ref=e124]:
+                    - img [ref=e125]
+                    - text: Edit
+                  - button "Delete" [ref=e128]:
+                    - img [ref=e129]
+                    - text: Delete
+              - generic [ref=e132]:
+                - generic [ref=e133]:
+                  - paragraph [ref=e134]: Khaak Sharara
+                  - paragraph [ref=e135]: Georgette
+                  - paragraph [ref=e136]: khaak-sharara
+                - generic [ref=e137]:
+                  - paragraph [ref=e138]: Pricing
+                  - paragraph [ref=e139]: Rs. 58,000
+                - generic [ref=e140]:
+                  - paragraph [ref=e141]: Stock
+                  - paragraph [ref=e142]: 5 units available
+                  - paragraph [ref=e143]: "Sizes: M, L, XL"
+                - generic [ref=e144]:
+                  - paragraph [ref=e145]: Page Details
+                  - paragraph [ref=e146]: A quieter festive neutral with elongated movement, soft layered volume, and understated sheen.
+                - generic [ref=e147]:
+                  - link "Open page" [ref=e148] [cursor=pointer]:
+                    - /url: /ready-to-wear/khaak-sharara
+                  - button "Edit" [ref=e149]:
+                    - img [ref=e150]
+                    - text: Edit
+                  - button "Delete" [ref=e153]:
+                    - img [ref=e154]
+                    - text: Delete
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - heading "Material Notes" [level=2] [ref=e160]
+            - list [ref=e161]:
+              - listitem [ref=e162]: Reorder blush silk lining before next production run.
+              - listitem [ref=e163]: Midnight bridal veils should be shifted to custom-only allocation.
+              - listitem [ref=e164]: Festive pret restock can begin after Friday fitting approvals.
+          - generic [ref=e165]:
+            - heading "Reserve Allocation" [level=2] [ref=e167]
+            - paragraph [ref=e168]: Seven premium rolls are currently ring-fenced for custom bridal consultations over the next two weeks.
+  - button "Open Next.js Dev Tools" [ref=e174] [cursor=pointer]:
+    - img [ref=e175]

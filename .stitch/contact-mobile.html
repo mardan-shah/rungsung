@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - The Modern Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Noto+Serif:wght@400;700&amp;family=Mea+Culpa&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#efe7d9",
+                    "inverse-primary": "#ffb2be",
+                    "surface-dim": "#e1d9cb",
+                    "secondary-fixed-dim": "#e9c176",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fff8ef",
+                    "surface": "#fff8ef",
+                    "on-surface": "#1e1b13",
+                    "on-primary-container": "#fffbff",
+                    "primary-fixed": "#ffd9de",
+                    "surface-container": "#f5edde",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#900038",
+                    "tertiary": "#5c5c5c",
+                    "tertiary-fixed": "#e4e2e1",
+                    "primary-container": "#da2c62",
+                    "on-secondary-container": "#785a1a",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-container-low": "#fbf3e4",
+                    "surface-variant": "#e9e2d3",
+                    "primary": "#b7034a",
+                    "secondary-fixed": "#ffdea5",
+                    "surface-container-highest": "#e9e2d3",
+                    "background": "#fff8ef",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#ffb2be",
+                    "secondary-container": "#fed488",
+                    "outline": "#8e6f73",
+                    "on-tertiary-container": "#fffcfb",
+                    "inverse-surface": "#343026",
+                    "inverse-on-surface": "#f8f0e1",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#757474",
+                    "on-secondary-fixed": "#261900",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#e2bec2",
+                    "surface-tint": "#bb094c",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#400014",
+                    "on-background": "#1e1b13",
+                    "secondary": "#775a19",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#5a4044",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "tertiary-fixed-dim": "#c8c6c6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "display": ["Mea Culpa", "cursive"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+<!-- Top Navigation (Mobile Friendly) -->
+<header class="bg-[#fff8ef]/80 backdrop-blur-xl docked full-width top-0 z-50 sticky shadow-[0px_20px_50px_rgba(30,27,19,0.04)] no-border tonal-shift-bottom">
+<div class="flex justify-between items-center w-full px-6 md:px-12 py-4 max-w-[1920px] mx-auto">
+<!-- Mobile Menu Toggle (Left) -->
+<button aria-label="Menu" class="md:hidden text-on-surface p-2 -ml-2">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<!-- Navigation Links (Web) -->
+<nav class="hidden md:flex gap-8 items-center font-label font-medium tracking-wide text-xs">
+<a class="text-[#1e1b13] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300" href="#">Collections</a>
+<a class="text-[#1e1b13] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300" href="#">Atelier</a>
+<a class="text-[#1e1b13] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300" href="#">Heritage</a>
+<a class="text-[#1e1b13] opacity-70 hover:opacity-100 hover:text-[#b7034a] transition-all duration-300" href="#">Boutiques</a>
+<a class="text-[#b7034a] border-b border-[#b7034a]/40 pb-1" href="#">Contact</a>
+</nav>
+<!-- Brand Logo (Center on Mobile, Left/Center on Web depending on flex layout, adjusting to absolute center for mobile) -->
+<div class="absolute left-1/2 -translate-x-1/2 md:static md:translate-x-0">
+<a class="font-display text-3xl text-[#1e1b13]" href="/">The Modern Atelier</a>
+</div>
+<!-- Trailing Icons (Right) -->
+<div class="flex items-center gap-4 text-on-surface">
+<button aria-label="shopping_bag" class="p-2 -mr-2 md:mr-0 scale-95 active:opacity-80 transition-transform hover:text-[#b7034a]">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<button aria-label="person" class="hidden md:block p-2 scale-95 active:opacity-80 transition-transform hover:text-[#b7034a]">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="px-6 py-16 md:py-24 text-center max-w-3xl mx-auto">
+<h1 class="font-headline text-4xl md:text-5xl text-on-surface mb-6">Contact the Atelier</h1>
+<p class="font-body text-base text-on-surface-variant max-w-xl mx-auto leading-relaxed">
+                For bespoke inquiries, bridal consultations, or assistance with your order, our dedicated team is at your service to provide a personalized experience.
+            </p>
+</section>
+<!-- Direct Contact Options (Bespoke Inquiry) -->
+<section class="px-6 pb-16 max-w-md mx-auto w-full">
+<div class="flex flex-col gap-4">
+<a class="flex items-center justify-center gap-3 w-full bg-surface-container-high hover:bg-surface-variant transition-colors py-4 px-6 rounded text-on-surface font-label text-sm tracking-wide" href="mailto:atelier@themodernatelier.com">
+<span class="material-symbols-outlined text-primary">mail</span>
+                    Email the Atelier
+                </a>
+<a class="flex items-center justify-center gap-3 w-full border border-outline-variant/40 hover:bg-surface-container-low transition-colors py-4 px-6 rounded text-on-surface font-label text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined text-primary">chat</span>
+                    WhatsApp Concierge
+                </a>
+</div>
+</section>
+<!-- Inquiry Form Section -->
+<section class="bg-surface-container-low py-16 px-6">
+<div class="max-w-2xl mx-auto bg-surface p-8 md:p-12 shadow-[0px_20px_50px_rgba(30,27,19,0.06)] rounded">
+<h2 class="font-headline text-2xl text-on-surface mb-8 text-center">Send an Inquiry</h2>
+<form class="flex flex-col gap-8">
+<!-- Form Row: Name -->
+<div class="relative">
+<input class="peer w-full border-0 border-b border-outline-variant/40 bg-transparent py-2.5 px-0 text-on-surface focus:border-primary focus:ring-0 text-sm font-body placeholder-transparent transition-colors" id="name" name="name" placeholder="Full Name" required="" type="text"/>
+<label class="absolute left-0 -top-3.5 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:top-2.5 peer-placeholder-shown:text-sm peer-placeholder-shown:text-on-surface/60 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-primary" for="name">Full Name</label>
+</div>
+<!-- Form Row: Email -->
+<div class="relative">
+<input class="peer w-full border-0 border-b border-outline-variant/40 bg-transparent py-2.5 px-0 text-on-surface focus:border-primary focus:ring-0 text-sm font-body placeholder-transparent transition-colors" id="email" name="email" placeholder="Email Address" required="" type="email"/>
+<label class="absolute left-0 -top-3.5 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:top-2.5 peer-placeholder-shown:text-sm peer-placeholder-shown:text-on-surface/60 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-primary" for="email">Email Address</label>
+</div>
+<!-- Form Row: Subject -->
+<div class="relative">
+<select class="peer w-full border-0 border-b border-outline-variant/40 bg-transparent py-2.5 px-0 text-on-surface focus:border-primary focus:ring-0 text-sm font-body appearance-none transition-colors" id="subject" name="subject">
+<option disabled="" hidden="" selected="" value=""></option>
+<option value="bespoke">Bespoke Design</option>
+<option value="bridal">Bridal Consultation</option>
+<option value="order">Order Inquiry</option>
+<option value="other">Other</option>
+</select>
+<label class="absolute left-0 -top-3.5 text-xs font-label text-on-surface-variant transition-all peer-focus:text-primary" for="subject">Subject of Inquiry</label>
+<span class="material-symbols-outlined absolute right-0 top-3 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+<!-- Form Row: Message -->
+<div class="relative mt-2">
+<textarea class="peer w-full border-0 border-b border-outline-variant/40 bg-transparent py-2.5 px-0 text-on-surface focus:border-primary focus:ring-0 text-sm font-body placeholder-transparent transition-colors resize-none" id="message" name="message" placeholder="Your Message" required="" rows="4"></textarea>
+<label class="absolute left-0 -top-3.5 text-xs font-label text-on-surface-variant transition-all peer-placeholder-shown:top-2.5 peer-placeholder-shown:text-sm peer-placeholder-shown:text-on-surface/60 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-primary" for="message">Your Message</label>
+</div>
+<!-- Submit Button -->
+<button class="mt-4 bg-primary text-on-primary py-4 px-8 rounded font-label text-sm uppercase tracking-widest hover:bg-primary-container transition-colors w-full md:w-auto md:self-center" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+</section>
+<!-- Boutique Location Section -->
+<section class="py-16 md:py-24 px-6 max-w-5xl mx-auto">
+<h2 class="font-headline text-3xl text-on-surface mb-12 text-center">Visit Our Boutique</h2>
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<!-- Location Details -->
+<div class="w-full md:w-1/2 flex flex-col gap-6 text-center md:text-left">
+<div>
+<h3 class="font-headline text-xl text-on-surface mb-2">Lahore Flagship</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            123 Heritage Avenue, Gulberg III<br/>
+                            Lahore, Pakistan, 54000
+                        </p>
+</div>
+<div>
+<h4 class="font-label text-xs uppercase tracking-widest text-on-surface/60 mb-2">Opening Hours</h4>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            Monday - Saturday: 11:00 AM - 8:00 PM<br/>
+                            Sunday: By Appointment Only
+                        </p>
+</div>
+<div class="pt-4">
+<a class="inline-flex items-center gap-2 text-secondary font-label text-sm border-b border-secondary/30 pb-1 hover:border-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+                            Get Directions
+                        </a>
+</div>
+</div>
+<!-- Location Image/Map Placeholder -->
+<div class="w-full md:w-1/2 aspect-[4/3] bg-surface-container-high rounded overflow-hidden relative">
+<img alt="Boutique Location" class="w-full h-full object-cover opacity-90" data-alt="exterior of a high-end luxury fashion boutique with warm lighting, elegant signage, and lush potted plants by the entrance in soft evening light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASeOp9V1JWrooR8lNOndjJcBgm3wIMuoWVZBOVswNQr2v1iCC7vNZV1Xjgsd85plk4qGG8FuUKGUHDBjHPC1vxkvJeOP4SdxvorR9szLdrpNFPcz3TnJw8_A64q_R4ZFhvl3EnAUecmLvkiguiKj42cKI_Bno9dfMioyLYDnyxk-yy_ZTShUgDtpqByaO245i8s8yO3fMS7Fi_V42bYUMBA8EgtKCY8DyV2AqSIWmAPpLaDzUXm1dlBrfH_pFIHzdNAU7NZeCDxwo"/>
+<!-- Subtle overlay to match tonal depth -->
+<div class="absolute inset-0 bg-surface/10 mix-blend-overlay"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fbf3e4] w-full mt-auto border-t border-[#e2bec2]/20 tonal-shift-top">
+<div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-12 py-12 md:py-16 w-full max-w-[1920px] mx-auto gap-8 md:gap-0">
+<!-- Footer Links -->
+<nav class="flex flex-wrap justify-center gap-6 md:gap-8 font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-center md:text-left order-2 md:order-1">
+<a class="text-[#1e1b13]/60 hover:text-[#b7034a] transition-colors duration-300" href="#">Sustainability</a>
+<a class="text-[#1e1b13]/60 hover:text-[#b7034a] transition-colors duration-300" href="#">Shipping &amp; Returns</a>
+<a class="text-[#1e1b13]/60 hover:text-[#b7034a] transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-[#1e1b13]/60 hover:text-[#b7034a] transition-colors duration-300" href="#">Terms of Service</a>
+</nav>
+<!-- Brand Logo (Center) -->
+<div class="order-1 md:order-2">
+<span class="font-display text-2xl text-[#775a19]">The Modern Atelier</span>
+</div>
+<!-- Copyright -->
+<div class="font-['Manrope'] text-[11px] uppercase tracking-[0.2em] text-[#1e1b13]/60 text-center md:text-right order-3">
+                © 2024 The Modern Atelier. All Rights Reserved.
+            </div>
+</div>
+</footer>
+</body></html>

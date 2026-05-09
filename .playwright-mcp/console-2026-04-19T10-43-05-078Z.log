@@ -1,0 +1,16 @@
+[     119ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     206ms] [LOG] [Fast Refresh] done in 189ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     347ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[     384ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    1120ms] [WARNING] Image with src "https://lh3.googleusercontent.com/aida-public/AB6AXuD6X-fR-4Qvy6-Q7APvi6KOuKqWf4b_tgfssTPzGLxhIzcHyylPCn7_4lnadY5iCPVYuU-qaFQsQVhmPGS2ltxybIQLo8bEfAsuSM8xiD1Ehgg2iheFK7NaWxTw5uoHMzEbnSk7bWhe6JMypFroTX3rxRXHF_YQHK-UYVThp3H8sIUgOT6w9dwuKLj9ak49rHzRmAJGeDxlXQIIK3Gdzm3D4WKOWbVdG_G_iOT82rmKtoKKxZlibn-yolbpAk8vfLBj5kYrGehmgr4" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    4352ms] [WARNING] The resource http://localhost:3000/_next/static/media/NotoSerif_VariableFont_wdth%2Cwght-s.p.0t49fmx4h_ab9.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/gallery:0
+[    8279ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[    8346ms] [LOG] [Fast Refresh] done in 170ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   42726ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   42792ms] [LOG] [Fast Refresh] done in 159ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   42916ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   42982ms] [LOG] [Fast Refresh] done in 182ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   43104ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   43132ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:2431
+[   46175ms] [WARNING] The resource http://localhost:3000/_next/static/media/NotoSerif_VariableFont_wdth%2Cwght-s.p.0t49fmx4h_ab9.ttf was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/gallery:0

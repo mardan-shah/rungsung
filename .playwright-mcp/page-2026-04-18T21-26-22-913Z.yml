@@ -1,0 +1,90 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "R Rungsang" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: R
+        - generic [ref=e7]: Rungsang
+      - navigation [ref=e8]:
+        - link "Atelier Story" [ref=e9] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e10] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom" [ref=e11] [cursor=pointer]:
+          - /url: /custom
+        - link "Gallery" [ref=e12] [cursor=pointer]:
+          - /url: /gallery
+      - generic [ref=e13]:
+        - link "Admin" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bespoke Inquiry" [ref=e15] [cursor=pointer]:
+          - /url: /custom
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e19]:
+        - paragraph [ref=e20]: Editorial gallery
+        - heading "Stitch-derived placeholder frames used to test narrative density and image rhythm." [level=2] [ref=e21]
+        - paragraph [ref=e22]: This page uses a masonry-like feed so the placeholder imagery can stress the visual system in a way that flat equal-height cards cannot.
+      - generic [ref=e25]:
+        - article [ref=e26]:
+          - img "Rungsang homepage editorial composition" [ref=e28]
+          - generic [ref=e29]:
+            - text: craft
+            - heading "Editorial Frame 1" [level=3] [ref=e30]
+            - paragraph [ref=e31]: A warmer, slower visual note built around texture and silhouette.
+        - article [ref=e32]:
+          - img "Atelier story screen placeholder" [ref=e34]
+          - generic [ref=e35]:
+            - text: campaign
+            - heading "Editorial Frame 2" [level=3] [ref=e36]
+            - paragraph [ref=e37]: Campaign-style composition used as a placeholder for Stitch-derived imagery.
+        - article [ref=e38]:
+          - img "Ready to wear listing screen placeholder" [ref=e40]
+          - generic [ref=e41]:
+            - text: custom
+            - heading "Editorial Frame 3" [level=3] [ref=e42]
+            - paragraph [ref=e43]: A warmer, slower visual note built around texture and silhouette.
+        - article [ref=e44]:
+          - img "Ready to wear product detail screen placeholder" [ref=e46]
+          - generic [ref=e47]:
+            - text: ready-to-wear
+            - heading "Editorial Frame 4" [level=3] [ref=e48]
+            - paragraph [ref=e49]: Campaign-style composition used as a placeholder for Stitch-derived imagery.
+        - article [ref=e50]:
+          - img "Custom gallery desktop placeholder" [ref=e52]
+          - generic [ref=e53]:
+            - text: craft
+            - heading "Editorial Frame 5" [level=3] [ref=e54]
+            - paragraph [ref=e55]: A warmer, slower visual note built around texture and silhouette.
+        - article [ref=e56]:
+          - img "Custom product detail placeholder" [ref=e58]
+          - generic [ref=e59]:
+            - text: campaign
+            - heading "Editorial Frame 6" [level=3] [ref=e60]
+            - paragraph [ref=e61]: Campaign-style composition used as a placeholder for Stitch-derived imagery.
+        - article [ref=e62]:
+          - img "Gallery page placeholder" [ref=e64]
+          - generic [ref=e65]:
+            - text: custom
+            - heading "Editorial Frame 7" [level=3] [ref=e66]
+            - paragraph [ref=e67]: A warmer, slower visual note built around texture and silhouette.
+        - article [ref=e68]:
+          - img "Checkout placeholder" [ref=e70]
+          - generic [ref=e71]:
+            - text: ready-to-wear
+            - heading "Editorial Frame 8" [level=3] [ref=e72]
+            - paragraph [ref=e73]: Campaign-style composition used as a placeholder for Stitch-derived imagery.
+  - contentinfo [ref=e74]:
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - paragraph [ref=e77]: Rungsang
+        - paragraph [ref=e78]: Couture-focused ready-to-wear and custom design, presented with the calm and depth of an editorial atelier.
+      - generic [ref=e79]:
+        - link "Atelier Story" [ref=e80] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e81] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom Gallery" [ref=e82] [cursor=pointer]:
+          - /url: /custom/gallery
+        - link "Gallery" [ref=e83] [cursor=pointer]:
+          - /url: /gallery

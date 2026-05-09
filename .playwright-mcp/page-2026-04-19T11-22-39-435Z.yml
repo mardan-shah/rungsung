@@ -1,0 +1,117 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - complementary [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - generic [ref=e10]:
+          - heading "Atelier Admin" [level=2] [ref=e11]
+          - paragraph [ref=e12]: Managing Heritage
+      - navigation [ref=e13]:
+        - link "Dashboard" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+          - img [ref=e15]
+          - generic [ref=e17]: Dashboard
+        - link "Orders" [ref=e18] [cursor=pointer]:
+          - /url: /admin/orders
+          - img [ref=e19]
+          - generic [ref=e22]: Orders
+        - link "Inventory" [ref=e23] [cursor=pointer]:
+          - /url: /admin/inventory
+          - img [ref=e24]
+          - generic [ref=e26]: Inventory
+        - link "Custom Designs" [ref=e27] [cursor=pointer]:
+          - /url: /admin/custom-designs
+          - img [ref=e28]
+          - generic [ref=e33]: Custom Designs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /admin/settings
+          - img [ref=e35]
+          - generic [ref=e46]: Settings
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Brand Signature
+        - generic [ref=e49]: Rungsang
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Inventory" [level=1] [ref=e53]
+          - paragraph [ref=e54]: Monitor finished garments, atelier materials, and reserve levels for custom work.
+        - button "Update Stock Ledger" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: Ready Pieces
+          - generic [ref=e59]: "286"
+          - paragraph [ref=e60]: Across 18 core silhouettes
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: Low Stock
+          - generic [ref=e63]: "12"
+          - paragraph [ref=e64]: Prioritize festive colorways
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: Fabric Rolls
+          - generic [ref=e67]: "53"
+          - paragraph [ref=e68]: 7 reserved for custom work
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Stock Registry" [level=2] [ref=e72]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - button "Ready Made" [ref=e75]
+              - button "Custom" [ref=e76]
+            - generic [ref=e77]:
+              - generic [ref=e78]:
+                - generic [ref=e79]:
+                  - paragraph [ref=e80]: Gulbahar Ivory Kurta
+                  - paragraph [ref=e81]: Pure Raw Silk
+                - generic [ref=e82]:
+                  - paragraph [ref=e83]: Stock
+                  - paragraph [ref=e84]: 18 units
+                - generic [ref=e85]:
+                  - paragraph [ref=e86]: Price
+                  - paragraph [ref=e87]: Rs. 45,000
+                - generic [ref=e88]:
+                  - paragraph [ref=e89]: Details
+                  - paragraph [ref=e90]: Ivory base with pink and gold hand embroidery. Core pret seller.
+                - link "Open page" [ref=e92] [cursor=pointer]:
+                  - /url: /ready-to-wear/gulbahar-ivory-kurta
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - paragraph [ref=e95]: Rani Kurta Set
+                  - paragraph [ref=e96]: Cotton Silk
+                - generic [ref=e97]:
+                  - paragraph [ref=e98]: Stock
+                  - paragraph [ref=e99]: 09 units
+                - generic [ref=e100]:
+                  - paragraph [ref=e101]: Price
+                  - paragraph [ref=e102]: Rs. 32,000
+                - generic [ref=e103]:
+                  - paragraph [ref=e104]: Details
+                  - paragraph [ref=e105]: Daywear set with lighter lining and quick turn tailoring.
+                - link "Open page" [ref=e107] [cursor=pointer]:
+                  - /url: /ready-to-wear/gulbahar-ivory-kurta
+              - generic [ref=e108]:
+                - generic [ref=e109]:
+                  - paragraph [ref=e110]: Khaak Sharara
+                  - paragraph [ref=e111]: Georgette
+                - generic [ref=e112]:
+                  - paragraph [ref=e113]: Stock
+                  - paragraph [ref=e114]: 05 units
+                - generic [ref=e115]:
+                  - paragraph [ref=e116]: Price
+                  - paragraph [ref=e117]: Rs. 58,000
+                - generic [ref=e118]:
+                  - paragraph [ref=e119]: Details
+                  - paragraph [ref=e120]: Festive neutral palette, strong boutique pickup demand.
+                - link "Open page" [ref=e122] [cursor=pointer]:
+                  - /url: /ready-to-wear/gulbahar-ivory-kurta
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - heading "Material Notes" [level=2] [ref=e126]
+            - list [ref=e127]:
+              - listitem [ref=e128]: Reorder blush silk lining before next production run.
+              - listitem [ref=e129]: Midnight bridal veils should be shifted to custom-only allocation.
+              - listitem [ref=e130]: Festive pret restock can begin after Friday fitting approvals.
+          - generic [ref=e131]:
+            - heading "Reserve Allocation" [level=2] [ref=e133]
+            - paragraph [ref=e134]: Seven premium rolls are currently ring-fenced for custom bridal consultations over the next two weeks.
+  - button "Open Next.js Dev Tools" [ref=e140] [cursor=pointer]:
+    - img [ref=e141]
+  - alert [ref=e144]

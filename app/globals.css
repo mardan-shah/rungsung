@@ -1,26 +1,239 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff8ef;
+  --foreground: #1e1b13;
+  --font-body: var(--font-manrope);
+  --font-heading: var(--font-noto-serif);
+  --font-script: var(--font-mea-culpa);
+
+  /* Stitch design tokens */
+  --color-paper: #fff8ef;
+  --color-paper-soft: #fbf3e4;
+  --color-paper-raised: #efe7d9;
+  --color-paper-strong: #e9e2d3;
+  --color-ink: #1e1b13;
+  --color-ink-muted: #5a4044;
+  --color-outline: #8e6f73;
+  --color-outline-soft: #e2bec2;
+  --color-brand: #b7034a;
+  --color-brand-strong: #da2c62;
+  --color-brand-soft: #ffd9de;
+  --color-accent: #775a19;
+  --color-accent-soft: #fed488;
+  --color-neutral: #5c5c5c;
+  --color-surface-dim: #e1d9cb;
+  --color-inverse: #343026;
+
+  /* Semantic aliases */
+  --surface: var(--color-paper);
+  --surface-low: var(--color-paper-soft);
+  --surface-high: var(--color-paper-raised);
+  --surface-highest: var(--color-paper-strong);
+  --text-primary: var(--color-ink);
+  --text-secondary: var(--color-ink-muted);
+  --text-inverse: #f8f0e1;
+  --border-subtle: color-mix(in srgb, var(--color-outline-soft) 20%, transparent);
+  --brand-gradient: linear-gradient(135deg, var(--color-brand) 0%, var(--color-brand-strong) 100%);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+  --font-body: var(--font-body);
+  --font-heading: var(--font-heading);
+  --font-display: var(--font-script);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-script: var(--font-script);
+  --color-paper: var(--color-paper);
+  --color-paper-soft: var(--color-paper-soft);
+  --color-paper-raised: var(--color-paper-raised);
+  --color-paper-strong: var(--color-paper-strong);
+  --color-ink: var(--color-ink);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-outline: var(--color-outline);
+  --color-outline-soft: var(--color-outline-soft);
+  --color-brand: var(--color-brand);
+  --color-brand-strong: var(--color-brand-strong);
+  --color-brand-soft: var(--color-brand-soft);
+  --color-accent: var(--color-accent);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-neutral: var(--color-neutral);
+  --color-surface-dim: var(--color-surface-dim);
+  --color-inverse: var(--color-inverse);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #fff8ef;
+    --foreground: #1e1b13;
   }
+}
+
+* {
+  border-color: var(--border-subtle);
+}
+
+html {
+  background: var(--background);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), sans-serif;
+}
+
+.hero-gradient {
+  background: linear-gradient(to top, rgba(30, 27, 19, 0.4), transparent);
+}
+
+.text-shadow-elegant {
+  text-shadow: 0 4px 12px rgba(30, 27, 19, 0.2);
+}
+
+.type-hero {
+  font-family: var(--font-script), cursive;
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  line-height: 0.9;
+  letter-spacing: 0;
+}
+
+.type-display {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.type-h1 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.type-h2 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(1.625rem, 3vw, 2.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.type-h3 {
+  font-family: var(--font-heading), serif;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.type-body-lg {
+  font-family: var(--font-body), sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  letter-spacing: -0.01em;
+}
+
+.type-body {
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  letter-spacing: -0.01em;
+}
+
+.type-caption {
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.type-eyebrow {
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.25rem;
+  background: var(--brand-gradient);
+  color: white;
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.82rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  padding: 0.95rem 1.25rem;
+  text-transform: uppercase;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+.cta-primary:hover {
+  transform: translateY(-1px);
+}
+
+.cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--color-accent);
+  font-family: var(--font-body), sans-serif;
+  font-size: 0.82rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  padding: 0.95rem 1.25rem;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.cta-secondary:hover {
+  background: var(--surface-high);
+  color: var(--text-primary);
+}
+
+.editorial-panel {
+  border-radius: 0.25rem;
+  box-shadow: 0 20px 50px rgba(30, 27, 19, 0.06);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.fade-rise {
+  animation: fade-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.fade-scale {
+  animation: fade-scale 820ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-scale {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }

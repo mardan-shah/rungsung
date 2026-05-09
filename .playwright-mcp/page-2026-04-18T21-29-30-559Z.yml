@@ -1,0 +1,130 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "R Rungsang" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: R
+        - generic [ref=e7]: Rungsang
+      - navigation [ref=e8]:
+        - link "Atelier Story" [ref=e9] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e10] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom" [ref=e11] [cursor=pointer]:
+          - /url: /custom
+        - link "Gallery" [ref=e12] [cursor=pointer]:
+          - /url: /gallery
+      - generic [ref=e13]:
+        - link "Admin" [ref=e14] [cursor=pointer]:
+          - /url: /admin
+        - link "Bespoke Inquiry" [ref=e15] [cursor=pointer]:
+          - /url: /custom
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - img "Custom gallery desktop placeholder" [ref=e20]
+        - generic [ref=e22]:
+          - paragraph [ref=e23]: Custom gallery
+          - heading "A stitched placeholder gallery for bespoke work, loaded in batches." [level=2] [ref=e24]
+          - paragraph [ref=e25]: The route uses the same load-more and prefetch pattern as ready-to-wear so you can inspect density and pacing before real data arrives.
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - article [ref=e29]:
+            - link "Ready to wear listing screen placeholder Custom Bespoke Commission One 1 From Rs 235,000 Inquiry-led couture brief Bespoke Consultation" [ref=e30] [cursor=pointer]:
+              - /url: /custom/bespoke-commission-one-1
+              - img "Ready to wear listing screen placeholder" [ref=e32]
+              - generic [ref=e34]:
+                - generic [ref=e35]:
+                  - generic [ref=e36]:
+                    - paragraph [ref=e37]: Custom
+                    - heading "Bespoke Commission One 1" [level=3] [ref=e38]
+                  - generic [ref=e39]: From Rs 235,000
+                - paragraph [ref=e40]: Inquiry-led couture brief
+                - generic [ref=e41]:
+                  - generic [ref=e42]: Bespoke
+                  - generic [ref=e43]: Consultation
+          - article [ref=e44]:
+            - link "Ready to wear product detail screen placeholder Custom Couture Reference Study 2 From Rs 244,000 Inquiry-led couture brief Bespoke Consultation" [ref=e45] [cursor=pointer]:
+              - /url: /custom/couture-reference-study-2
+              - img "Ready to wear product detail screen placeholder" [ref=e47]
+              - generic [ref=e49]:
+                - generic [ref=e50]:
+                  - generic [ref=e51]:
+                    - paragraph [ref=e52]: Custom
+                    - heading "Couture Reference Study 2" [level=3] [ref=e53]
+                  - generic [ref=e54]: From Rs 244,000
+                - paragraph [ref=e55]: Inquiry-led couture brief
+                - generic [ref=e56]:
+                  - generic [ref=e57]: Bespoke
+                  - generic [ref=e58]: Consultation
+          - article [ref=e59]:
+            - link "Custom gallery desktop placeholder Custom Ceremonial Atelier Brief 3 From Rs 253,000 Inquiry-led couture brief Bespoke Consultation" [ref=e60] [cursor=pointer]:
+              - /url: /custom/ceremonial-atelier-brief-3
+              - img "Custom gallery desktop placeholder" [ref=e62]
+              - generic [ref=e64]:
+                - generic [ref=e65]:
+                  - generic [ref=e66]:
+                    - paragraph [ref=e67]: Custom
+                    - heading "Ceremonial Atelier Brief 3" [level=3] [ref=e68]
+                  - generic [ref=e69]: From Rs 253,000
+                - paragraph [ref=e70]: Inquiry-led couture brief
+                - generic [ref=e71]:
+                  - generic [ref=e72]: Bespoke
+                  - generic [ref=e73]: Consultation
+          - article [ref=e74]:
+            - link "Custom product detail placeholder Custom Signature Panel Drape 4 From Rs 262,000 Inquiry-led couture brief Bespoke Consultation" [ref=e75] [cursor=pointer]:
+              - /url: /custom/signature-panel-drape-4
+              - img "Custom product detail placeholder" [ref=e77]
+              - generic [ref=e79]:
+                - generic [ref=e80]:
+                  - generic [ref=e81]:
+                    - paragraph [ref=e82]: Custom
+                    - heading "Signature Panel Drape 4" [level=3] [ref=e83]
+                  - generic [ref=e84]: From Rs 262,000
+                - paragraph [ref=e85]: Inquiry-led couture brief
+                - generic [ref=e86]:
+                  - generic [ref=e87]: Bespoke
+                  - generic [ref=e88]: Consultation
+          - article [ref=e89]:
+            - link "Gallery page placeholder Custom Heirloom Surface Story 5 From Rs 271,000 Inquiry-led couture brief Bespoke Consultation" [ref=e90] [cursor=pointer]:
+              - /url: /custom/heirloom-surface-story-5
+              - img "Gallery page placeholder" [ref=e92]
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - generic [ref=e96]:
+                    - paragraph [ref=e97]: Custom
+                    - heading "Heirloom Surface Story 5" [level=3] [ref=e98]
+                  - generic [ref=e99]: From Rs 271,000
+                - paragraph [ref=e100]: Inquiry-led couture brief
+                - generic [ref=e101]:
+                  - generic [ref=e102]: Bespoke
+                  - generic [ref=e103]: Consultation
+          - article [ref=e104]:
+            - link "Checkout placeholder Custom Custom Embellishment Edit 6 From Rs 280,000 Inquiry-led couture brief Bespoke Consultation" [ref=e105] [cursor=pointer]:
+              - /url: /custom/custom-embellishment-edit-6
+              - img "Checkout placeholder" [ref=e107]
+              - generic [ref=e109]:
+                - generic [ref=e110]:
+                  - generic [ref=e111]:
+                    - paragraph [ref=e112]: Custom
+                    - heading "Custom Embellishment Edit 6" [level=3] [ref=e113]
+                  - generic [ref=e114]: From Rs 280,000
+                - paragraph [ref=e115]: Inquiry-led couture brief
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Bespoke
+                  - generic [ref=e118]: Consultation
+        - paragraph [ref=e120]: All pieces in this seeded catalog are currently visible.
+  - contentinfo [ref=e121]:
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - paragraph [ref=e124]: Rungsang
+        - paragraph [ref=e125]: Couture-focused ready-to-wear and custom design, presented with the calm and depth of an editorial atelier.
+      - generic [ref=e126]:
+        - link "Atelier Story" [ref=e127] [cursor=pointer]:
+          - /url: /atelier-story
+        - link "Ready-to-Wear" [ref=e128] [cursor=pointer]:
+          - /url: /ready-to-wear
+        - link "Custom Gallery" [ref=e129] [cursor=pointer]:
+          - /url: /custom/gallery
+        - link "Gallery" [ref=e130] [cursor=pointer]:
+          - /url: /gallery
